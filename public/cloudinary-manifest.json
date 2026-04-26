@@ -1,0 +1,98 @@
+{
+  "base-closed": {
+    "public_id": "mealma/base-closed",
+    "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777190679/mealma/base-closed.png",
+    "width": 1400,
+    "height": 1846,
+    "bytes": 439351,
+    "format": "png"
+  },
+  "base-open": {
+    "public_id": "mealma/base-open",
+    "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777190680/mealma/base-open.png",
+    "width": 1400,
+    "height": 1867,
+    "bytes": 822322,
+    "format": "png"
+  },
+  "bottle-closed": {
+    "public_id": "mealma/bottle-closed",
+    "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777190681/mealma/bottle-closed.png",
+    "width": 1400,
+    "height": 1846,
+    "bytes": 1018717,
+    "format": "png"
+  },
+  "bottle-open": {
+    "public_id": "mealma/bottle-open",
+    "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777190682/mealma/bottle-open.png",
+    "width": 1400,
+    "height": 1867,
+    "bytes": 806507,
+    "format": "png"
+  },
+  "collection-peoples-choice": {
+    "public_id": "mealma/collection-peoples-choice",
+    "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777190682/mealma/collection-peoples-choice.jpg",
+    "width": 3000,
+    "height": 837,
+    "bytes": 149635,
+    "format": "jpg"
+  },
+  "color-rubber-base-closed": {
+    "public_id": "mealma/color-rubber-base-closed",
+    "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777190689/mealma/color-rubber-base-closed.png",
+    "width": 4140,
+    "height": 5460,
+    "bytes": 4443046,
+    "format": "png"
+  },
+  "color-rubber-base-open": {
+    "public_id": "mealma/color-rubber-base-open",
+    "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777190693/mealma/color-rubber-base-open.png",
+    "width": 4875,
+    "height": 6500,
+    "bytes": 5568360,
+    "format": "png"
+  },
+  "logo-black": {
+    "public_id": "mealma/logo-black",
+    "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777190694/mealma/logo-black.png",
+    "width": 588,
+    "height": 247,
+    "bytes": 22784,
+    "format": "png"
+  },
+  "logo-white": {
+    "public_id": "mealma/logo-white",
+    "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777190695/mealma/logo-white.png",
+    "width": 588,
+    "height": 247,
+    "bytes": 24461,
+    "format": "png"
+  },
+  "polygel": {
+    "public_id": "mealma/polygel",
+    "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777190696/mealma/polygel.png",
+    "width": 1400,
+    "height": 935,
+    "bytes": 309822,
+    "format": "png"
+  },
+  "top-closed": {
+    "public_id": "mealma/top-closed",
+    "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777190697/mealma/top-closed.png",
+    "width": 1400,
+    "height": 1846,
+    "bytes": 375572,
+    "format": "png"
+  },
+  "top-open": {
+    "public_id": "mealma/top-open",
+    "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777190698/mealma/top-open.png",
+    "width": 1400,
+    "height": 1867,
+    "bytes": 768127,
+    "format": "png"
+  }
+}

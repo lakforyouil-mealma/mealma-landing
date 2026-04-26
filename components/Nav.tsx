@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useState } from 'react';
-import Image from 'next/image';
+import { CldImage } from 'next-cloudinary';
 
 export default function Nav() {
   const [hidden, setHidden] = useState(false);
@@ -36,8 +36,8 @@ export default function Nav() {
       }}
     >
       <a href="#main" aria-label="MeAlma — בית" className="pointer-events-auto block">
-        <Image
-          src="/images/logo-black.png"
+        <CldImage
+          src="mealma/logo-black"
           alt="MeAlma — Designed for Perfection"
           width={400}
           height={170}

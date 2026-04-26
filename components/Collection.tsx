@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useLayoutEffect, useRef, useState } from 'react';
-import Image from 'next/image';
+import { CldImage } from 'next-cloudinary';
 import {
   motion,
   useScroll,
@@ -91,14 +91,12 @@ export default function Collection() {
               willChange: 'transform',
             }}
           >
-            <Image
+            <CldImage
               ref={imgRef}
-              src="/images/collection-peoples-choice.jpg"
+              src="mealma/collection-peoples-choice"
               alt="קולקציית People's Choice — גוונים 301 עד 312"
               width={3000}
               height={838}
-              priority={false}
-              onLoadingComplete={recalc}
               onLoad={recalc}
               sizes="(max-width: 768px) 320vw, 220vw"
               style={

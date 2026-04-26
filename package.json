@@ -7,12 +7,15 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
-    "optimize-assets": "node scripts/optimize-assets.mjs"
+    "optimize-assets": "node scripts/optimize-assets.mjs",
+    "upload:cloudinary": "node scripts/upload-to-cloudinary.mjs"
   },
   "dependencies": {
+    "cloudinary": "^2.10.0",
     "framer-motion": "^11.11.17",
     "lenis": "^1.1.20",
     "next": "14.2.18",
+    "next-cloudinary": "^6.17.5",
     "react": "^18.3.1",
     "react-dom": "^18.3.1"
   },

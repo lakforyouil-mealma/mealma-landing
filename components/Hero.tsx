@@ -1,7 +1,7 @@
 'use client';
 
 import { useRef } from 'react';
-import Image from 'next/image';
+import { CldImage } from 'next-cloudinary';
 import {
   motion,
   useScroll,
@@ -134,8 +134,8 @@ export default function Hero() {
               className="absolute inset-0 z-[5]"
               style={{ opacity: closedOpacity, filter: closedFilter }}
             >
-              <Image
-                src="/images/bottle-closed.png"
+              <CldImage
+                src="mealma/bottle-closed"
                 alt="MeAlma גוון 308 — בקבוק סגור"
                 fill
                 priority
@@ -151,8 +151,8 @@ export default function Hero() {
                 filter: 'drop-shadow(0 30px 60px rgba(42, 31, 24, 0.12))',
               }}
             >
-              <Image
-                src="/images/bottle-open.png"
+              <CldImage
+                src="mealma/bottle-open"
                 alt="MeAlma גוון 308 — בקבוק פתוח עם המברשת"
                 fill
                 priority

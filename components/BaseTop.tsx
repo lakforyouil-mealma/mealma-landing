@@ -1,7 +1,7 @@
 'use client';
 
 import { useRef } from 'react';
-import Image from 'next/image';
+import { CldImage } from 'next-cloudinary';
 import {
   motion,
   useScroll,
@@ -146,11 +146,10 @@ export default function BaseTop() {
               filter: 'drop-shadow(0 30px 60px rgba(42, 31, 24, 0.12))',
             }}
           >
-            <Image
-              src="/images/base-closed.png"
+            <CldImage
+              src="mealma/base-closed"
               alt="MeAlma Base Coat — בייס סגור"
               fill
-              priority={false}
               sizes="(max-width: 768px) 75vw, 50vw"
               style={{ objectFit: 'contain' }}
             />
@@ -164,11 +163,10 @@ export default function BaseTop() {
               filter: 'drop-shadow(0 30px 60px rgba(42, 31, 24, 0.12))',
             }}
           >
-            <Image
-              src="/images/top-closed.png"
+            <CldImage
+              src="mealma/top-closed"
               alt="MeAlma Top Coat — טופ סגור"
               fill
-              priority={false}
               sizes="(max-width: 768px) 75vw, 50vw"
               style={{ objectFit: 'contain' }}
             />
@@ -186,11 +184,10 @@ export default function BaseTop() {
               filter: 'drop-shadow(0 30px 60px rgba(42, 31, 24, 0.12))',
             }}
           >
-            <Image
-              src="/images/top-open.png"
+            <CldImage
+              src="mealma/top-open"
               alt="MeAlma Top Coat — מברשת מקצועית פתוחה"
               fill
-              priority={false}
               sizes="(max-width: 768px) 75vw, 50vw"
               style={{ objectFit: 'contain' }}
             />

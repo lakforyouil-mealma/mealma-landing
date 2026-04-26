@@ -1,7 +1,7 @@
 'use client';
 
 import { useRef } from 'react';
-import Image from 'next/image';
+import { CldImage } from 'next-cloudinary';
 import {
   motion,
   useScroll,
@@ -107,11 +107,10 @@ export default function PolyGel() {
               transformOrigin: '50% 50%',
             }}
           >
-            <Image
-              src="/images/polygel.png"
+            <CldImage
+              src="mealma/polygel"
               alt="MeAlma PolyGel — מבנה גמיש לבנייה מקצועית"
               fill
-              priority={false}
               sizes="(max-width: 768px) 92vw, 70vw"
               style={{
                 objectFit: 'contain',

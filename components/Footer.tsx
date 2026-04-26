@@ -1,6 +1,6 @@
 'use client';
 
-import Image from 'next/image';
+import { CldImage } from 'next-cloudinary';
 import {
   WHATSAPP_URL,
   WHATSAPP_DISPLAY,
@@ -17,13 +17,12 @@ export default function Footer() {
     >
       <div className="footer-inner mx-auto flex max-w-[1280px] flex-wrap items-start justify-between gap-10 px-6">
         <div className="footer-brand-block">
-          <Image
-            src="/images/logo-black.png"
+          <CldImage
+            src="mealma/logo-black"
             alt="MeAlma — Designed for Perfection"
             width={400}
             height={170}
             className="footer-logo"
-            priority={false}
           />
         </div>
         <nav className="footer-meta" aria-label="פרטי קשר">

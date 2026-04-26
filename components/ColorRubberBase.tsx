@@ -1,7 +1,7 @@
 'use client';
 
 import { useRef } from 'react';
-import Image from 'next/image';
+import { CldImage } from 'next-cloudinary';
 import {
   motion,
   useScroll,
@@ -96,21 +96,19 @@ export default function ColorRubberBase() {
             }}
           >
             <motion.div className="absolute inset-0 z-[5]" style={{ opacity: closedOp }}>
-              <Image
-                src="/images/color-rubber-base-closed.png"
+              <CldImage
+                src="mealma/color-rubber-base-closed"
                 alt="MeAlma ראבר בייס בצבע — בקבוק סגור"
                 fill
-                priority={false}
                 sizes="(max-width: 768px) 80vw, 55vw"
                 style={{ objectFit: 'contain' }}
               />
             </motion.div>
             <motion.div className="absolute inset-0 z-[4]" style={{ opacity: openOp }}>
-              <Image
-                src="/images/color-rubber-base-open.png"
+              <CldImage
+                src="mealma/color-rubber-base-open"
                 alt="MeAlma ראבר בייס בצבע — מברשת פתוחה"
                 fill
-                priority={false}
                 sizes="(max-width: 768px) 80vw, 55vw"
                 style={{ objectFit: 'contain' }}
               />
