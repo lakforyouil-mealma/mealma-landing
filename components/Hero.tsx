@@ -137,7 +137,7 @@ export default function Hero() {
             >
               <CldImage
                 src="mealma/bottle-closed"
-                alt="MeAlma גוון 308 — בקבוק סגור"
+                alt="לק ג׳ל MeAlma · מי אלמה — גוון 308 בקבוק סגור"
                 fill
                 priority
                 sizes="(max-width: 768px) 75vw, 50vw"
@@ -154,7 +154,7 @@ export default function Hero() {
             >
               <CldImage
                 src="mealma/bottle-open"
-                alt="MeAlma גוון 308 — בקבוק פתוח עם המברשת"
+                alt="לק ג׳ל MeAlma · מי אלמה — גוון 308 בקבוק פתוח עם המברשת"
                 fill
                 priority
                 sizes="(max-width: 768px) 75vw, 50vw"

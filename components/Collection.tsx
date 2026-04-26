@@ -94,7 +94,7 @@ export default function Collection() {
             <CldImage
               ref={imgRef}
               src="mealma/collection-peoples-choice"
-              alt="קולקציית People's Choice — גוונים 301 עד 312"
+              alt="קולקציית לק ג׳ל People's Choice — 12 גווני MeAlma · מי אלמה (301–312)"
               width={3000}
               height={838}
               onLoad={recalc}

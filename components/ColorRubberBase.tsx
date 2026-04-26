@@ -98,7 +98,7 @@ export default function ColorRubberBase() {
             <motion.div className="absolute inset-0 z-[5]" style={{ opacity: closedOp }}>
               <CldImage
                 src="mealma/color-rubber-base-closed"
-                alt="MeAlma ראבר בייס בצבע — בקבוק סגור"
+                alt="ראבר בייס בצבע MeAlma · מי אלמה — בקבוק סגור"
                 fill
                 sizes="(max-width: 768px) 80vw, 55vw"
                 style={{ objectFit: 'contain' }}
@@ -107,7 +107,7 @@ export default function ColorRubberBase() {
             <motion.div className="absolute inset-0 z-[4]" style={{ opacity: openOp }}>
               <CldImage
                 src="mealma/color-rubber-base-open"
-                alt="MeAlma ראבר בייס בצבע — מברשת פתוחה"
+                alt="ראבר בייס בצבע MeAlma · מי אלמה — מברשת פתוחה"
                 fill
                 sizes="(max-width: 768px) 80vw, 55vw"
                 style={{ objectFit: 'contain' }}

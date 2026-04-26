@@ -148,7 +148,7 @@ export default function BaseTop() {
           >
             <CldImage
               src="mealma/base-closed"
-              alt="MeAlma Base Coat — בייס סגור"
+              alt="ראבר בייס MeAlma · מי אלמה — בקבוק סגור"
               fill
               sizes="(max-width: 768px) 75vw, 50vw"
               style={{ objectFit: 'contain' }}
@@ -165,7 +165,7 @@ export default function BaseTop() {
           >
             <CldImage
               src="mealma/top-closed"
-              alt="MeAlma Top Coat — טופ סגור"
+              alt="טופ ללא נטרול MeAlma · מי אלמה — בקבוק סגור"
               fill
               sizes="(max-width: 768px) 75vw, 50vw"
               style={{ objectFit: 'contain' }}
@@ -186,7 +186,7 @@ export default function BaseTop() {
           >
             <CldImage
               src="mealma/top-open"
-              alt="MeAlma Top Coat — מברשת מקצועית פתוחה"
+              alt="טופ ללא נטרול MeAlma · מי אלמה — מברשת מקצועית פתוחה"
               fill
               sizes="(max-width: 768px) 75vw, 50vw"
               style={{ objectFit: 'contain' }}

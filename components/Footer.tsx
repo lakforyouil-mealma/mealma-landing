@@ -19,7 +19,7 @@ export default function Footer() {
         <div className="footer-brand-block">
           <CldImage
             src="mealma/logo-black"
-            alt="MeAlma — Designed for Perfection"
+            alt="MeAlma · מי אלמה — לק ג׳ל מקצועי"
             width={400}
             height={170}
             className="footer-logo"

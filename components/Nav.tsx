@@ -38,7 +38,7 @@ export default function Nav() {
       <a href="#main" aria-label="MeAlma — בית" className="pointer-events-auto block">
         <CldImage
           src="mealma/logo-black"
-          alt="MeAlma — Designed for Perfection"
+          alt="MeAlma · מי אלמה — לק ג׳ל מקצועי"
           width={400}
           height={170}
           priority

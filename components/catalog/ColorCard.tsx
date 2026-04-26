@@ -3,11 +3,26 @@
 import { useState } from 'react';
 import { CldImage } from 'next-cloudinary';
 import { useCart, MAX_PER_ITEM } from '@/lib/catalog/cart';
-import type { Sku } from '@/lib/catalog/types';
+import type { Family, Sku } from '@/lib/catalog/types';
 import { events } from '@/lib/analytics';
 
 interface Props {
   sku: Sku;
+}
+
+const FAMILY_ALT_PREFIX: Record<Family, string> = {
+  'gel-color': "לק ג׳ל",
+  'color-rubber-base': "ראבר בייס בצבע",
+  'base-top': "",
+  'polygel': "פוליג׳ל",
+};
+
+function altFor(sku: Sku, display: string): string {
+  const prefix = FAMILY_ALT_PREFIX[sku.family];
+  const isNumeric = /^\d+$/.test(sku.code);
+  const suffix = isNumeric ? `גוון ${display}` : display;
+  if (!prefix) return `MeAlma · מי אלמה — ${suffix}`;
+  return `${prefix} MeAlma · מי אלמה — ${suffix}`;
 }
 
 export default function ColorCard({ sku }: Props) {
@@ -36,7 +51,7 @@ export default function ColorCard({ sku }: Props) {
       >
         <CldImage
           src={sku.src}
-          alt={`MeAlma ${display}`}
+          alt={altFor(sku, display)}
           width={900}
           height={900}
           sizes="(max-width: 480px) 50vw, (max-width: 1024px) 33vw, 18vw"

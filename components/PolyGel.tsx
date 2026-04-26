@@ -112,7 +112,7 @@ export default function PolyGel() {
           >
             <CldImage
               src="mealma/polygel"
-              alt="MeAlma PolyGel — מבנה גמיש לבנייה מקצועית"
+              alt="פוליג׳ל MeAlma · מי אלמה — מבנה גמיש לבנייה מקצועית"
               fill
               sizes="(max-width: 768px) 92vw, 70vw"
               style={{
