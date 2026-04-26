@@ -111,18 +111,20 @@ export default function ColorCard({ sku }: Props) {
           object-fit: cover;
           display: block;
           transform-origin: 50% 18%;
-          transition: transform 0.45s var(--ease);
+          transition: transform 0.45s var(--ease), filter 0.45s var(--ease);
           backface-visibility: hidden;
         }
         @media (hover: hover) {
           .card-image-wrap:hover :global(.card-image) {
             transform: scale(1.75);
-            will-change: transform;
+            filter: brightness(1.12) contrast(1.05);
+            will-change: transform, filter;
           }
         }
         .card-image-wrap.is-zoomed :global(.card-image) {
           transform: scale(1.75);
-          will-change: transform;
+          filter: brightness(1.12) contrast(1.05);
+          will-change: transform, filter;
         }
         .card-code {
           position: absolute;
