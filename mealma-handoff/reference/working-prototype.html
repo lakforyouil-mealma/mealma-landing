@@ -1,0 +1,1084 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MeAlma — Designed for Perfection</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300&family=Heebo:wght@200;300;400;500&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --cream: #F5EFE7;
+  --cream-soft: #FAF6F0;
+  --beige: #E8D9C7;
+  --beige-deep: #C9A88A;
+  --espresso: #2A1F18;
+  --espresso-soft: #4A3A2E;
+  --accent-lilac: #D4C4DC;
+  --hairline: rgba(42, 31, 24, 0.12);
+  --ease: cubic-bezier(0.32, 0.72, 0, 1);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Heebo', sans-serif;
+  font-weight: 300;
+  background: var(--cream);
+  color: var(--espresso);
+  line-height: 1.6;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.serif { font-family: 'Cormorant Garamond', serif; }
+
+/* ========== NAV ========== */
+nav {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 100;
+  padding: 24px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  mix-blend-mode: difference;
+  color: white;
+  pointer-events: none;
+}
+nav .wordmark {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 22px;
+  font-weight: 400;
+  letter-spacing: 0.08em;
+}
+nav .nav-meta {
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  opacity: 0.7;
+}
+
+/* ========== HERO ========== */
+.hero {
+  position: relative;
+  height: 500vh;
+}
+
+.hero-sticky {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+/* Bottom gradient ensures chapter 4 text always reads, even when zoomed bottle crosses */
+.hero-sticky::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 240px;
+  background: linear-gradient(to top, var(--cream) 30%, rgba(245, 239, 231, 0));
+  pointer-events: none;
+  z-index: 6;
+}
+
+/* Top gradient for chapter 1 readability */
+.hero-sticky::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 200px;
+  background: linear-gradient(to bottom, var(--cream) 20%, rgba(245, 239, 231, 0));
+  pointer-events: none;
+  z-index: 6;
+}
+
+/* Decorative elements */
+.hero-grid-line {
+  position: absolute;
+  background: var(--hairline);
+  pointer-events: none;
+  z-index: 1;
+}
+.hero-grid-line.v-left { right: 40px; top: 0; bottom: 0; width: 1px; }
+.hero-grid-line.v-right { left: 40px; top: 0; bottom: 0; width: 1px; }
+.hero-grid-line.h-top { left: 40px; right: 40px; top: 80px; height: 1px; }
+.hero-grid-line.h-bottom { left: 40px; right: 40px; bottom: 80px; height: 1px; }
+
+.shade-marker {
+  position: absolute;
+  top: 100px;
+  right: 60px;
+  z-index: 15;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--espresso-soft);
+}
+.shade-dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--accent-lilac);
+  box-shadow: 0 0 0 1px var(--hairline);
+}
+
+.scroll-indicator {
+  position: absolute;
+  bottom: 40px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  font-size: 10px;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--espresso-soft);
+  z-index: 15;
+}
+.scroll-line {
+  width: 1px;
+  height: 40px;
+  background: linear-gradient(to bottom, var(--espresso-soft), transparent);
+  animation: scrollPulse 2.4s var(--ease) infinite;
+}
+@keyframes scrollPulse {
+  0% { transform: scaleY(0); transform-origin: top; }
+  50% { transform: scaleY(1); transform-origin: top; }
+  51% { transform: scaleY(1); transform-origin: bottom; }
+  100% { transform: scaleY(0); transform-origin: bottom; }
+}
+
+/* Bottle stage — outer container handles centering only */
+.bottle-stage {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 38vw;
+  max-width: 460px;
+  height: 75vh;
+  max-height: 720px;
+  z-index: 3;
+  pointer-events: none;
+}
+
+/* Inner zoom layer — handles the chapter 4 zoom */
+.bottle-zoom {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-origin: 50% 22%; /* near the brush/neck area at top of bottle */
+  will-change: transform;
+}
+
+.bottle-image {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  height: 100%;
+  width: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 30px 60px rgba(42, 31, 24, 0.12));
+  will-change: transform, opacity, filter;
+}
+
+.bottle-closed { z-index: 5; }
+.bottle-open { z-index: 4; opacity: 0; }
+
+/* Chapter text blocks */
+.chapter {
+  position: absolute;
+  z-index: 20;
+  width: 100%;
+  max-width: 1200px;
+  padding: 0 80px;
+  pointer-events: none;
+  text-shadow: 0 0 40px rgba(245, 239, 231, 0.6);
+}
+
+.chapter-eyebrow {
+  font-size: 10px;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  color: var(--espresso-soft);
+  margin-bottom: 20px;
+  font-weight: 400;
+}
+
+.chapter-headline {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 300;
+  font-size: clamp(48px, 7vw, 96px);
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  color: var(--espresso);
+  margin-bottom: 24px;
+}
+
+.chapter-body {
+  font-size: 17px;
+  font-weight: 300;
+  line-height: 1.65;
+  color: var(--espresso-soft);
+  max-width: 380px;
+}
+
+/* Chapters live in safe gutters on either side of the bottle (which occupies center 38vw) */
+
+/* Chapter 1 - top, full width but bottle sits below */
+.chapter-1 {
+  top: 8vh;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+  width: 90%;
+  max-width: 720px;
+}
+.chapter-1 .chapter-body { margin: 0 auto; }
+.chapter-1 .chapter-headline {
+  font-size: clamp(40px, 5.5vw, 80px);
+  font-style: italic;
+  font-weight: 300;
+}
+
+/* Chapter 2 - right gutter (right side of bottle) */
+.chapter-2 {
+  top: 50%;
+  right: 4vw;
+  transform: translateY(-50%);
+  text-align: right;
+  width: 27vw;
+  max-width: 360px;
+  padding: 0;
+}
+
+/* Chapter 3 - left gutter (left side of bottle) */
+.chapter-3 {
+  top: 50%;
+  left: 4vw;
+  transform: translateY(-50%);
+  text-align: left;
+  width: 27vw;
+  max-width: 360px;
+  padding: 0;
+}
+
+/* Chapter 4 - bottom centered with CTAs */
+.chapter-4 {
+  bottom: 4vh;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+  pointer-events: auto;
+  width: 90%;
+  max-width: 720px;
+  padding: 0;
+}
+.chapter-4 .chapter-headline {
+  font-size: clamp(32px, 4vw, 56px);
+}
+.chapter-4 .chapter-body { margin: 0 auto 24px; max-width: 420px; }
+
+.cta-row {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 32px;
+  font-family: 'Heebo', sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  text-decoration: none;
+  border: 1px solid;
+  cursor: pointer;
+  transition: all 0.4s var(--ease);
+  background: transparent;
+}
+.btn-primary {
+  background: var(--espresso);
+  color: var(--cream);
+  border-color: var(--espresso);
+}
+.btn-primary:hover {
+  background: var(--espresso-soft);
+  transform: translateY(-2px);
+}
+.btn-secondary {
+  color: var(--espresso);
+  border-color: var(--espresso);
+}
+.btn-secondary:hover {
+  background: var(--espresso);
+  color: var(--cream);
+  transform: translateY(-2px);
+}
+.btn-arrow {
+  display: inline-block;
+  transition: transform 0.3s var(--ease);
+}
+.btn:hover .btn-arrow { transform: translateX(-4px); }
+
+/* Feature callouts (chapter 3) */
+.features-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-top: 32px;
+}
+.features-list li {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-size: 15px;
+  color: var(--espresso);
+  opacity: 0;
+  transform: translateY(10px);
+  transition: all 0.6s var(--ease);
+}
+.features-list .num {
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-size: 14px;
+  color: var(--espresso-soft);
+  width: 24px;
+}
+.features-list .divider {
+  width: 24px;
+  height: 1px;
+  background: var(--hairline);
+}
+
+/* ========== COLLECTION (horizontal scroll pan) ========== */
+.section-collection {
+  position: relative;
+  height: 280vh;
+  background: var(--cream-soft);
+}
+.collection-sticky {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.collection-header {
+  padding: 80px 60px 40px;
+  text-align: center;
+  z-index: 2;
+}
+.collection-eyebrow {
+  font-size: 10px;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  color: var(--espresso-soft);
+  margin-bottom: 20px;
+}
+.collection-headline {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 300;
+  font-style: italic;
+  font-size: clamp(36px, 5vw, 64px);
+  line-height: 1.1;
+  color: var(--espresso);
+}
+.collection-track-wrap {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  position: relative;
+  min-height: 280px;
+}
+.collection-track-wrap::before,
+.collection-track-wrap::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 120px;
+  z-index: 3;
+  pointer-events: none;
+}
+.collection-track-wrap::before {
+  right: 0;
+  background: linear-gradient(to left, var(--cream-soft), transparent);
+}
+.collection-track-wrap::after {
+  left: 0;
+  background: linear-gradient(to right, var(--cream-soft), transparent);
+}
+.collection-track {
+  position: relative;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  will-change: transform;
+}
+.collection-track img {
+  height: 100%;
+  width: auto;
+  max-height: 60vh;
+  object-fit: contain;
+  user-select: none;
+  -webkit-user-drag: none;
+  display: block;
+}
+.collection-footer {
+  padding: 40px 60px 80px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--espresso-soft);
+  border-top: 1px solid var(--hairline);
+  margin: 0 60px;
+  z-index: 2;
+}
+.collection-counter {
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-size: 14px;
+  letter-spacing: 0.05em;
+  text-transform: none;
+  color: var(--espresso);
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+.counter-sep {
+  color: var(--espresso-soft);
+  margin-left: 4px;
+}
+
+@media (max-width: 768px) {
+  .section-collection { height: 220vh; }
+  .collection-header { padding: 40px 24px 24px; }
+  .collection-footer {
+    margin: 0 24px;
+    padding: 24px 0 40px;
+    font-size: 10px;
+  }
+  .collection-track-wrap::before,
+  .collection-track-wrap::after { width: 60px; }
+}
+.section {
+  padding: 120px 40px;
+  position: relative;
+}
+
+.section-story {
+  background: var(--cream-soft);
+  text-align: center;
+}
+.story-inner {
+  max-width: 640px;
+  margin: 0 auto;
+}
+.story-eyebrow {
+  font-size: 10px;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  color: var(--espresso-soft);
+  margin-bottom: 32px;
+}
+.story-headline {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 300;
+  font-size: clamp(36px, 5vw, 56px);
+  line-height: 1.15;
+  margin-bottom: 32px;
+  font-style: italic;
+}
+.story-body {
+  font-size: 16px;
+  line-height: 1.8;
+  color: var(--espresso-soft);
+}
+
+/* Features grid */
+.section-features {
+  background: var(--cream);
+  border-top: 1px solid var(--hairline);
+  border-bottom: 1px solid var(--hairline);
+}
+.features-grid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0;
+}
+.feature {
+  padding: 40px 32px;
+  border-right: 1px solid var(--hairline);
+  text-align: right;
+}
+.feature:last-child { border-right: none; }
+.feature-num {
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-size: 14px;
+  color: var(--beige-deep);
+  margin-bottom: 60px;
+}
+.feature-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 26px;
+  font-weight: 400;
+  line-height: 1.2;
+  margin-bottom: 12px;
+}
+.feature-desc {
+  font-size: 13px;
+  color: var(--espresso-soft);
+  line-height: 1.6;
+}
+
+/* Suppliers CTA */
+.section-suppliers {
+  background: var(--espresso);
+  color: var(--cream);
+  text-align: center;
+  padding: 160px 40px;
+}
+.suppliers-inner {
+  max-width: 720px;
+  margin: 0 auto;
+}
+.suppliers-eyebrow {
+  font-size: 10px;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  color: var(--beige-deep);
+  margin-bottom: 32px;
+}
+.suppliers-headline {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 300;
+  font-size: clamp(40px, 6vw, 72px);
+  line-height: 1.1;
+  font-style: italic;
+  margin-bottom: 48px;
+  color: var(--cream);
+}
+.section-suppliers .btn-primary {
+  background: var(--cream);
+  color: var(--espresso);
+  border-color: var(--cream);
+}
+.section-suppliers .btn-primary:hover {
+  background: var(--beige);
+  border-color: var(--beige);
+}
+
+/* Footer */
+footer {
+  background: var(--cream);
+  padding: 80px 40px 40px;
+  border-top: 1px solid var(--hairline);
+}
+.footer-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+.footer-brand {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 32px;
+  font-weight: 300;
+  letter-spacing: 0.04em;
+}
+.footer-tagline {
+  font-style: italic;
+  font-size: 12px;
+  color: var(--espresso-soft);
+  margin-top: 4px;
+}
+.footer-meta {
+  text-align: left;
+  font-size: 13px;
+  color: var(--espresso-soft);
+  line-height: 2;
+}
+.footer-meta a {
+  color: var(--espresso);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.3s var(--ease);
+}
+.footer-meta a:hover {
+  border-bottom-color: var(--espresso);
+}
+.footer-bottom {
+  max-width: 1200px;
+  margin: 60px auto 0;
+  padding-top: 24px;
+  border-top: 1px solid var(--hairline);
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  color: var(--espresso-soft);
+  text-transform: uppercase;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  nav { padding: 16px 20px; }
+  nav .nav-meta { display: none; }
+  nav .wordmark { font-size: 18px; }
+
+  .hero { height: 420vh; }
+
+  /* Bottle: smaller and shifted DOWN so text stacks above it cleanly */
+  .bottle-stage {
+    width: 60vw;
+    max-width: 280px;
+    height: 42vh;
+    max-height: 380px;
+    top: 58%; /* shifted down to leave room for text above */
+  }
+
+  .chapter { padding: 0 20px; }
+
+  /* Chapter 1: text top, bottle below — already fine, just tighten */
+  .chapter-1 {
+    top: 7vh;
+  }
+  .chapter-1 .chapter-headline {
+    font-size: clamp(28px, 8vw, 40px);
+  }
+  .chapter-1 .chapter-body {
+    font-size: 14px;
+  }
+
+  /* Chapters 2 & 3: stack ABOVE the bottle (which is at 58% top) */
+  .chapter-2, .chapter-3 {
+    top: 8vh;
+    bottom: auto;
+    left: 0;
+    right: 0;
+    width: 100%;
+    max-width: 100%;
+    transform: none;
+    text-align: center;
+    padding: 0 24px;
+  }
+  .chapter-2 .chapter-headline,
+  .chapter-3 .chapter-headline {
+    font-size: clamp(28px, 8vw, 40px);
+  }
+  .chapter-2 .chapter-body,
+  .chapter-3 .chapter-body {
+    font-size: 14px;
+    margin: 0 auto;
+    max-width: 320px;
+  }
+  .features-list { align-items: center; font-size: 13px; }
+
+  /* Chapter 4: bottom strip with small bottle still above */
+  .chapter-4 {
+    bottom: 4vh;
+    width: 100%;
+    padding: 0 20px;
+  }
+  .chapter-4 .chapter-headline {
+    font-size: clamp(24px, 6.5vw, 36px);
+  }
+  .chapter-4 .chapter-body { font-size: 13px; margin-bottom: 18px; }
+
+  .btn { padding: 12px 20px; font-size: 13px; }
+  .cta-row { gap: 10px; }
+
+  .features-grid { grid-template-columns: 1fr 1fr; }
+  .feature { border-right: none; border-bottom: 1px solid var(--hairline); padding: 32px 24px; }
+  .feature:nth-child(2n) { border-left: none; }
+  .feature:nth-child(2n+1) { border-left: 1px solid var(--hairline); }
+
+  .footer-inner { flex-direction: column; }
+  .footer-meta { text-align: right; }
+
+  .shade-marker { display: none; }
+  .hero-grid-line { display: none; }
+
+  /* Collection: more compact on mobile */
+  .section-collection { height: 240vh; }
+  .collection-header { padding: 32px 20px 16px; }
+  .collection-headline { font-size: clamp(28px, 7vw, 40px); }
+  .collection-track { height: 60%; }
+  .collection-footer {
+    margin: 0 20px;
+    padding: 20px 0 32px;
+    font-size: 9px;
+  }
+  .collection-track-wrap::before,
+  .collection-track-wrap::after { width: 40px; }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <div class="wordmark">MeAlma</div>
+  <div class="nav-meta">EST · ISRAEL</div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-sticky">
+
+    <!-- Decorative grid -->
+    <div class="hero-grid-line v-left"></div>
+    <div class="hero-grid-line v-right"></div>
+    <div class="hero-grid-line h-top"></div>
+    <div class="hero-grid-line h-bottom"></div>
+
+    <!-- Shade marker -->
+    <div class="shade-marker">
+      <span>SHADE 308</span>
+      <div class="shade-dot"></div>
+    </div>
+
+    <!-- Bottle stage -->
+    <div class="bottle-stage">
+      <div class="bottle-zoom" id="bottleZoom">
+        <img class="bottle-image bottle-closed" id="bottleClosed" alt="MeAlma 308" />
+        <img class="bottle-image bottle-open" id="bottleOpen" alt="MeAlma 308 open" />
+      </div>
+    </div>
+
+    <!-- Chapter 1: Brand intro -->
+    <div class="chapter chapter-1" id="chapter1">
+      <div class="chapter-eyebrow">MeAlma · גוון 308</div>
+      <h1 class="chapter-headline serif">דיוק שמרגיש<br/>כמו יוקרה</h1>
+      <p class="chapter-body">מותג ג׳ל מקצועי. נבנה לטכנאיות שלא מתפשרות.</p>
+    </div>
+
+    <!-- Chapter 2: The formula -->
+    <div class="chapter chapter-2" id="chapter2">
+      <div class="chapter-eyebrow">הפורמולה · 01</div>
+      <h2 class="chapter-headline serif">פיגמנט מלא<br/>בשכבה אחת</h2>
+      <p class="chapter-body">כיסוי מלא במריחה אחת. מרקם נשלט שלא נוזל. ייבוש 30–60 שניות בכל מנורת UV/LED.</p>
+    </div>
+
+    <!-- Chapter 3: The work -->
+    <div class="chapter chapter-3" id="chapter3">
+      <div class="chapter-eyebrow">העבודה · 02</div>
+      <h2 class="chapter-headline serif">שליטה<br/>בכל תנועה</h2>
+      <ul class="features-list" id="featuresList">
+        <li><span class="num">01</span><span class="divider"></span>כיסוי בשכבה אחת</li>
+        <li><span class="num">02</span><span class="divider"></span>14+ ימי עמידות</li>
+        <li><span class="num">03</span><span class="divider"></span>ללא TPO</li>
+        <li><span class="num">04</span><span class="divider"></span>שליטה מלאה במריחה</li>
+      </ul>
+    </div>
+
+    <!-- Chapter 4: Collection / CTAs -->
+    <div class="chapter chapter-4" id="chapter4">
+      <div class="chapter-eyebrow">הקולקציה · 03</div>
+      <h2 class="chapter-headline serif">70 גוונים.<br/>שתי קולקציות.</h2>
+      <p class="chapter-body">Winter ו־People&rsquo;s Choice. צבעים שמדברים בעד עצמם.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://wa.me/972547778055" target="_self">
+          קבלו הצעת שיתוף פעולה
+          <span class="btn-arrow">←</span>
+        </a>
+        <a class="btn btn-secondary" href="#story">
+          גלו את הקולקציה
+          <span class="btn-arrow">←</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Scroll indicator (only on chapter 1) -->
+    <div class="scroll-indicator" id="scrollIndicator">
+      <span>גלילה</span>
+      <div class="scroll-line"></div>
+    </div>
+
+  </div>
+</section>
+
+<!-- PEOPLE'S CHOICE COLLECTION — horizontal scroll pan -->
+<section class="section-collection" id="collection">
+  <div class="collection-sticky">
+    <div class="collection-header">
+      <div class="collection-eyebrow">קולקציה · People&rsquo;s Choice</div>
+      <h2 class="collection-headline serif">12 גוונים<br/>שנבחרו על ידכן</h2>
+    </div>
+    <div class="collection-track-wrap">
+      <div class="collection-track" id="collectionTrack">
+        <img src="" id="collectionImg" alt="MeAlma People's Choice 301-312" />
+      </div>
+    </div>
+    <div class="collection-footer">
+      <span class="collection-counter"><span dir="ltr" id="collectionCounter">301</span><span class="counter-sep"> / 312</span></span>
+      <span class="collection-hint">גללו לחקירת הקולקציה</span>
+    </div>
+  </div>
+</section>
+
+<!-- STORY -->
+<section class="section section-story" id="story">
+  <div class="story-inner">
+    <div class="story-eyebrow">אודות המותג</div>
+    <h2 class="story-headline">נולד מתוך הצורך<br/>של אנשי המקצוע</h2>
+    <p class="story-body">
+      MeAlma הוא מותג מוצרי ציפורניים מקצועיים, שנבנה סביב שילוב של ביצועים גבוהים ואסתטיקה נקייה. המוצרים מפותחים לשימוש יומיומי של טכנאיות, עם דגש על פיגמנט, שליטה ונוחות עבודה. המותג שם דגש על חוויית שימוש, נראות פרימיום ותוצאה עקבית בכל מריחה.
+    </p>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="section section-features">
+  <div class="features-grid">
+    <div class="feature">
+      <div class="feature-num">01</div>
+      <h3 class="feature-title">כיסוי<br/>בשכבה אחת</h3>
+      <p class="feature-desc">פיגמנט גבוה במיוחד שמכסה במריחה הראשונה.</p>
+    </div>
+    <div class="feature">
+      <div class="feature-num">02</div>
+      <h3 class="feature-title">14+ ימי<br/>עמידות</h3>
+      <p class="feature-desc">פורמולה מתקדמת לעמידות מקצועית.</p>
+    </div>
+    <div class="feature">
+      <div class="feature-num">03</div>
+      <h3 class="feature-title">ללא<br/>TPO</h3>
+      <p class="feature-desc">תואם תקנות EU המחמירות לקוסמטיקה.</p>
+    </div>
+    <div class="feature">
+      <div class="feature-num">04</div>
+      <h3 class="feature-title">שליטה<br/>מלאה</h3>
+      <p class="feature-desc">מרקם נשלט. מברשת מאוזנת. תוצאה אחידה.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SUPPLIERS -->
+<section class="section section-suppliers">
+  <div class="suppliers-inner">
+    <div class="suppliers-eyebrow">לספקים וסיטונאים</div>
+    <h2 class="suppliers-headline">מותג שנבנה<br/>לטכנאיות, לא לפשרות.</h2>
+    <a class="btn btn-primary" href="https://wa.me/972547778055" target="_self">
+      קבלו הצעת שיתוף פעולה
+      <span class="btn-arrow">←</span>
+    </a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div>
+      <div class="footer-brand">MeAlma</div>
+      <div class="footer-tagline">Designed for Perfection</div>
+    </div>
+    <div class="footer-meta">
+      <a href="https://wa.me/972547778055" target="_self">WhatsApp · 054-777-8055</a><br/>
+      <a href="mailto:Sharon@lakforyou.com">Sharon@lakforyou.com</a><br/>
+      <a href="https://instagram.com/lakforyou.il" target="_self">@lakforyou.il</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>mealma.co.il</span>
+    <span>© 2026 MeAlma</span>
+  </div>
+</footer>
+
+<script src="image_data.js"></script>
+<script>
+// Inject image sources
+document.getElementById('bottleClosed').src = window.IMG_CLOSED;
+document.getElementById('bottleOpen').src = window.IMG_OPEN;
+document.getElementById('collectionImg').src = window.IMG_COLLECTION;
+
+// ========== SCROLL DRIVER ==========
+const hero = document.querySelector('.hero');
+const bottleStage = document.querySelector('.bottle-stage');
+const bottleZoom = document.getElementById('bottleZoom');
+const bottleClosed = document.getElementById('bottleClosed');
+const bottleOpen = document.getElementById('bottleOpen');
+const ch1 = document.getElementById('chapter1');
+const ch2 = document.getElementById('chapter2');
+const ch3 = document.getElementById('chapter3');
+const ch4 = document.getElementById('chapter4');
+const featuresList = document.getElementById('featuresList');
+const scrollIndicator = document.getElementById('scrollIndicator');
+
+const lerp = (a, b, t) => a + (b - a) * t;
+const clamp = (v, min, max) => Math.max(min, Math.min(max, v));
+const smooth = t => t * t * (3 - 2 * t); // smoothstep
+
+// Map a value from one range to another with clamping + smoothing
+function range(value, inStart, inEnd, outStart = 0, outEnd = 1, ease = true) {
+  const t = clamp((value - inStart) / (inEnd - inStart), 0, 1);
+  const eased = ease ? smooth(t) : t;
+  return lerp(outStart, outEnd, eased);
+}
+
+let currentScroll = 0;
+let targetScroll = 0;
+
+function update() {
+  const heroTop = hero.offsetTop;
+  const heroHeight = hero.offsetHeight;
+  const viewportHeight = window.innerHeight;
+  const scrollY = window.scrollY;
+
+  // Progress within hero (0 = start, 1 = end)
+  const progress = clamp(
+    (scrollY - heroTop) / (heroHeight - viewportHeight),
+    0, 1
+  );
+
+  // ========== BOTTLE TRANSFORMS ==========
+  // RULE: Bottle stays DEAD CENTER. Never moves horizontally. Never rotates.
+  // The only transform is:
+  //   - Cross-fade closed → open at chapter 2-3 transition
+  //   - Final zoom + upward shift in chapter 4 to focus on the brush + gel color
+  //     (the brush is at the TOP of the open bottle photo, so we zoom + shift DOWN
+  //      so the brush ends up centered in the viewport)
+
+  // Chapter 4 zoom progression — zooms into brush/gel area at top of open bottle
+  // Transform origin set in CSS to 50% 22% so zoom focuses on the brush
+  const zoomScale = range(progress, 0.72, 1.00, 1.0, 1.65);
+  bottleZoom.style.transform = `scale(${zoomScale})`;
+
+  // ----- Closed bottle -----
+  const closedOpacity = range(progress, 0.32, 0.46, 1, 0);
+  const closedBlur = range(progress, 0.32, 0.46, 0, 6);
+  bottleClosed.style.opacity = closedOpacity;
+  bottleClosed.style.filter = `drop-shadow(0 30px 60px rgba(42, 31, 24, 0.12)) blur(${closedBlur}px)`;
+  bottleClosed.style.transform = `translate(-50%, -50%)`;
+
+  // ----- Open bottle -----
+  const openOpacity = range(progress, 0.38, 0.55, 0, 1);
+  bottleOpen.style.opacity = openOpacity;
+  bottleOpen.style.transform = `translate(-50%, -50%)`;
+
+  // ========== CHAPTER FADES ==========
+  // Each chapter fades in then fades out as next one enters
+
+  // Chapter 1: visible 0 - 0.18, fades out 0.15 - 0.22
+  const ch1Op = clamp(
+    range(progress, 0, 0.05, 0, 1, false) * range(progress, 0.18, 0.25, 1, 0, false),
+    0, 1
+  );
+  const ch1Y = range(progress, 0.18, 0.25, 0, -30);
+  ch1.style.opacity = ch1Op;
+  ch1.style.transform = `translateX(-50%) translateY(${ch1Y}px)`;
+
+  // Chapter 2: fades in 0.22 - 0.32, out 0.43 - 0.50
+  const ch2Op = clamp(
+    range(progress, 0.22, 0.32, 0, 1, false) * range(progress, 0.43, 0.50, 1, 0, false),
+    0, 1
+  );
+  const ch2Y = range(progress, 0.22, 0.32, 30, 0) + range(progress, 0.43, 0.50, 0, -30);
+  ch2.style.opacity = ch2Op;
+  ch2.style.transform = `translateY(calc(-50% + ${ch2Y}px))`;
+
+  // Chapter 3: fades in 0.50 - 0.60, out 0.68 - 0.75
+  const ch3Op = clamp(
+    range(progress, 0.50, 0.60, 0, 1, false) * range(progress, 0.68, 0.75, 1, 0, false),
+    0, 1
+  );
+  const ch3Y = range(progress, 0.50, 0.60, 30, 0) + range(progress, 0.68, 0.75, 0, -30);
+  ch3.style.opacity = ch3Op;
+  ch3.style.transform = `translateY(calc(-50% + ${ch3Y}px))`;
+
+  // Stagger feature list reveals
+  if (progress > 0.55) {
+    const items = featuresList.children;
+    for (let i = 0; i < items.length; i++) {
+      const itemProg = range(progress, 0.55 + i * 0.025, 0.62 + i * 0.025, 0, 1);
+      items[i].style.opacity = itemProg;
+      items[i].style.transform = `translateY(${(1 - itemProg) * 10}px)`;
+    }
+  }
+
+  // Chapter 4: fades in 0.78 - 0.88
+  const ch4Op = range(progress, 0.78, 0.92, 0, 1);
+  const ch4Y = range(progress, 0.78, 0.92, 30, 0);
+  ch4.style.opacity = ch4Op;
+  ch4.style.transform = `translateX(-50%) translateY(${ch4Y}px)`;
+
+  // Scroll indicator fades out fast
+  scrollIndicator.style.opacity = range(progress, 0, 0.08, 1, 0);
+
+  // ========== COLLECTION HORIZONTAL PAN ==========
+  const collection = document.getElementById('collection');
+  const track = document.getElementById('collectionTrack');
+  const collectionImg = document.getElementById('collectionImg');
+  const counter = document.getElementById('collectionCounter');
+  if (collection && track && collectionImg && collectionImg.complete && collectionImg.offsetWidth > 0) {
+    const cTop = collection.offsetTop;
+    const cHeight = collection.offsetHeight;
+    const cProgress = clamp((scrollY - cTop) / (cHeight - viewportHeight), 0, 1);
+
+    // Use actual rendered image width (much more reliable than computed math)
+    const imageWidth = collectionImg.offsetWidth;
+    const totalPan = Math.max(0, imageWidth - window.innerWidth);
+
+    // Image starts showing the LEFT side (bottle 301), pans LEFT to reveal RIGHT side (bottle 312)
+    const panX = lerp(0, -totalPan, smooth(cProgress));
+    track.style.transform = `translateX(${panX}px)`;
+
+    if (counter) {
+      const currentShade = Math.floor(301 + cProgress * 11);
+      counter.textContent = currentShade;
+    }
+  }
+}
+
+function tick() {
+  update();
+  requestAnimationFrame(tick);
+}
+
+// Use rAF loop for smoothness
+tick();
+
+// Re-fire on resize
+window.addEventListener('resize', update);
+</script>
+
+</body>
+</html>
