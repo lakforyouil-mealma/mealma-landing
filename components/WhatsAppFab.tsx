@@ -1,6 +1,7 @@
 'use client';
 
 import { WHATSAPP_URL } from '@/lib/constants';
+import { events } from '@/lib/analytics';
 
 export default function WhatsAppFab() {
   return (
@@ -8,6 +9,7 @@ export default function WhatsAppFab() {
       href={WHATSAPP_URL}
       aria-label="פתח שיחת וואטסאפ"
       className="wa-fab"
+      onClick={() => events.whatsappLead('fab')}
     >
       <svg
         viewBox="0 0 24 24"

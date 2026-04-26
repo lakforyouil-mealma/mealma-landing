@@ -4,6 +4,7 @@ import { useState } from 'react';
 import { CldImage } from 'next-cloudinary';
 import { useCart, MAX_PER_ITEM } from '@/lib/catalog/cart';
 import type { Sku } from '@/lib/catalog/types';
+import { events } from '@/lib/analytics';
 
 interface Props {
   sku: Sku;
@@ -24,7 +25,12 @@ export default function ColorCard({ sku }: Props) {
       <button
         type="button"
         className={`card-image-wrap${zoomed ? ' is-zoomed' : ''}`}
-        onClick={() => setZoomed((z) => !z)}
+        onClick={() => {
+          setZoomed((z) => {
+            if (!z) events.imageZoom(sku.code, sku.family);
+            return !z;
+          });
+        }}
         aria-label={`${zoomed ? 'הקטן' : 'הגדל'} ${display}`}
         aria-pressed={zoomed}
       >
@@ -53,7 +59,10 @@ export default function ColorCard({ sku }: Props) {
           type="button"
           className="qty-btn"
           aria-label={`הסר ${display}`}
-          onClick={() => remove(sku.family, sku.code)}
+          onClick={() => {
+            if (qty > 0) events.cartRemove(sku.code, sku.family, sku.price);
+            remove(sku.family, sku.code);
+          }}
           disabled={qty === 0}
         >
           −
@@ -63,7 +72,10 @@ export default function ColorCard({ sku }: Props) {
           type="button"
           className="qty-btn"
           aria-label={`הוסף ${display}`}
-          onClick={() => add(sku.family, sku.code)}
+          onClick={() => {
+            if (!atMax) events.cartAdd(sku.code, sku.family, sku.price);
+            add(sku.family, sku.code);
+          }}
           disabled={atMax}
         >
           +

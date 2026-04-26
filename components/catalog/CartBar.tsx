@@ -3,6 +3,7 @@
 import { AnimatePresence, motion } from 'framer-motion';
 import { useCart } from '@/lib/catalog/cart';
 import { buildWhatsAppHref } from '@/lib/catalog/whatsapp';
+import { events } from '@/lib/analytics';
 
 export default function CartBar() {
   const { totalItems, totalPrice, lines, clear } = useCart();
@@ -31,13 +32,21 @@ export default function CartBar() {
               <button
                 type="button"
                 className="cart-clear"
-                onClick={clear}
+                onClick={() => {
+                  events.cartClear();
+                  clear();
+                }}
                 aria-label="נקה סל"
               >
                 נקה
               </button>
             </div>
-            <a href={href} className="cart-checkout" aria-label="שלח הזמנה בוואטסאפ">
+            <a
+              href={href}
+              className="cart-checkout"
+              aria-label="שלח הזמנה בוואטסאפ"
+              onClick={() => events.cartCheckout(totalItems, totalPrice)}
+            >
               <svg
                 viewBox="0 0 24 24"
                 width="18"

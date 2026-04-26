@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from 'next';
 import { cormorant, heebo } from './fonts';
 import SmoothScroll from '@/components/SmoothScroll';
+import GoogleAnalytics from '@/components/GoogleAnalytics';
 import './globals.css';
 
 export const metadata: Metadata = {
@@ -44,6 +45,7 @@ export default function RootLayout({
         </a>
         <SmoothScroll />
         {children}
+        <GoogleAnalytics />
       </body>
     </html>
   );

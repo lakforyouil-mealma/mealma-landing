@@ -10,6 +10,7 @@ import {
   useMotionTemplate,
 } from 'framer-motion';
 import { WHATSAPP_URL } from '@/lib/constants';
+import { events } from '@/lib/analytics';
 
 export default function Hero() {
   const heroRef = useRef<HTMLElement>(null);
@@ -221,11 +222,16 @@ export default function Hero() {
                 href={WHATSAPP_URL}
                 className="btn btn-primary"
                 aria-label="פנייה בוואטסאפ — קבלו הצעת שיתוף פעולה"
+                onClick={() => events.whatsappLead('hero')}
               >
                 קבלו הצעת שיתוף פעולה
                 <span className="btn-arrow" aria-hidden="true">←</span>
               </a>
-              <a href="/catalog" className="btn btn-secondary">
+              <a
+                href="/catalog"
+                className="btn btn-secondary"
+                onClick={() => events.catalogOpen('hero')}
+              >
                 לקטלוג הצבעים
                 <span className="btn-arrow" aria-hidden="true">←</span>
               </a>

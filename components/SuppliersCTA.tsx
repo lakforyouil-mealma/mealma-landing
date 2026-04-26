@@ -1,6 +1,7 @@
 'use client';
 
 import { WHATSAPP_URL } from '@/lib/constants';
+import { events } from '@/lib/analytics';
 
 export default function SuppliersCTA() {
   return (
@@ -20,11 +21,16 @@ export default function SuppliersCTA() {
           href={WHATSAPP_URL}
           className="suppliers-btn"
           aria-label="פנייה בוואטסאפ — קבלו הצעת שיתוף פעולה"
+          onClick={() => events.whatsappLead('suppliers_cta')}
         >
           קבלו הצעת שיתוף פעולה
           <span aria-hidden="true">←</span>
         </a>
-        <a href="/catalog" className="suppliers-link">
+        <a
+          href="/catalog"
+          className="suppliers-link"
+          onClick={() => events.catalogOpen('suppliers_cta')}
+        >
           לקטלוג הצבעים המלא
         </a>
       </div>
