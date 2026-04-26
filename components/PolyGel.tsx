@@ -46,6 +46,9 @@ export default function PolyGel() {
     [30, 0, 0, -30]
   );
 
+  // Scroll hint — visible at start, fades quickly
+  const hintOp = useTransform(scrollYProgress, [0, 0.2], [1, 0]);
+
   return (
     <section
       ref={sectionRef}
@@ -129,6 +132,16 @@ export default function PolyGel() {
             </p>
           </motion.div>
         </div>
+
+        {/* Scroll hint — fades after intro */}
+        <motion.div
+          aria-hidden="true"
+          className="scroll-hint"
+          style={{ opacity: hintOp }}
+        >
+          <span>גללו למטה</span>
+          <span className="scroll-hint-line" />
+        </motion.div>
       </div>
 
       <style jsx>{`
