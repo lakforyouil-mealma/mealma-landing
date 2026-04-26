@@ -6,8 +6,6 @@ export default function WhatsAppFab() {
   return (
     <a
       href={WHATSAPP_URL}
-      target="_blank"
-      rel="noopener noreferrer"
       aria-label="פתח שיחת וואטסאפ"
       className="wa-fab"
     >

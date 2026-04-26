@@ -219,8 +219,6 @@ export default function Hero() {
             <div className="flex flex-wrap justify-center gap-3">
               <a
                 href={WHATSAPP_URL}
-                target="_blank"
-                rel="noopener noreferrer"
                 className="btn btn-primary"
                 aria-label="פנייה בוואטסאפ — קבלו הצעת שיתוף פעולה"
               >

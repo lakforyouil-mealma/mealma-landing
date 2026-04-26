@@ -18,8 +18,6 @@ export default function SuppliersCTA() {
         </h2>
         <a
           href={WHATSAPP_URL}
-          target="_blank"
-          rel="noopener noreferrer"
           className="suppliers-btn"
           aria-label="פנייה בוואטסאפ — קבלו הצעת שיתוף פעולה"
         >
