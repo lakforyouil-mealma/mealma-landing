@@ -4,11 +4,12 @@ export default function BrandStory() {
   return (
     <section
       id="story"
-      className="brand-story"
+      className="brand-story relative"
       aria-label="אודות המותג"
       style={{ background: 'var(--cream-soft)' }}
     >
-      <div className="story-inner mx-auto max-w-[640px] px-6 text-center">
+      <div aria-hidden="true" className="story-glow" />
+      <div className="story-inner relative z-10 mx-auto max-w-[640px] px-6 text-center">
         <div className="eyebrow mb-8">אודות המותג</div>
         <h2 className="serif story-headline">
           נולד מתוך הצורך
@@ -25,6 +26,15 @@ export default function BrandStory() {
       <style jsx>{`
         .brand-story {
           padding: 140px 24px;
+          overflow: hidden;
+        }
+        .story-glow {
+          position: absolute;
+          inset: 0;
+          pointer-events: none;
+          background:
+            radial-gradient(60% 50% at 50% 0%, rgba(204, 180, 167, 0.32) 0%, rgba(204, 180, 167, 0) 70%),
+            radial-gradient(40% 40% at 50% 100%, rgba(204, 180, 167, 0.18) 0%, rgba(204, 180, 167, 0) 75%);
         }
         .story-headline {
           font-style: italic;

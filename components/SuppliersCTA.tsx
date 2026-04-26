@@ -53,19 +53,19 @@ export default function SuppliersCTA() {
           gap: 10px;
           padding: 16px 32px;
           font-size: 13px;
-          font-weight: 400;
+          font-weight: 500;
           letter-spacing: 0.04em;
-          background: var(--cream);
+          background: var(--brand-gradient);
           color: var(--espresso);
-          border: 1px solid var(--cream);
-          transition: background 0.4s var(--ease), border-color 0.4s var(--ease),
-            transform 0.3s var(--ease);
+          border: 1px solid rgba(255, 255, 255, 0.4);
+          box-shadow: 0 14px 30px -12px rgba(204, 180, 167, 0.55);
+          transition: box-shadow 0.4s var(--ease), transform 0.3s var(--ease),
+            filter 0.4s var(--ease);
           min-height: 48px;
         }
         .suppliers-btn:hover {
-          background: var(--brand);
-          border-color: var(--brand);
-          color: var(--espresso);
+          filter: brightness(1.04);
+          box-shadow: 0 18px 36px -12px rgba(204, 180, 167, 0.7);
           transform: translateY(-2px);
         }
         .suppliers-btn span {

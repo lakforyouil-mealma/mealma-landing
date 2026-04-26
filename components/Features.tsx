@@ -47,8 +47,20 @@ export default function Features() {
       </div>
       <style jsx>{`
         .features {
+          position: relative;
           border-top: 1px solid var(--hairline);
           border-bottom: 1px solid var(--hairline);
+        }
+        .features::before {
+          content: '';
+          position: absolute;
+          top: -1px;
+          left: 50%;
+          transform: translateX(-50%);
+          width: clamp(120px, 18vw, 240px);
+          height: 2px;
+          background: linear-gradient(90deg, transparent, var(--brand) 50%, transparent);
+          pointer-events: none;
         }
         .features-grid {
           display: grid;
@@ -66,7 +78,10 @@ export default function Features() {
         .feature-num {
           font-style: italic;
           font-size: 14px;
-          color: var(--brand);
+          background: linear-gradient(135deg, var(--brand-deep), var(--brand));
+          -webkit-background-clip: text;
+          background-clip: text;
+          color: transparent;
           margin-bottom: 64px;
           letter-spacing: 0.04em;
         }

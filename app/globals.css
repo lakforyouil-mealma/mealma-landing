@@ -8,6 +8,10 @@
   --beige: #E8D9C7;
   --beige-deep: #C9A88A;
   --brand: #CCB4A7;
+  --brand-soft: #E2D2C9;
+  --brand-deep: #B89A8B;
+  --brand-gradient: linear-gradient(135deg, #CCB4A7 0%, #E2D2C9 55%, #FFFFFF 100%);
+  --brand-gradient-soft: linear-gradient(180deg, rgba(204, 180, 167, 0.18) 0%, rgba(255, 255, 255, 0) 100%);
   --espresso: #2A1F18;
   --espresso-soft: #4A3A2E;
   --accent-lilac: #D4C4DC;
@@ -84,6 +88,16 @@ img {
   font-weight: 600;
   text-shadow: 0 0 10px var(--cream), 0 0 18px var(--cream),
     0 0 30px var(--cream);
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+}
+.eyebrow::before {
+  content: '';
+  display: inline-block;
+  width: 22px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--brand-deep), var(--brand));
 }
 
 /* Legibility halo — cream glow around overlay text on top of bottles */
