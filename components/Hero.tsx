@@ -167,13 +167,13 @@ export default function Hero() {
         {/* Chapter 1 — top centered. Static wrapper for centering, motion.div for animation. */}
         <div className="chapter-shell chapter-1-shell">
           <motion.div style={{ opacity: ch1Op, y: ch1Y }} className="text-center">
-            <h1 className="serif chapter-1-headline">
+            <h2 className="serif chapter-1-headline">
               דיוק שמרגיש
               <br />
               כמו יוקרה
-            </h1>
+            </h2>
             <p className="chapter-1-body">
-              מותג ג׳ל מקצועי. נבנה לטכנאיות שלא מתפשרות.
+              MeAlma · מי אלמה — מותג לק ג׳ל מקצועי. נבנה לטכנאיות שלא מתפשרות.
             </p>
           </motion.div>
         </div>
@@ -213,7 +213,7 @@ export default function Hero() {
             style={{ opacity: ch4Op, y: ch4Y }}
             className="text-center"
           >
-            <div className="eyebrow mb-5">הקולקציה · 03</div>
+            <div className="eyebrow mb-5">קולקציית לק ג׳ל · 03</div>
             <h2 className="serif chapter-4-headline">
               70 גוונים. שתי קולקציות.
             </h2>

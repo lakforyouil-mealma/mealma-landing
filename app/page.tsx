@@ -9,10 +9,31 @@ import Features from '@/components/Features';
 import SuppliersCTA from '@/components/SuppliersCTA';
 import Footer from '@/components/Footer';
 import WhatsAppFab from '@/components/WhatsAppFab';
+import JsonLd from '@/components/JsonLd';
+import {
+  organizationSchema,
+  brandSchema,
+  websiteSchema,
+  homeBreadcrumbSchema,
+  faqSchema,
+} from '@/lib/seo';
 
 export default function HomePage() {
   return (
     <>
+      <JsonLd
+        id="ld-organization"
+        data={[
+          organizationSchema,
+          brandSchema,
+          websiteSchema,
+          homeBreadcrumbSchema,
+          faqSchema,
+        ]}
+      />
+      <h1 className="sr-only">
+        לק ג׳ל מקצועי — MeAlma מי אלמה
+      </h1>
       <Nav />
       <Hero />
       <ColorRubberBase />

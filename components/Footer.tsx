@@ -37,16 +37,21 @@ export default function Footer() {
           </a>
         </nav>
       </div>
+      <p className="footer-seo mx-auto max-w-[1280px] px-6 pt-10 text-[11px] tracking-[0.04em]">
+        MeAlma · מי אלמה — לק ג׳ל מקצועי לטכנאיות ציפורניים. פיגמנט מלא בשכבה
+        אחת, 14+ ימי עמידות, ללא TPO. קולקציית לק ג׳ל, <a href="/catalog">ראבר בייס בצבעים</a>,
+        בייס וטופ ופוליג׳ל — <a href="/catalog">לקטלוג הצבעים המלא</a>.
+      </p>
       <div
         className="footer-bottom mx-auto flex max-w-[1280px] justify-between px-6 pt-6 text-[11px] uppercase tracking-[0.1em]"
         style={{
           borderTop: '1px solid var(--hairline)',
-          marginTop: 56,
+          marginTop: 24,
           color: 'var(--espresso-soft)',
         }}
       >
         <span>mealma.co.il</span>
-        <span>© 2026 MeAlma</span>
+        <span>© 2026 MeAlma · מי אלמה</span>
       </div>
       <style jsx>{`
         .site-footer {
@@ -70,6 +75,19 @@ export default function Footer() {
           transition: border-color 0.3s var(--ease);
         }
         .footer-meta a:hover {
+          border-bottom-color: var(--espresso);
+        }
+        .footer-seo {
+          color: var(--espresso-soft);
+          line-height: 1.9;
+          font-weight: 300;
+        }
+        .footer-seo a {
+          color: var(--espresso);
+          border-bottom: 1px solid var(--hairline);
+          transition: border-color 0.3s var(--ease);
+        }
+        .footer-seo a:hover {
           border-bottom-color: var(--espresso);
         }
         @media (max-width: 768px) {
