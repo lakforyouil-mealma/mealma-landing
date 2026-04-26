@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from 'react';
 
-const RADIUS = 18;
+const RADIUS = 22;
 const CIRCUMFERENCE = 2 * Math.PI * RADIUS;
 
 export default function ScrollProgress() {
@@ -52,38 +52,42 @@ export default function ScrollProgress() {
       }}
     >
       <svg
-        viewBox="0 0 44 44"
-        width="44"
-        height="44"
+        viewBox="0 0 52 52"
+        width="52"
+        height="52"
         aria-hidden="true"
         focusable="false"
       >
         <circle
-          cx="22"
-          cy="22"
+          cx="26"
+          cy="26"
           r={RADIUS}
           fill="none"
-          stroke="rgba(42, 31, 24, 0.12)"
-          strokeWidth="2"
+          stroke="rgba(42, 31, 24, 0.18)"
+          strokeWidth="3"
         />
         <circle
-          cx="22"
-          cy="22"
+          cx="26"
+          cy="26"
           r={RADIUS}
           fill="none"
-          stroke="var(--brand-deep)"
-          strokeWidth="2"
+          stroke="var(--espresso)"
+          strokeWidth="3"
           strokeLinecap="round"
           strokeDasharray={CIRCUMFERENCE}
           strokeDashoffset={dashOffset}
-          transform="rotate(-90 22 22)"
+          transform="rotate(-90 26 26)"
           style={{ transition: 'stroke-dashoffset 0.18s linear' }}
         />
         <path
-          d={nearComplete ? 'M16 24 L22 18 L28 24' : 'M16 20 L22 26 L28 20'}
+          d={
+            nearComplete
+              ? 'M19 29 L26 22 L33 29'
+              : 'M19 23 L26 30 L33 23'
+          }
           fill="none"
           stroke="var(--espresso)"
-          strokeWidth="1.6"
+          strokeWidth="2.2"
           strokeLinecap="round"
           strokeLinejoin="round"
           style={{ transition: 'd 0.3s var(--ease)' }}
@@ -95,14 +99,16 @@ export default function ScrollProgress() {
           right: 20px;
           bottom: max(20px, env(safe-area-inset-bottom));
           z-index: 90;
-          width: 44px;
-          height: 44px;
+          width: 52px;
+          height: 52px;
           padding: 0;
-          border: 1px solid var(--hairline);
+          border: 1.5px solid var(--hairline-strong, rgba(42, 31, 24, 0.18));
           border-radius: 999px;
-          background: rgba(245, 239, 231, 0.92);
-          backdrop-filter: blur(10px);
-          box-shadow: 0 10px 24px -10px rgba(42, 31, 24, 0.22);
+          background: rgba(245, 239, 231, 0.98);
+          backdrop-filter: blur(12px);
+          box-shadow:
+            0 14px 30px -10px rgba(42, 31, 24, 0.32),
+            0 0 0 1px rgba(255, 255, 255, 0.6) inset;
           cursor: pointer;
           display: flex;
           align-items: center;
@@ -115,16 +121,17 @@ export default function ScrollProgress() {
         }
         .scroll-progress:hover {
           transform: translateY(-2px);
-          border-color: var(--hairline-strong);
-          box-shadow: 0 14px 30px -10px rgba(42, 31, 24, 0.28);
+          box-shadow:
+            0 18px 36px -10px rgba(42, 31, 24, 0.4),
+            0 0 0 1px rgba(255, 255, 255, 0.6) inset;
         }
         .scroll-progress:active {
           transform: translateY(0);
         }
         @media (max-width: 768px) {
           .scroll-progress {
-            width: 40px;
-            height: 40px;
+            width: 48px;
+            height: 48px;
             right: 16px;
             bottom: max(16px, env(safe-area-inset-bottom));
           }

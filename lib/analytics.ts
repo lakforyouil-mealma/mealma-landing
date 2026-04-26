@@ -24,6 +24,8 @@ export function track(event: string, params: Record<string, unknown> = {}) {
 export const events = {
   whatsappLead: (source: string) =>
     track('generate_lead', { method: 'whatsapp', source, currency: 'ILS' }),
+  phoneCall: (source: string) =>
+    track('generate_lead', { method: 'phone', source, currency: 'ILS' }),
   catalogOpen: (source: string) =>
     track('select_content', { content_type: 'catalog', source }),
   cartAdd: (code: string, family: string, price: number) =>

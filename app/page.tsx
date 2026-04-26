@@ -9,6 +9,7 @@ import Features from '@/components/Features';
 import SuppliersCTA from '@/components/SuppliersCTA';
 import Footer from '@/components/Footer';
 import WhatsAppFab from '@/components/WhatsAppFab';
+import PhoneFab from '@/components/PhoneFab';
 import JsonLd from '@/components/JsonLd';
 import {
   organizationSchema,
@@ -44,6 +45,7 @@ export default function HomePage() {
       <Features />
       <SuppliersCTA />
       <Footer />
+      <PhoneFab />
       <WhatsAppFab />
     </>
   );
