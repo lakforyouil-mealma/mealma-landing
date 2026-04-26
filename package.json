@@ -8,7 +8,8 @@
     "start": "next start",
     "lint": "next lint",
     "optimize-assets": "node scripts/optimize-assets.mjs",
-    "upload:cloudinary": "node scripts/upload-to-cloudinary.mjs"
+    "upload:cloudinary": "node scripts/upload-to-cloudinary.mjs",
+    "upload:catalog": "node scripts/upload-catalog.mjs"
   },
   "dependencies": {
     "cloudinary": "^2.10.0",

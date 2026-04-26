@@ -24,6 +24,9 @@ export default function SuppliersCTA() {
           קבלו הצעת שיתוף פעולה
           <span aria-hidden="true">←</span>
         </a>
+        <a href="/catalog" className="suppliers-link">
+          לקטלוג הצבעים המלא
+        </a>
       </div>
       <style jsx>{`
         .suppliers {
@@ -74,6 +77,21 @@ export default function SuppliersCTA() {
         }
         .suppliers-btn:hover span {
           transform: translateX(4px);
+        }
+        .suppliers-link {
+          display: inline-block;
+          margin-top: 22px;
+          font-size: 12px;
+          letter-spacing: 0.16em;
+          text-transform: uppercase;
+          color: var(--brand);
+          border-bottom: 1px solid rgba(204, 180, 167, 0.4);
+          padding-bottom: 2px;
+          transition: color 0.25s var(--ease), border-color 0.25s var(--ease);
+        }
+        .suppliers-link:hover {
+          color: var(--cream);
+          border-color: var(--cream);
         }
         @media (max-width: 768px) {
           .suppliers {

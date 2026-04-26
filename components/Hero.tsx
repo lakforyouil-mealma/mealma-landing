@@ -225,8 +225,8 @@ export default function Hero() {
                 קבלו הצעת שיתוף פעולה
                 <span className="btn-arrow" aria-hidden="true">←</span>
               </a>
-              <a href="#collection" className="btn btn-secondary">
-                גלו את הקולקציה
+              <a href="/catalog" className="btn btn-secondary">
+                לקטלוג הצבעים
                 <span className="btn-arrow" aria-hidden="true">←</span>
               </a>
             </div>

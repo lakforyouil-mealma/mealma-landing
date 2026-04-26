@@ -1,0 +1,698 @@
+{
+  "gel-color": {
+    "101": {
+      "public_id": "mealma/catalog/gel-color/101",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197022/mealma/catalog/gel-color/101.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 382004,
+      "format": "jpg"
+    },
+    "105": {
+      "public_id": "mealma/catalog/gel-color/105",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197023/mealma/catalog/gel-color/105.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 383333,
+      "format": "jpg"
+    },
+    "106": {
+      "public_id": "mealma/catalog/gel-color/106",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197024/mealma/catalog/gel-color/106.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 385786,
+      "format": "jpg"
+    },
+    "107": {
+      "public_id": "mealma/catalog/gel-color/107",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197024/mealma/catalog/gel-color/107.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 386259,
+      "format": "jpg"
+    },
+    "108": {
+      "public_id": "mealma/catalog/gel-color/108",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197025/mealma/catalog/gel-color/108.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 384071,
+      "format": "jpg"
+    },
+    "109": {
+      "public_id": "mealma/catalog/gel-color/109",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197026/mealma/catalog/gel-color/109.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 384544,
+      "format": "jpg"
+    },
+    "110": {
+      "public_id": "mealma/catalog/gel-color/110",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197027/mealma/catalog/gel-color/110.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 385362,
+      "format": "jpg"
+    },
+    "111": {
+      "public_id": "mealma/catalog/gel-color/111",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197028/mealma/catalog/gel-color/111.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 385856,
+      "format": "jpg"
+    },
+    "112": {
+      "public_id": "mealma/catalog/gel-color/112",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197028/mealma/catalog/gel-color/112.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 386180,
+      "format": "jpg"
+    },
+    "113": {
+      "public_id": "mealma/catalog/gel-color/113",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197029/mealma/catalog/gel-color/113.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 383860,
+      "format": "jpg"
+    },
+    "114": {
+      "public_id": "mealma/catalog/gel-color/114",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197030/mealma/catalog/gel-color/114.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 385793,
+      "format": "jpg"
+    },
+    "115": {
+      "public_id": "mealma/catalog/gel-color/115",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197031/mealma/catalog/gel-color/115.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 385843,
+      "format": "jpg"
+    },
+    "116": {
+      "public_id": "mealma/catalog/gel-color/116",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197032/mealma/catalog/gel-color/116.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 385386,
+      "format": "jpg"
+    },
+    "125": {
+      "public_id": "mealma/catalog/gel-color/125",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197032/mealma/catalog/gel-color/125.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 384559,
+      "format": "jpg"
+    },
+    "126": {
+      "public_id": "mealma/catalog/gel-color/126",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197033/mealma/catalog/gel-color/126.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 384546,
+      "format": "jpg"
+    },
+    "127": {
+      "public_id": "mealma/catalog/gel-color/127",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197034/mealma/catalog/gel-color/127.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 384330,
+      "format": "jpg"
+    },
+    "128": {
+      "public_id": "mealma/catalog/gel-color/128",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197035/mealma/catalog/gel-color/128.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 383794,
+      "format": "jpg"
+    },
+    "129": {
+      "public_id": "mealma/catalog/gel-color/129",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197036/mealma/catalog/gel-color/129.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 388919,
+      "format": "jpg"
+    },
+    "130": {
+      "public_id": "mealma/catalog/gel-color/130",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197036/mealma/catalog/gel-color/130.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 386996,
+      "format": "jpg"
+    },
+    "131": {
+      "public_id": "mealma/catalog/gel-color/131",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197037/mealma/catalog/gel-color/131.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 386635,
+      "format": "jpg"
+    },
+    "140": {
+      "public_id": "mealma/catalog/gel-color/140",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197038/mealma/catalog/gel-color/140.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 387013,
+      "format": "jpg"
+    },
+    "150": {
+      "public_id": "mealma/catalog/gel-color/150",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197039/mealma/catalog/gel-color/150.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 382420,
+      "format": "jpg"
+    },
+    "151": {
+      "public_id": "mealma/catalog/gel-color/151",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197040/mealma/catalog/gel-color/151.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 386884,
+      "format": "jpg"
+    },
+    "152": {
+      "public_id": "mealma/catalog/gel-color/152",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197041/mealma/catalog/gel-color/152.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 384952,
+      "format": "jpg"
+    },
+    "160": {
+      "public_id": "mealma/catalog/gel-color/160",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197042/mealma/catalog/gel-color/160.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 385706,
+      "format": "jpg"
+    },
+    "161": {
+      "public_id": "mealma/catalog/gel-color/161",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197043/mealma/catalog/gel-color/161.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 385838,
+      "format": "jpg"
+    },
+    "162": {
+      "public_id": "mealma/catalog/gel-color/162",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197043/mealma/catalog/gel-color/162.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 384772,
+      "format": "jpg"
+    },
+    "163": {
+      "public_id": "mealma/catalog/gel-color/163",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197044/mealma/catalog/gel-color/163.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 386807,
+      "format": "jpg"
+    },
+    "164": {
+      "public_id": "mealma/catalog/gel-color/164",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197045/mealma/catalog/gel-color/164.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 392482,
+      "format": "jpg"
+    },
+    "170": {
+      "public_id": "mealma/catalog/gel-color/170",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197046/mealma/catalog/gel-color/170.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 387557,
+      "format": "jpg"
+    },
+    "171": {
+      "public_id": "mealma/catalog/gel-color/171",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197046/mealma/catalog/gel-color/171.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 388195,
+      "format": "jpg"
+    },
+    "172": {
+      "public_id": "mealma/catalog/gel-color/172",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197047/mealma/catalog/gel-color/172.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 389477,
+      "format": "jpg"
+    },
+    "173": {
+      "public_id": "mealma/catalog/gel-color/173",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197048/mealma/catalog/gel-color/173.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 386503,
+      "format": "jpg"
+    },
+    "180": {
+      "public_id": "mealma/catalog/gel-color/180",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197049/mealma/catalog/gel-color/180.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 387848,
+      "format": "jpg"
+    },
+    "181": {
+      "public_id": "mealma/catalog/gel-color/181",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197050/mealma/catalog/gel-color/181.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 385446,
+      "format": "jpg"
+    },
+    "182": {
+      "public_id": "mealma/catalog/gel-color/182",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197050/mealma/catalog/gel-color/182.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 387328,
+      "format": "jpg"
+    },
+    "183": {
+      "public_id": "mealma/catalog/gel-color/183",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197051/mealma/catalog/gel-color/183.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 388417,
+      "format": "jpg"
+    },
+    "184": {
+      "public_id": "mealma/catalog/gel-color/184",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197052/mealma/catalog/gel-color/184.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 385230,
+      "format": "jpg"
+    },
+    "185": {
+      "public_id": "mealma/catalog/gel-color/185",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197053/mealma/catalog/gel-color/185.jpg",
+      "width": 1552,
+      "height": 2048,
+      "bytes": 179853,
+      "format": "jpg"
+    },
+    "190": {
+      "public_id": "mealma/catalog/gel-color/190",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197054/mealma/catalog/gel-color/190.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 386135,
+      "format": "jpg"
+    },
+    "199": {
+      "public_id": "mealma/catalog/gel-color/199",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197054/mealma/catalog/gel-color/199.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 383172,
+      "format": "jpg"
+    },
+    "201": {
+      "public_id": "mealma/catalog/gel-color/201",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197055/mealma/catalog/gel-color/201.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 384828,
+      "format": "jpg"
+    },
+    "210": {
+      "public_id": "mealma/catalog/gel-color/210",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197056/mealma/catalog/gel-color/210.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 383149,
+      "format": "jpg"
+    },
+    "220": {
+      "public_id": "mealma/catalog/gel-color/220",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197057/mealma/catalog/gel-color/220.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 386928,
+      "format": "jpg"
+    },
+    "221": {
+      "public_id": "mealma/catalog/gel-color/221",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197058/mealma/catalog/gel-color/221.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 388040,
+      "format": "jpg"
+    },
+    "222": {
+      "public_id": "mealma/catalog/gel-color/222",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197058/mealma/catalog/gel-color/222.jpg",
+      "width": 1552,
+      "height": 2048,
+      "bytes": 189422,
+      "format": "jpg"
+    },
+    "301": {
+      "public_id": "mealma/catalog/gel-color/301",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197059/mealma/catalog/gel-color/301.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 381880,
+      "format": "jpg"
+    },
+    "302": {
+      "public_id": "mealma/catalog/gel-color/302",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197060/mealma/catalog/gel-color/302.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 385106,
+      "format": "jpg"
+    },
+    "303": {
+      "public_id": "mealma/catalog/gel-color/303",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197061/mealma/catalog/gel-color/303.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 384888,
+      "format": "jpg"
+    },
+    "304": {
+      "public_id": "mealma/catalog/gel-color/304",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197062/mealma/catalog/gel-color/304.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 383140,
+      "format": "jpg"
+    },
+    "305": {
+      "public_id": "mealma/catalog/gel-color/305",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197063/mealma/catalog/gel-color/305.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 383223,
+      "format": "jpg"
+    },
+    "306": {
+      "public_id": "mealma/catalog/gel-color/306",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197063/mealma/catalog/gel-color/306.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 388617,
+      "format": "jpg"
+    },
+    "307": {
+      "public_id": "mealma/catalog/gel-color/307",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197064/mealma/catalog/gel-color/307.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 385774,
+      "format": "jpg"
+    },
+    "308": {
+      "public_id": "mealma/catalog/gel-color/308",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197065/mealma/catalog/gel-color/308.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 386010,
+      "format": "jpg"
+    },
+    "309": {
+      "public_id": "mealma/catalog/gel-color/309",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197066/mealma/catalog/gel-color/309.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 384305,
+      "format": "jpg"
+    },
+    "310": {
+      "public_id": "mealma/catalog/gel-color/310",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197067/mealma/catalog/gel-color/310.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 383947,
+      "format": "jpg"
+    },
+    "311": {
+      "public_id": "mealma/catalog/gel-color/311",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197068/mealma/catalog/gel-color/311.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 387485,
+      "format": "jpg"
+    },
+    "312": {
+      "public_id": "mealma/catalog/gel-color/312",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197069/mealma/catalog/gel-color/312.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 386472,
+      "format": "jpg"
+    },
+    "313": {
+      "public_id": "mealma/catalog/gel-color/313",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197070/mealma/catalog/gel-color/313.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 385086,
+      "format": "jpg"
+    },
+    "314": {
+      "public_id": "mealma/catalog/gel-color/314",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197071/mealma/catalog/gel-color/314.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 385004,
+      "format": "jpg"
+    },
+    "315": {
+      "public_id": "mealma/catalog/gel-color/315",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197071/mealma/catalog/gel-color/315.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 385285,
+      "format": "jpg"
+    },
+    "316": {
+      "public_id": "mealma/catalog/gel-color/316",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197072/mealma/catalog/gel-color/316.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 383906,
+      "format": "jpg"
+    },
+    "317": {
+      "public_id": "mealma/catalog/gel-color/317",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197073/mealma/catalog/gel-color/317.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 385868,
+      "format": "jpg"
+    },
+    "318": {
+      "public_id": "mealma/catalog/gel-color/318",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197074/mealma/catalog/gel-color/318.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 386027,
+      "format": "jpg"
+    },
+    "319": {
+      "public_id": "mealma/catalog/gel-color/319",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197074/mealma/catalog/gel-color/319.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 386099,
+      "format": "jpg"
+    },
+    "320": {
+      "public_id": "mealma/catalog/gel-color/320",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197075/mealma/catalog/gel-color/320.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 384618,
+      "format": "jpg"
+    },
+    "321": {
+      "public_id": "mealma/catalog/gel-color/321",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197076/mealma/catalog/gel-color/321.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 386045,
+      "format": "jpg"
+    },
+    "322": {
+      "public_id": "mealma/catalog/gel-color/322",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197077/mealma/catalog/gel-color/322.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 387513,
+      "format": "jpg"
+    }
+  },
+  "color-rubber-base": {
+    "501": {
+      "public_id": "mealma/catalog/color-rubber-base/501",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197078/mealma/catalog/color-rubber-base/501.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 386726,
+      "format": "jpg"
+    },
+    "502": {
+      "public_id": "mealma/catalog/color-rubber-base/502",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197079/mealma/catalog/color-rubber-base/502.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 388545,
+      "format": "jpg"
+    },
+    "503": {
+      "public_id": "mealma/catalog/color-rubber-base/503",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197080/mealma/catalog/color-rubber-base/503.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 389222,
+      "format": "jpg"
+    },
+    "504": {
+      "public_id": "mealma/catalog/color-rubber-base/504",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197080/mealma/catalog/color-rubber-base/504.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 390563,
+      "format": "jpg"
+    },
+    "505": {
+      "public_id": "mealma/catalog/color-rubber-base/505",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197081/mealma/catalog/color-rubber-base/505.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 391073,
+      "format": "jpg"
+    },
+    "506": {
+      "public_id": "mealma/catalog/color-rubber-base/506",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197082/mealma/catalog/color-rubber-base/506.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 391019,
+      "format": "jpg"
+    },
+    "507": {
+      "public_id": "mealma/catalog/color-rubber-base/507",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197083/mealma/catalog/color-rubber-base/507.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 389315,
+      "format": "jpg"
+    },
+    "508": {
+      "public_id": "mealma/catalog/color-rubber-base/508",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197083/mealma/catalog/color-rubber-base/508.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 389073,
+      "format": "jpg"
+    },
+    "509": {
+      "public_id": "mealma/catalog/color-rubber-base/509",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197084/mealma/catalog/color-rubber-base/509.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 389392,
+      "format": "jpg"
+    },
+    "510": {
+      "public_id": "mealma/catalog/color-rubber-base/510",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197085/mealma/catalog/color-rubber-base/510.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 391953,
+      "format": "jpg"
+    },
+    "511": {
+      "public_id": "mealma/catalog/color-rubber-base/511",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197086/mealma/catalog/color-rubber-base/511.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 386906,
+      "format": "jpg"
+    },
+    "512": {
+      "public_id": "mealma/catalog/color-rubber-base/512",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197086/mealma/catalog/color-rubber-base/512.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 385003,
+      "format": "jpg"
+    }
+  },
+  "base-top": {
+    "no-wipe-top-coat": {
+      "public_id": "mealma/catalog/base-top/no-wipe-top-coat",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197087/mealma/catalog/base-top/no-wipe-top-coat.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 391706,
+      "format": "jpg"
+    },
+    "rubber-base-coat": {
+      "public_id": "mealma/catalog/base-top/rubber-base-coat",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197202/mealma/catalog/base-top/rubber-base-coat.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 394332,
+      "format": "jpg"
+    }
+  },
+  "polygel": {
+    "601": {
+      "public_id": "mealma/catalog/polygel/601",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197089/mealma/catalog/polygel/601.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 498020,
+      "format": "jpg"
+    },
+    "602": {
+      "public_id": "mealma/catalog/polygel/602",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197090/mealma/catalog/polygel/602.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 466082,
+      "format": "jpg"
+    },
+    "603": {
+      "public_id": "mealma/catalog/polygel/603",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197090/mealma/catalog/polygel/603.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 481210,
+      "format": "jpg"
+    },
+    "604": {
+      "public_id": "mealma/catalog/polygel/604",
+      "secure_url": "https://res.cloudinary.com/dr1mam6qc/image/upload/v1777197091/mealma/catalog/polygel/604.jpg",
+      "width": 3000,
+      "height": 4000,
+      "bytes": 486688,
+      "format": "jpg"
+    }
+  }
+}
