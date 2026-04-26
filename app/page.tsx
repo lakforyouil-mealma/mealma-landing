@@ -8,6 +8,7 @@ import BrandStory from '@/components/BrandStory';
 import Features from '@/components/Features';
 import SuppliersCTA from '@/components/SuppliersCTA';
 import Footer from '@/components/Footer';
+import WhatsAppFab from '@/components/WhatsAppFab';
 
 export default function HomePage() {
   return (
@@ -22,6 +23,7 @@ export default function HomePage() {
       <Features />
       <SuppliersCTA />
       <Footer />
+      <WhatsAppFab />
     </>
   );
 }

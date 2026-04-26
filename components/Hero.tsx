@@ -219,6 +219,8 @@ export default function Hero() {
             <div className="flex flex-wrap justify-center gap-3">
               <a
                 href={WHATSAPP_URL}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="btn btn-primary"
                 aria-label="פנייה בוואטסאפ — קבלו הצעת שיתוף פעולה"
               >
@@ -236,10 +238,10 @@ export default function Hero() {
         {/* Scroll indicator */}
         <motion.div
           aria-hidden="true"
-          className="absolute bottom-10 left-1/2 z-[15] flex -translate-x-1/2 flex-col items-center gap-4 text-[10px] uppercase tracking-[0.3em]"
-          style={{ opacity: scrollHintOp, color: 'var(--espresso-soft)' }}
+          className="hero-scroll-hint absolute bottom-10 left-1/2 z-[15] flex -translate-x-1/2 flex-col items-center gap-4 uppercase"
+          style={{ opacity: scrollHintOp }}
         >
-          <span>גללו למטה</span>
+          <span className="hero-scroll-hint-text">גללו למטה</span>
           <span className="scroll-line block h-10 w-px" />
         </motion.div>
       </div>
@@ -416,10 +418,22 @@ export default function Hero() {
           transform: translateX(4px);
         }
 
+        .hero-scroll-hint {
+          color: var(--espresso);
+        }
+        :global(.hero-scroll-hint-text) {
+          font-size: 11px;
+          font-weight: 600;
+          letter-spacing: 0.3em;
+          text-shadow:
+            0 0 10px var(--cream-soft),
+            0 0 18px var(--cream-soft),
+            0 0 28px var(--cream-soft);
+        }
         .scroll-line {
           background: linear-gradient(
             to bottom,
-            var(--espresso-soft),
+            var(--brand-deep),
             transparent
           );
           animation: scrollPulse 2.4s var(--ease) infinite;

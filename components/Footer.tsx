@@ -26,7 +26,7 @@ export default function Footer() {
           />
         </div>
         <nav className="footer-meta" aria-label="פרטי קשר">
-          <a href={WHATSAPP_URL} aria-label="WhatsApp">
+          <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
             WhatsApp · {WHATSAPP_DISPLAY}
           </a>
           <br />
