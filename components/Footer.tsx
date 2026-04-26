@@ -75,7 +75,7 @@ export default function Footer() {
         }
         @media (max-width: 768px) {
           .site-footer {
-            padding: 56px 0 28px;
+            padding: 56px 0 calc(28px + env(safe-area-inset-bottom));
           }
           .footer-inner {
             flex-direction: column;

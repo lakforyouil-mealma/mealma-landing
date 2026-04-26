@@ -236,10 +236,10 @@ export default function Hero() {
         {/* Scroll indicator */}
         <motion.div
           aria-hidden="true"
-          className="absolute bottom-10 left-1/2 z-[15] hidden -translate-x-1/2 flex-col items-center gap-4 text-[10px] uppercase tracking-[0.3em] md:flex"
+          className="absolute bottom-10 left-1/2 z-[15] flex -translate-x-1/2 flex-col items-center gap-4 text-[10px] uppercase tracking-[0.3em]"
           style={{ opacity: scrollHintOp, color: 'var(--espresso-soft)' }}
         >
-          <span>גלילה</span>
+          <span>גללו למטה</span>
           <span className="scroll-line block h-10 w-px" />
         </motion.div>
       </div>

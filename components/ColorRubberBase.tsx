@@ -43,6 +43,9 @@ export default function ColorRubberBase() {
   const finalOp = useTransform(scrollYProgress, [0.55, 0.7, 0.94, 1], [0, 1, 1, 0]);
   const finalY = useTransform(scrollYProgress, [0.55, 0.7, 0.94, 1], [20, 0, 0, -20]);
 
+  // Scroll hint — visible at start, fades quickly
+  const hintOp = useTransform(scrollYProgress, [0, 0.2], [1, 0]);
+
   return (
     <section
       ref={sectionRef}
@@ -133,6 +136,16 @@ export default function ColorRubberBase() {
             <p className="crb-body">12 גוונים · גמישות מקצועית · אחיזה לאורך זמן.</p>
           </motion.div>
         </div>
+
+        {/* Scroll hint — fades after intro */}
+        <motion.div
+          aria-hidden="true"
+          className="scroll-hint"
+          style={{ opacity: hintOp, color: 'var(--espresso-soft)' }}
+        >
+          <span>גללו למטה</span>
+          <span className="scroll-hint-line" />
+        </motion.div>
       </div>
 
       <style jsx>{`
@@ -151,35 +164,38 @@ export default function ColorRubberBase() {
           transform: translate(-50%, -50%);
         }
 
+        /* Desktop: intro on right side (RTL start), final caption stays centered at bottom */
         .crb-intro-shell {
           position: absolute;
           z-index: 20;
-          top: 8vh;
-          left: 50%;
-          width: 92%;
-          max-width: 720px;
-          padding: 0 20px;
-          transform: translateX(-50%);
-          text-align: center;
+          top: 50%;
+          inset-inline-start: 2.5vw;
+          width: 18vw;
+          max-width: 320px;
+          transform: translateY(-50%);
+          text-align: start;
+          pointer-events: none;
         }
         :global(.crb-headline) {
           font-style: italic;
           font-weight: 500;
-          font-size: clamp(36px, 5vw, 76px);
-          line-height: 1.05;
-          letter-spacing: -0.02em;
+          font-size: clamp(26px, 2.8vw, 42px);
+          line-height: 1.1;
+          letter-spacing: -0.015em;
           color: var(--espresso);
           text-shadow:
             0 0 14px var(--cream-soft),
             0 0 28px var(--cream-soft),
-            0 0 48px var(--cream-soft),
-            0 0 72px var(--cream-soft);
+            0 0 48px var(--cream-soft);
+        }
+        .crb-eyebrow {
+          margin-bottom: 14px;
         }
 
         .crb-final-shell {
           position: absolute;
           z-index: 20;
-          bottom: 8vh;
+          bottom: 6vh;
           left: 50%;
           width: 92%;
           max-width: 620px;
@@ -198,6 +214,7 @@ export default function ColorRubberBase() {
             0 0 40px var(--cream-soft);
         }
 
+        /* Mobile: stacked centered (unchanged behavior) */
         @media (max-width: 768px) {
           .crb-section {
             height: 280vh;
@@ -211,7 +228,13 @@ export default function ColorRubberBase() {
           }
           .crb-intro-shell {
             top: 9vh;
+            inset-inline-start: auto;
+            left: 50%;
+            width: 92%;
+            max-width: 720px;
             padding: 0 18px;
+            transform: translateX(-50%);
+            text-align: center;
           }
           :global(.crb-headline) {
             font-size: clamp(28px, 8vw, 42px);

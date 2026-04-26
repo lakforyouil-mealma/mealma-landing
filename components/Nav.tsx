@@ -32,6 +32,7 @@ export default function Nav() {
         opacity: hidden ? 0 : 1,
         pointerEvents: hidden ? 'none' : 'auto',
         transition: 'opacity 0.5s var(--ease)',
+        paddingTop: 'calc(env(safe-area-inset-top) + 20px)',
       }}
     >
       <a href="#main" aria-label="MeAlma — בית" className="pointer-events-auto block">

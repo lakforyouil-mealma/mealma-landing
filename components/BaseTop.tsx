@@ -93,6 +93,9 @@ export default function BaseTop() {
     [20, 0, 0, -20]
   );
 
+  // Scroll hint — visible at start, fades after first frame
+  const hintOp = useTransform(scrollYProgress, [0, 0.18], [1, 0]);
+
   return (
     <section
       ref={sectionRef}
@@ -250,6 +253,16 @@ export default function BaseTop() {
             </p>
           </motion.div>
         </div>
+
+        {/* Scroll hint — fades after first frame */}
+        <motion.div
+          aria-hidden="true"
+          className="scroll-hint"
+          style={{ opacity: hintOp, color: 'var(--espresso-soft)' }}
+        >
+          <span>גללו למטה</span>
+          <span className="scroll-hint-line" />
+        </motion.div>
       </div>
 
       <style jsx>{`
@@ -278,19 +291,20 @@ export default function BaseTop() {
           transform: translate(-50%, -50%);
         }
 
+        /* Desktop: side panel (RTL start = right edge) so text never sits on bottle */
         .basetop-intro-shell {
           position: absolute;
           z-index: 20;
-          top: 5vh;
-          left: 50%;
-          width: 92%;
-          max-width: 680px;
-          transform: translateX(-50%);
-          text-align: center;
+          top: 50%;
+          inset-inline-start: 2.5vw;
+          width: 18vw;
+          max-width: 320px;
+          transform: translateY(-50%);
+          text-align: start;
           pointer-events: none;
         }
         :global(.basetop-intro-card) {
-          padding: 22px 28px 24px;
+          padding: 22px 22px 24px;
           background: var(--cream);
           border: 1px solid var(--hairline);
           border-radius: 4px;
@@ -299,21 +313,20 @@ export default function BaseTop() {
         :global(.basetop-headline) {
           font-style: italic;
           font-weight: 500;
-          font-size: clamp(34px, 4.6vw, 64px);
-          line-height: 1.05;
-          letter-spacing: -0.02em;
+          font-size: clamp(24px, 2.4vw, 36px);
+          line-height: 1.1;
+          letter-spacing: -0.015em;
           color: var(--espresso);
-          margin-bottom: 14px;
+          margin-bottom: 12px;
         }
         :global(.basetop-body) {
-          font-size: clamp(14px, 1.3vw, 17px);
+          font-size: clamp(13px, 1.05vw, 15px);
           font-weight: 500;
           line-height: 1.65;
           color: var(--espresso);
-          max-width: 480px;
-          margin: 0 auto;
         }
 
+        /* Mobile: stacked top-centered card (unchanged behavior) */
         @media (max-width: 768px) {
           .basetop-section {
             height: 420vh;
@@ -334,6 +347,12 @@ export default function BaseTop() {
           }
           .basetop-intro-shell {
             top: 5vh;
+            inset-inline-start: auto;
+            left: 50%;
+            width: 92%;
+            max-width: 680px;
+            transform: translateX(-50%);
+            text-align: center;
           }
           :global(.basetop-intro-card) {
             padding: 16px 18px 18px;
@@ -341,9 +360,13 @@ export default function BaseTop() {
           :global(.basetop-headline) {
             font-size: clamp(26px, 7vw, 38px);
             margin-bottom: 10px;
+            text-align: center;
           }
           :global(.basetop-body) {
             font-size: 13px;
+            max-width: 480px;
+            margin: 0 auto;
+            text-align: center;
           }
         }
       `}</style>
