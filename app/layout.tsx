@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from 'next';
 import { cormorant, heebo } from './fonts';
 import SmoothScroll from '@/components/SmoothScroll';
+import ScrollProgress from '@/components/ScrollProgress';
 import GoogleAnalytics from '@/components/GoogleAnalytics';
 import './globals.css';
 
@@ -82,6 +83,7 @@ export default function RootLayout({
         </a>
         <SmoothScroll />
         {children}
+        <ScrollProgress />
         <GoogleAnalytics />
       </body>
     </html>
