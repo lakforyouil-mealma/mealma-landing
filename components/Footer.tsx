@@ -40,7 +40,7 @@ export default function Footer() {
       <p className="footer-seo mx-auto max-w-[1280px] px-6 pt-10 text-[11px] tracking-[0.04em]">
         MeAlma · מי אלמה — לק ג׳ל מקצועי לטכנאיות ציפורניים. פיגמנט מלא בשכבה
         אחת, 14+ ימי עמידות, ללא TPO. קולקציית לק ג׳ל, <a href="/catalog">ראבר בייס בצבעים</a>,
-        בייס וטופ ופוליג׳ל — <a href="/catalog">לקטלוג הצבעים המלא</a>.
+        בייס וטופ ופוליג׳ל — <a href="/catalog">לקטלוג הצבעים המלא</a> ו<a href="/colors">מניפות צבעים על טיפ</a>.
       </p>
       <div
         className="footer-bottom mx-auto flex max-w-[1280px] justify-between px-6 pt-6 text-[11px] uppercase tracking-[0.1em]"

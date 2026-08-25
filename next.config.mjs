@@ -14,6 +14,11 @@ const nextConfig = {
   experimental: {
     optimizePackageImports: ['framer-motion'],
   },
+  async rewrites() {
+    return [
+      { source: '/colors', destination: '/colors.html' },
+    ];
+  },
 };
 
 export default nextConfig;
