@@ -150,13 +150,7 @@ html.has-bag .scroll-progress { bottom: calc(86px + env(safe-area-inset-bottom))
 .sc-actions .st-btn, .sc-dock .st-btn { height: 48px; padding: 0 12px; font-size: 14px; }
 @keyframes sc-in { from { opacity: 0; transform: translateY(6px); } }
 
-/* The close-up: back, and the shade dots. */
-.sc-back {
-  position: absolute; z-index: 5; top: calc(env(safe-area-inset-top) + 64px); left: 16px;
-  display: inline-flex; align-items: center; gap: 8px; height: 40px; padding: 0 16px; border-radius: 99px;
-  background: rgba(255, 255, 255, 0.9); color: #2a1f18; font-size: 13.5px;
-  box-shadow: 0 10px 24px -12px rgba(20, 12, 10, 0.5);
-}
+/* The close-up: the shade dots, and back to the bottles next to "add to bag", where the thumb already is. */
 .sc-dock {
   position: absolute; z-index: 4; left: 12px; right: 12px; bottom: calc(env(safe-area-inset-bottom) + 12px);
   max-width: 480px; margin-inline: auto; display: grid; gap: 12px; padding: 14px 16px 16px; border-radius: 26px;
@@ -177,6 +171,15 @@ html.has-bag .scroll-progress { bottom: calc(86px + env(safe-area-inset-bottom))
 }
 .sc-dot[aria-pressed='true']::after { opacity: 1; transform: none; }
 .sc-dot:focus-visible { outline: 2px solid var(--ink); outline-offset: 7px; }
+.sc-dock-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.sc-dock .sc-back {
+  gap: 6px; background: #fff; color: #2a1f18;
+  box-shadow: inset 0 0 0 1px rgba(42, 31, 24, 0.14), 0 8px 20px -12px rgba(20, 12, 10, 0.45);
+}
+.sc-back svg { flex: none; margin-inline-start: -4px; }
+@media (hover: hover) {
+  .sc-dock .sc-back:hover { box-shadow: inset 0 0 0 1px rgba(42, 31, 24, 0.3), 0 10px 24px -12px rgba(20, 12, 10, 0.5); }
+}
 
 /* Only the controls of the current view; nothing while the camera moves. */
 .sc-wideui, .sc-closeui { transition: opacity 0.4s var(--ease) 0.05s, visibility 0s; }
@@ -215,7 +218,6 @@ html.has-bag .scroll-progress { bottom: calc(86px + env(safe-area-inset-bottom))
   }
   .sc-actions .st-btn { height: 46px; font-size: 13.5px; }
 
-  .sc-back { top: 84px; left: auto; right: max(24px, calc(var(--sx) + 0.03 * var(--sw))); }
   .sc-dock {
     display: flex; align-items: center; gap: 22px; width: auto; max-width: none; margin: 0; padding: 12px 12px 12px 22px;
     left: max(24px, calc(var(--sx) + 0.05 * var(--sw))); right: auto;
@@ -224,6 +226,7 @@ html.has-bag .scroll-progress { bottom: calc(86px + env(safe-area-inset-bottom))
   .sc-dock .sc-head { flex-direction: column; align-items: flex-start; gap: 6px; }
   .sc-dots { gap: 12px; }
   .sc-dot { width: 34px; height: 34px; }
+  .sc-dock-actions { display: flex; }
   .sc-dock .st-btn { padding: 0 22px; }
 
   /* Landscape phones: the scene is all the hero there is. */
@@ -235,7 +238,6 @@ html.has-bag .scroll-progress { bottom: calc(86px + env(safe-area-inset-bottom))
     .sc-line { display: none; }
     .sc-title b { font-size: 28px; }
     .sc-actions .st-btn { height: 40px; }
-    .sc-back { top: 58px; }
     .sc-dock { bottom: 10px; padding: 8px 8px 8px 16px; gap: 14px; }
     .sc-dock .sc-price { display: none; }
     .sc-dot { width: 30px; height: 30px; }

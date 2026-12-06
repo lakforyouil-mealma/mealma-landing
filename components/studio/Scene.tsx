@@ -19,7 +19,7 @@ import {
   type SceneShade,
   type SceneView,
 } from '@/lib/studio/scene';
-import { BagIcon, price } from './ui';
+import { BagIcon, Chevron, price } from './ui';
 
 /**
  * The /studio hero, after VERNIS by Ascenta Studio: one photo of a hand and six MeAlma bottles.
@@ -147,6 +147,8 @@ export default function Scene({ onShade, onTone, onBag }: Props) {
   const timer = useRef<number>();
   // Focus follows the move only when it was made from the keyboard.
   const byKeyboard = useRef(false);
+  // The close-up has its own history entry, so the phone's back gesture returns to the bottles.
+  const pushed = useRef(false);
 
   const current = SCENE[i];
   const code = current?.code ?? '';
@@ -215,6 +217,10 @@ export default function Scene({ onShade, onTone, onBag }: Props) {
     byKeyboard.current = keyboard;
     setTouched(true);
     seq.current++; // drop a colour change that is still loading
+    if (to === 'close' && !pushed.current) {
+      window.history.pushState({ ...window.history.state, mealmaScene: true }, '');
+      pushed.current = true;
+    }
     const v = to === 'close' ? inRef.current : outRef.current;
     if (reduce || !o || !v) return snap(to);
     const src = videoSrc(to === 'close' ? 'in' : 'out', o, code);
@@ -253,8 +259,36 @@ export default function Scene({ onShade, onTone, onBag }: Props) {
   const onError = (dir: 'in' | 'out') => () => {
     if (modeRef.current === dir) snap(dir === 'in' ? 'close' : 'wide');
   };
+  /** Back to the bottles — from the button, or the browser's back. */
+  const leave = (keyboard = false) => {
+    if (modeRef.current === 'in') return snap('wide');
+    if (modeRef.current === 'close') move('wide', keyboard);
+  };
+  const onBack = (keyboard: boolean) => {
+    if (modeRef.current !== 'close') return;
+    if (pushed.current) {
+      pushed.current = false;
+      window.history.back();
+    }
+    leave(keyboard);
+  };
 
   // ── Effects
+
+  const latestLeave = useRef(leave);
+  useEffect(() => {
+    latestLeave.current = leave;
+  });
+  useEffect(() => {
+    const onPop = () => {
+      // Still on (or back on) the close-up's own entry, e.g. after an in-page link.
+      if (!pushed.current || window.history.state?.mealmaScene) return;
+      pushed.current = false;
+      latestLeave.current();
+    };
+    window.addEventListener('popstate', onPop);
+    return () => window.removeEventListener('popstate', onPop);
+  }, []);
 
   useEffect(() => {
     const mq = window.matchMedia(TALL_QUERY);
@@ -527,9 +561,6 @@ export default function Scene({ onShade, onTone, onBag }: Props) {
         </div>
       </div>
 
-      <button type="button" ref={backRef} className="sc-back sc-closeui" onClick={(e) => move('wide', e.detail === 0)}>
-        <span aria-hidden="true">→</span> כל הבקבוקים
-      </button>
       <div className="sc-dock sc-closeui">
         <div className="sc-head">
           {title}
@@ -548,9 +579,15 @@ export default function Scene({ onShade, onTone, onBag }: Props) {
             />
           ))}
         </div>
-        <button type="button" className="st-btn" onClick={(e) => add(shade.id, e.currentTarget)}>
-          {qty ? `בסל · ${qty}` : `הוסיפו לסל · ${price(shade.price)} ₪`}
-        </button>
+        <div className="sc-dock-actions">
+          <button type="button" ref={backRef} className="st-btn sc-back" onClick={(e) => onBack(e.detail === 0)}>
+            <Chevron dir="right" />
+            כל הבקבוקים
+          </button>
+          <button type="button" className="st-btn" onClick={(e) => add(shade.id, e.currentTarget)}>
+            {qty ? `בסל · ${qty}` : `הוסיפו לסל · ${price(shade.price)} ₪`}
+          </button>
+        </div>
       </div>
     </section>
   );
