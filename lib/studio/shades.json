@@ -1,0 +1,3237 @@
+{
+ "syncedAt": "2026-12-06T00:31:55.876Z",
+ "shades": [
+  {
+   "id": "base-top-base",
+   "family": "base-top",
+   "code": "base",
+   "title": "ראבר בייס קואט | MeAlma מי אלמה | 18 מ״ל עם פיה רחבה",
+   "name": "ראבר בייס קואט",
+   "hex": "#efdfd5",
+   "group": "base-top",
+   "groupName": null,
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/ראבר-בייס-מי-אלמה-mealma",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMaRBC_baa67509-dbfb-4322-9c64-b330a47e77e9.jpg?v=1762956872",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": null,
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MaRBC.jpg?v=1762956872",
+    "w": 3000,
+    "h": 4000
+   }
+  },
+  {
+   "id": "base-top-top",
+   "family": "base-top",
+   "code": "top",
+   "title": "טופ ללא נטרול | MeAlma מי אלמה | 18 מ״ל עם פיה רחבה",
+   "name": "טופ ללא נטרול",
+   "hex": "#f6f2ee",
+   "group": "base-top",
+   "groupName": null,
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/טופ-ללא-נטרול-mealma-מי-אלמה",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMaNWTC_fedd1497-24de-4157-b0ee-7668cb014dc8.jpg?v=1762956918",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": null,
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MaNWTC.jpg?v=1762956918",
+    "w": 3000,
+    "h": 4000
+   }
+  },
+  {
+   "id": "color-rubber-base-RB501",
+   "family": "color-rubber-base",
+   "code": "RB501",
+   "title": "ראבר בייס בצבע | מי אלמה MeAlma RB501",
+   "name": "פאני באני",
+   "hex": "#ffffff",
+   "group": "color-rubber-base",
+   "groupName": null,
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/ראבר-בייס-בצבע-mealma-rb501",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMaRB501_fde8b0b2-ff6b-4c01-815e-0687d2bd7022.webp?v=1787691013",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": null,
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MaRB501.jpg?v=1780271489",
+    "w": 2334,
+    "h": 3112
+   }
+  },
+  {
+   "id": "color-rubber-base-RB502",
+   "family": "color-rubber-base",
+   "code": "RB502",
+   "title": "ראבר בייס בצבע | מי אלמה MeAlma RB502",
+   "name": "Bare My Soul",
+   "hex": "#f5b19e",
+   "group": "color-rubber-base",
+   "groupName": null,
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/ראבר-בייס-בצבע-mealma-rb502",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMaRB502_e0c20349-b943-4cb3-a99d-0419630f455d.webp?v=1787691024",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": null,
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MaRB502.jpg?v=1780271939",
+    "w": 2284,
+    "h": 3045
+   }
+  },
+  {
+   "id": "color-rubber-base-RB503",
+   "family": "color-rubber-base",
+   "code": "RB503",
+   "title": "ראבר בייס בצבע | מי אלמה MeAlma RB503",
+   "name": "Baby Take A Vow",
+   "hex": "#fadce7",
+   "group": "color-rubber-base",
+   "groupName": null,
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/ראבר-בייס-בצבע-mealma-rb503",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMaRB503_f7fd00fc-cab3-4d39-b946-400e0420650a.webp?v=1787691072",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MeAlma-RB503.jpg?v=1795296119",
+    "w": 1254,
+    "h": 1254
+   },
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MaRB503.jpg?v=1780271918",
+    "w": 2300,
+    "h": 3066
+   }
+  },
+  {
+   "id": "color-rubber-base-RB504",
+   "family": "color-rubber-base",
+   "code": "RB504",
+   "title": "ראבר בייס בצבע | מי אלמה MeAlma RB504",
+   "name": "Love Is In The Bare",
+   "hex": "#fbe5eb",
+   "group": "color-rubber-base",
+   "groupName": null,
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/ראבר-בייס-בצבע-mealma-rb504",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMaRB504_c1adcc4c-f84e-4129-8e57-6ff12452eaa9.webp?v=1787691082",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MeAlma-RB504.jpg?v=1795296161",
+    "w": 1360,
+    "h": 1360
+   },
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MaRB504.jpg?v=1780271892",
+    "w": 2274,
+    "h": 3032
+   }
+  },
+  {
+   "id": "color-rubber-base-RB505",
+   "family": "color-rubber-base",
+   "code": "RB505",
+   "title": "ראבר בייס בצבע | מי אלמה MeAlma RB505",
+   "name": "Put It In Neutral",
+   "hex": "#fbdcd5",
+   "group": "color-rubber-base",
+   "groupName": null,
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/ראבר-בייס-בצבע-mealma-rb505",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMaRB505_e23374c0-f4e0-4847-b468-aec17ba267b4.webp?v=1787691092",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MeAlma-RB505.jpg?v=1795296202",
+    "w": 1254,
+    "h": 1254
+   },
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MaRB505.jpg?v=1780271870",
+    "w": 2277,
+    "h": 3036
+   }
+  },
+  {
+   "id": "color-rubber-base-RB506",
+   "family": "color-rubber-base",
+   "code": "RB506",
+   "title": "ראבר בייס בצבע | מי אלמה MeAlma RB506",
+   "name": "Chiffon My Mind",
+   "hex": "#fdf0f0",
+   "group": "color-rubber-base",
+   "groupName": null,
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/ראבר-בייס-בצבע-mealma-rb506",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMaRB506_3007ff86-11db-4410-a53a-3b9e9f3eec36.webp?v=1787691104",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MeAlma-RB506.jpg?v=1795296245",
+    "w": 1254,
+    "h": 1254
+   },
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MaRB506.jpg?v=1780271847",
+    "w": 2284,
+    "h": 3045
+   }
+  },
+  {
+   "id": "color-rubber-base-RB507",
+   "family": "color-rubber-base",
+   "code": "RB507",
+   "title": "ראבר בייס בצבע | מי אלמה MeAlma RB507",
+   "name": "Bubble Bath",
+   "hex": "#f9d4da",
+   "group": "color-rubber-base",
+   "groupName": null,
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/ראבר-בייס-בצבע-mealma-rb507",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMaRB507_69963abb-77dd-4ca0-baad-f9b1448fc106.webp?v=1787691124",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": null,
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MaRB507.jpg?v=1780271824",
+    "w": 2284,
+    "h": 3045
+   }
+  },
+  {
+   "id": "color-rubber-base-RB508",
+   "family": "color-rubber-base",
+   "code": "RB508",
+   "title": "ראבר בייס בצבע | מי אלמה MeAlma RB508",
+   "name": "Mod About You Pastel",
+   "hex": "#fdedf2",
+   "group": "color-rubber-base",
+   "groupName": null,
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/ראבר-בייס-בצבע-mealma-rb508",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMaRB508_5e46df5f-1522-4aad-a339-c2415119f717.webp?v=1787691142",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": null,
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MaRB508.jpg?v=1780271797",
+    "w": 2294,
+    "h": 3058
+   }
+  },
+  {
+   "id": "color-rubber-base-RB509",
+   "family": "color-rubber-base",
+   "code": "RB509",
+   "title": "ראבר בייס בצבע | מי אלמה MeAlma RB509",
+   "name": "Frenchi Like To Kiss",
+   "hex": "#efd8e8",
+   "group": "color-rubber-base",
+   "groupName": null,
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/ראבר-בייס-בצבע-mealma-rb509",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMaRB509_4060c127-f80f-46d7-884e-a465fc2081fb.webp?v=1787691157",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": null,
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MaRB509.jpg?v=1780271767",
+    "w": 2303,
+    "h": 3071
+   }
+  },
+  {
+   "id": "color-rubber-base-RB510",
+   "family": "color-rubber-base",
+   "code": "RB510",
+   "title": "ראבר בייס בצבע | מי אלמה MeAlma RB510",
+   "name": "Be There In Prosecco",
+   "hex": "#f1e1d4",
+   "group": "color-rubber-base",
+   "groupName": null,
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/ראבר-בייס-בצבע-mealma-rb510",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMaRB510_ca160945-c88f-4da0-9b49-54766ba68ba8.webp?v=1787691168",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MeAlma-RB510.jpg?v=1795296283",
+    "w": 930,
+    "h": 930
+   },
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MaRB510.jpg?v=1780271732",
+    "w": 2303,
+    "h": 3071
+   }
+  },
+  {
+   "id": "color-rubber-base-RB511",
+   "family": "color-rubber-base",
+   "code": "RB511",
+   "title": "ראבר בייס בצבע | מי אלמה MeAlma RB511",
+   "name": null,
+   "hex": "#fdeadf",
+   "group": "color-rubber-base",
+   "groupName": null,
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/ראבר-בייס-בצבע-mealma-rb511",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMaRB511_30e5e817-dc41-4ee2-bd39-3b74b42ea1b3.webp?v=1787691181",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": null,
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MaRB511.jpg?v=1780271709",
+    "w": 2287,
+    "h": 3049
+   }
+  },
+  {
+   "id": "color-rubber-base-RB512",
+   "family": "color-rubber-base",
+   "code": "RB512",
+   "title": "ראבר בייס בצבע | מי אלמה MeAlma RB512",
+   "name": null,
+   "hex": "#d7ab9b",
+   "group": "color-rubber-base",
+   "groupName": null,
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/ראבר-בייס-בצבע-mealma-rb512",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMaRB512_5a9c6786-2d70-4ad7-946c-8c927dfa52b2.webp?v=1787691194",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MeAlma-RB512.jpg?v=1795282269",
+    "w": 707,
+    "h": 707
+   },
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MaRB512.jpg?v=1780271678",
+    "w": 2277,
+    "h": 3036
+   }
+  },
+  {
+   "id": "color-rubber-base-RB513",
+   "family": "color-rubber-base",
+   "code": "RB513",
+   "title": "ראבר בייס בצבע | מי אלמה MeAlma RB513",
+   "name": null,
+   "hex": "#ece3de",
+   "group": "color-rubber-base",
+   "groupName": null,
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/ראבר-בייס-בצבע-mealma-rb513",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMaRB513_76521797-83f2-4e29-a9f5-96054880e47f.webp?v=1795993803",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": null,
+   "handStudio": false,
+   "interior": null
+  },
+  {
+   "id": "color-rubber-base-RB514",
+   "family": "color-rubber-base",
+   "code": "RB514",
+   "title": "ראבר בייס בצבע | מי אלמה MeAlma RB514",
+   "name": null,
+   "hex": "#c6acb0",
+   "group": "color-rubber-base",
+   "groupName": null,
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/ראבר-בייס-בצבע-mealma-rb514",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMaRB514_14bcc818-fbe2-40fc-988f-b9816e42f81b.webp?v=1795993826",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": null,
+   "handStudio": false,
+   "interior": null
+  },
+  {
+   "id": "color-rubber-base-RB515",
+   "family": "color-rubber-base",
+   "code": "RB515",
+   "title": "ראבר בייס בצבע | מי אלמה MeAlma RB515",
+   "name": null,
+   "hex": "#71625a",
+   "group": "color-rubber-base",
+   "groupName": null,
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/ראבר-בייס-בצבע-mealma-rb515",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMaRB515_37cdedb9-432e-4cba-829a-cd43e1b14860.webp?v=1795993845",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": null,
+   "handStudio": false,
+   "interior": null
+  },
+  {
+   "id": "color-rubber-base-RB516",
+   "family": "color-rubber-base",
+   "code": "RB516",
+   "title": "ראבר בייס בצבע | מי אלמה MeAlma RB516",
+   "name": null,
+   "hex": "#7f4833",
+   "group": "color-rubber-base",
+   "groupName": null,
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/ראבר-בייס-בצבע-mealma-rb516",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMaRB516_34a8fb33-cdc2-418f-8475-b73c9abb06ea.webp?v=1795993862",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": null,
+   "handStudio": false,
+   "interior": null
+  },
+  {
+   "id": "color-rubber-base-RB517",
+   "family": "color-rubber-base",
+   "code": "RB517",
+   "title": "ראבר בייס בצבע | מי אלמה MeAlma RB517",
+   "name": null,
+   "hex": "#fbecf4",
+   "group": "color-rubber-base",
+   "groupName": null,
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/ראבר-בייס-בצבע-mealma-rb517",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMaRB517_9e750bb1-6602-463f-b173-b57245bdad34.webp?v=1795993884",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": null,
+   "handStudio": false,
+   "interior": null
+  },
+  {
+   "id": "color-rubber-base-RB518",
+   "family": "color-rubber-base",
+   "code": "RB518",
+   "title": "ראבר בייס בצבע | מי אלמה MeAlma RB518",
+   "name": null,
+   "hex": "#edb8b5",
+   "group": "color-rubber-base",
+   "groupName": null,
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/ראבר-בייס-בצבע-mealma-rb518",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMaRB518_54e5c010-af57-496e-a956-510746befa8c.webp?v=1795993902",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": null,
+   "handStudio": false,
+   "interior": null
+  },
+  {
+   "id": "gel-color-101",
+   "family": "gel-color",
+   "code": "101",
+   "title": "לק ג'ל MeAlma מי אלמה 101",
+   "name": null,
+   "hex": "#ffffff",
+   "group": "whites",
+   "groupName": "לבנים",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-101",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA101.webp?v=1787681293",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": null,
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MA101.jpg?v=1762854650",
+    "w": 3000,
+    "h": 4000
+   }
+  },
+  {
+   "id": "gel-color-105",
+   "family": "gel-color",
+   "code": "105",
+   "title": "לק ג'ל MeAlma מי אלמה 105",
+   "name": null,
+   "hex": "#ec7aac",
+   "group": "pinks",
+   "groupName": "ורודים",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-105",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA105.webp?v=1787681332",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": null,
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MA105.jpg?v=1762855394",
+    "w": 3000,
+    "h": 4000
+   }
+  },
+  {
+   "id": "gel-color-106",
+   "family": "gel-color",
+   "code": "106",
+   "title": "לק ג'ל MeAlma מי אלמה 106",
+   "name": null,
+   "hex": "#f9d3e3",
+   "group": "pinks",
+   "groupName": "ורודים",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-106",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA106.webp?v=1787681390",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": null,
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MA106_c9182103-55a7-46c0-89e1-0a191760b89f.jpg?v=1762856204",
+    "w": 3000,
+    "h": 4000
+   }
+  },
+  {
+   "id": "gel-color-107",
+   "family": "gel-color",
+   "code": "107",
+   "title": "לק ג'ל MeAlma מי אלמה 107",
+   "name": null,
+   "hex": "#f19ec2",
+   "group": "pinks",
+   "groupName": "ורודים",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-107",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA107.webp?v=1787681411",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": null,
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MA107.jpg?v=1762855422",
+    "w": 3000,
+    "h": 4000
+   }
+  },
+  {
+   "id": "gel-color-108",
+   "family": "gel-color",
+   "code": "108",
+   "title": "לק ג'ל MeAlma מי אלמה 108",
+   "name": null,
+   "hex": "#ed7a99",
+   "group": "pinks",
+   "groupName": "ורודים",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-108",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA108.webp?v=1787681426",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": null,
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MA108_5d688675-fcff-4ffb-a969-091e16ed424e.jpg?v=1762856195",
+    "w": 3000,
+    "h": 4000
+   }
+  },
+  {
+   "id": "gel-color-109",
+   "family": "gel-color",
+   "code": "109",
+   "title": "לק ג'ל MeAlma מי אלמה 109",
+   "name": null,
+   "hex": "#e2a2a4",
+   "group": "pinks",
+   "groupName": "ורודים",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-109",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA109.webp?v=1787681466",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": null,
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MA109_f87f3420-29af-4b8b-83f2-6fbd0d4b4b18.jpg?v=1762855455",
+    "w": 3000,
+    "h": 4000
+   }
+  },
+  {
+   "id": "gel-color-110",
+   "family": "gel-color",
+   "code": "110",
+   "title": "לק ג'ל MeAlma מי אלמה 110",
+   "name": null,
+   "hex": "#f3a9ae",
+   "group": "pinks",
+   "groupName": "ורודים",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-110",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA110.webp?v=1787681495",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": null,
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MA110.jpg?v=1762855466",
+    "w": 3000,
+    "h": 4000
+   }
+  },
+  {
+   "id": "gel-color-111",
+   "family": "gel-color",
+   "code": "111",
+   "title": "לק ג'ל MeAlma מי אלמה 111",
+   "name": null,
+   "hex": "#ee86ae",
+   "group": "pinks",
+   "groupName": "ורודים",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-111",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA111.webp?v=1787681513",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": null,
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MA111.jpg?v=1762855483",
+    "w": 3000,
+    "h": 4000
+   }
+  },
+  {
+   "id": "gel-color-112",
+   "family": "gel-color",
+   "code": "112",
+   "title": "לק ג'ל MeAlma מי אלמה 112",
+   "name": null,
+   "hex": "#ba5a74",
+   "group": "pinks",
+   "groupName": "ורודים",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-112",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA112.webp?v=1787681526",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": null,
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MA112_d63ff1ca-edaf-40d2-a079-6d9b79d9c87f.jpg?v=1762855550",
+    "w": 3000,
+    "h": 4000
+   }
+  },
+  {
+   "id": "gel-color-113",
+   "family": "gel-color",
+   "code": "113",
+   "title": "לק ג'ל MeAlma מי אלמה 113",
+   "name": null,
+   "hex": "#e173a9",
+   "group": "pinks",
+   "groupName": "ורודים",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-113",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA113.webp?v=1787681555",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": null,
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MA113.jpg?v=1762855526",
+    "w": 3000,
+    "h": 4000
+   }
+  },
+  {
+   "id": "gel-color-114",
+   "family": "gel-color",
+   "code": "114",
+   "title": "לק ג'ל MeAlma מי אלמה 114",
+   "name": null,
+   "hex": "#d14473",
+   "group": "pinks",
+   "groupName": "ורודים",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-114",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA114.webp?v=1787681578",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": null,
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MA114.jpg?v=1762855577",
+    "w": 3000,
+    "h": 4000
+   }
+  },
+  {
+   "id": "gel-color-115",
+   "family": "gel-color",
+   "code": "115",
+   "title": "לק ג'ל MeAlma מי אלמה 115",
+   "name": null,
+   "hex": "#d08b98",
+   "group": "pinks",
+   "groupName": "ורודים",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-115",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA115.webp?v=1787681594",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": null,
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MA115_671644f3-89b1-4b0d-a2fd-b41f759902a2.jpg?v=1762855618",
+    "w": 3000,
+    "h": 4000
+   }
+  },
+  {
+   "id": "gel-color-116",
+   "family": "gel-color",
+   "code": "116",
+   "title": "לק ג'ל MeAlma מי אלמה 116",
+   "name": null,
+   "hex": "#d4699a",
+   "group": "pinks",
+   "groupName": "ורודים",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-116",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA116.webp?v=1787681611",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": null,
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MA116.jpg?v=1762855607",
+    "w": 3000,
+    "h": 4000
+   }
+  },
+  {
+   "id": "gel-color-117",
+   "family": "gel-color",
+   "code": "117",
+   "title": "לק ג'ל MeAlma מי אלמה 117",
+   "name": null,
+   "hex": "#f3c7dd",
+   "group": "pinks",
+   "groupName": "ורודים",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": true,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-117",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA117_7040a623-369f-4f2b-9578-b4eaaf62935c.webp?v=1795992804",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/B11A7785-CFD3-4ECF-861C-46560761E88C.png?v=1795978096",
+    "w": 1086,
+    "h": 1448
+   },
+   "handStudio": true,
+   "interior": null
+  },
+  {
+   "id": "gel-color-118",
+   "family": "gel-color",
+   "code": "118",
+   "title": "לק ג'ל MeAlma מי אלמה 118",
+   "name": null,
+   "hex": "#d4b6ce",
+   "group": "pinks",
+   "groupName": "ורודים",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": true,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-118",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA118_7d1295b8-dcd5-4edb-8d6e-3ed4e2d112ab.webp?v=1795992855",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/BA1ED6F1-3291-4388-8B09-77A7A45B0F24.png?v=1795978151",
+    "w": 1086,
+    "h": 1448
+   },
+   "handStudio": true,
+   "interior": null
+  },
+  {
+   "id": "gel-color-125",
+   "family": "gel-color",
+   "code": "125",
+   "title": "לק ג'ל MeAlma מי אלמה 125",
+   "name": null,
+   "hex": "#c70025",
+   "group": "reds",
+   "groupName": "אדומים",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-125",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA125.webp?v=1787681723",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MeAlma-125.jpg?v=1795282305",
+    "w": 1312,
+    "h": 1312
+   },
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MA125.jpg?v=1762855654",
+    "w": 3000,
+    "h": 4000
+   }
+  },
+  {
+   "id": "gel-color-126",
+   "family": "gel-color",
+   "code": "126",
+   "title": "לק ג'ל MeAlma מי אלמה 126",
+   "name": null,
+   "hex": "#d80c1d",
+   "group": "reds",
+   "groupName": "אדומים",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-126",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA126.webp?v=1787681739",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MeAlma-126.jpg?v=1795281719",
+    "w": 1260,
+    "h": 1260
+   },
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MA126.jpg?v=1762855662",
+    "w": 3000,
+    "h": 4000
+   }
+  },
+  {
+   "id": "gel-color-127",
+   "family": "gel-color",
+   "code": "127",
+   "title": "לק ג'ל MeAlma מי אלמה 127",
+   "name": null,
+   "hex": "#ba1505",
+   "group": "reds",
+   "groupName": "אדומים",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-127",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA127.webp?v=1787681752",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": null,
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MA127.jpg?v=1762855671",
+    "w": 3000,
+    "h": 4000
+   }
+  },
+  {
+   "id": "gel-color-128",
+   "family": "gel-color",
+   "code": "128",
+   "title": "לק ג'ל MeAlma מי אלמה 128",
+   "name": null,
+   "hex": "#a50319",
+   "group": "reds",
+   "groupName": "אדומים",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-128",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA128.webp?v=1787681764",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MeAlma-128.jpg?v=1795282336",
+    "w": 1242,
+    "h": 1232
+   },
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MA128.jpg?v=1762855682",
+    "w": 3000,
+    "h": 4000
+   }
+  },
+  {
+   "id": "gel-color-129",
+   "family": "gel-color",
+   "code": "129",
+   "title": "לק ג'ל MeAlma מי אלמה 129",
+   "name": null,
+   "hex": "#d80930",
+   "group": "reds",
+   "groupName": "אדומים",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-129",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA129.webp?v=1787685896",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": null,
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MA129.jpg?v=1762855691",
+    "w": 3000,
+    "h": 4000
+   }
+  },
+  {
+   "id": "gel-color-130",
+   "family": "gel-color",
+   "code": "130",
+   "title": "לק ג'ל MeAlma מי אלמה 130",
+   "name": null,
+   "hex": "#e72d28",
+   "group": "reds",
+   "groupName": "אדומים",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-130",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA130.webp?v=1787685911",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": null,
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MA130.jpg?v=1762855729",
+    "w": 3000,
+    "h": 4000
+   }
+  },
+  {
+   "id": "gel-color-131",
+   "family": "gel-color",
+   "code": "131",
+   "title": "לק ג'ל MeAlma מי אלמה 131",
+   "name": null,
+   "hex": "#c80e47",
+   "group": "reds",
+   "groupName": "אדומים",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-131",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA131.webp?v=1787685924",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": null,
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MA131.jpg?v=1762855738",
+    "w": 3000,
+    "h": 4000
+   }
+  },
+  {
+   "id": "gel-color-132",
+   "family": "gel-color",
+   "code": "132",
+   "title": "לק ג'ל MeAlma מי אלמה 132",
+   "name": null,
+   "hex": "#d5404d",
+   "group": "reds",
+   "groupName": "אדומים",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": true,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-132",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA132_97072e91-99fc-4e8e-9d07-3b09001b2ac4.webp?v=1795992903",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/011BBB4F-C18F-4DE3-9D45-231E7CBBECA8.png?v=1795978189",
+    "w": 1086,
+    "h": 1448
+   },
+   "handStudio": true,
+   "interior": null
+  },
+  {
+   "id": "gel-color-133",
+   "family": "gel-color",
+   "code": "133",
+   "title": "לק ג'ל MeAlma מי אלמה 133",
+   "name": null,
+   "hex": "#d0121b",
+   "group": "reds",
+   "groupName": "אדומים",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": true,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-133",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA133_7ce6257c-71c4-4fdd-b31f-d8a7acc0e9b3.webp?v=1795992957",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/54924F59-2102-4C23-B2CC-5195603C77A2.png?v=1795978219",
+    "w": 1086,
+    "h": 1448
+   },
+   "handStudio": true,
+   "interior": null
+  },
+  {
+   "id": "gel-color-140",
+   "family": "gel-color",
+   "code": "140",
+   "title": "לק ג'ל MeAlma מי אלמה 140",
+   "name": null,
+   "hex": "#e72410",
+   "group": "oranges",
+   "groupName": "כתומים",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-140",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA140.webp?v=1787685935",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": null,
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MA140.jpg?v=1762855748",
+    "w": 3000,
+    "h": 4000
+   }
+  },
+  {
+   "id": "gel-color-150",
+   "family": "gel-color",
+   "code": "150",
+   "title": "לק ג'ל MeAlma מי אלמה 150",
+   "name": null,
+   "hex": "#111e11",
+   "group": "greens",
+   "groupName": "ירוקים",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-150",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA150.webp?v=1787685948",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": null,
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MA150.jpg?v=1762855759",
+    "w": 3000,
+    "h": 4000
+   }
+  },
+  {
+   "id": "gel-color-151",
+   "family": "gel-color",
+   "code": "151",
+   "title": "לק ג'ל MeAlma מי אלמה 151",
+   "name": null,
+   "hex": "#566554",
+   "group": "greens",
+   "groupName": "ירוקים",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-151",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA151.webp?v=1787685960",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": null,
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MA151.jpg?v=1762855769",
+    "w": 3000,
+    "h": 4000
+   }
+  },
+  {
+   "id": "gel-color-152",
+   "family": "gel-color",
+   "code": "152",
+   "title": "לק ג'ל MeAlma מי אלמה 152",
+   "name": null,
+   "hex": "#002311",
+   "group": "greens",
+   "groupName": "ירוקים",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-152",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA152.webp?v=1787685975",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": null,
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MA152.jpg?v=1762855777",
+    "w": 3000,
+    "h": 4000
+   }
+  },
+  {
+   "id": "gel-color-160",
+   "family": "gel-color",
+   "code": "160",
+   "title": "לק ג'ל MeAlma מי אלמה 160",
+   "name": null,
+   "hex": "#092a83",
+   "group": "blues",
+   "groupName": "כחולים",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-160",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA160.webp?v=1787685988",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": null,
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MA160.jpg?v=1762855805",
+    "w": 3000,
+    "h": 4000
+   }
+  },
+  {
+   "id": "gel-color-161",
+   "family": "gel-color",
+   "code": "161",
+   "title": "לק ג'ל MeAlma מי אלמה 161",
+   "name": null,
+   "hex": "#0b318f",
+   "group": "blues",
+   "groupName": "כחולים",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-161",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA161.webp?v=1787686440",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": null,
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MA161.jpg?v=1762855815",
+    "w": 3000,
+    "h": 4000
+   }
+  },
+  {
+   "id": "gel-color-162",
+   "family": "gel-color",
+   "code": "162",
+   "title": "לק ג'ל MeAlma מי אלמה 162",
+   "name": null,
+   "hex": "#331577",
+   "group": "blues",
+   "groupName": "כחולים",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-162",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA162.webp?v=1787686440",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MeAlma-162.jpg?v=1795292624",
+    "w": 1086,
+    "h": 1448
+   },
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MA162.jpg?v=1762855823",
+    "w": 3000,
+    "h": 4000
+   }
+  },
+  {
+   "id": "gel-color-163",
+   "family": "gel-color",
+   "code": "163",
+   "title": "לק ג'ל MeAlma מי אלמה 163",
+   "name": null,
+   "hex": "#bce2e5",
+   "group": "blues",
+   "groupName": "כחולים",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-163",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA163.webp?v=1787686438",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MeAlma-163.jpg?v=1795281922",
+    "w": 1130,
+    "h": 1130
+   },
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MA163.jpg?v=1762855832",
+    "w": 3000,
+    "h": 4000
+   }
+  },
+  {
+   "id": "gel-color-164",
+   "family": "gel-color",
+   "code": "164",
+   "title": "לק ג'ל MeAlma מי אלמה 164",
+   "name": null,
+   "hex": "#211778",
+   "group": "blues",
+   "groupName": "כחולים",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-164",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA164.webp?v=1787686440",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": null,
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MA164.jpg?v=1762855841",
+    "w": 3000,
+    "h": 4000
+   }
+  },
+  {
+   "id": "gel-color-165",
+   "family": "gel-color",
+   "code": "165",
+   "title": "לק ג'ל MeAlma מי אלמה 165",
+   "name": null,
+   "hex": "#e0eaf7",
+   "group": "blues",
+   "groupName": "כחולים",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": true,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-165",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA165_d7a3db3e-e47e-42c7-9d0f-179ab6f0f291.webp?v=1795993015",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/9B1FEB8C-94DE-4333-9234-84DF28352568.png?v=1795978300",
+    "w": 1086,
+    "h": 1448
+   },
+   "handStudio": true,
+   "interior": null
+  },
+  {
+   "id": "gel-color-166",
+   "family": "gel-color",
+   "code": "166",
+   "title": "לק ג'ל MeAlma מי אלמה 166",
+   "name": null,
+   "hex": "#05509e",
+   "group": "blues",
+   "groupName": "כחולים",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": true,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-166",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA166_69d4870c-d779-4ef7-ba5b-f0a94654509e.webp?v=1795993068",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/A80277FE-DB90-4449-AD96-375A050BB8FE.png?v=1795978336",
+    "w": 1086,
+    "h": 1448
+   },
+   "handStudio": true,
+   "interior": null
+  },
+  {
+   "id": "gel-color-170",
+   "family": "gel-color",
+   "code": "170",
+   "title": "לק ג'ל MeAlma מי אלמה 170",
+   "name": null,
+   "hex": "#4a1126",
+   "group": "purples",
+   "groupName": "סגולים",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-170",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA170.webp?v=1787686439",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": null,
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MA170.jpg?v=1762855855",
+    "w": 3000,
+    "h": 4000
+   }
+  },
+  {
+   "id": "gel-color-171",
+   "family": "gel-color",
+   "code": "171",
+   "title": "לק ג'ל MeAlma מי אלמה 171",
+   "name": null,
+   "hex": "#5b122b",
+   "group": "purples",
+   "groupName": "סגולים",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-171",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA171.webp?v=1787686438",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": null,
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MA171.jpg?v=1762855863",
+    "w": 3000,
+    "h": 4000
+   }
+  },
+  {
+   "id": "gel-color-172",
+   "family": "gel-color",
+   "code": "172",
+   "title": "לק ג'ל MeAlma מי אלמה 172",
+   "name": null,
+   "hex": "#84268a",
+   "group": "purples",
+   "groupName": "סגולים",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-172",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA172.webp?v=1787686438",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": null,
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MA172.jpg?v=1762855880",
+    "w": 3000,
+    "h": 4000
+   }
+  },
+  {
+   "id": "gel-color-173",
+   "family": "gel-color",
+   "code": "173",
+   "title": "לק ג'ל MeAlma מי אלמה 173",
+   "name": null,
+   "hex": "#743e87",
+   "group": "purples",
+   "groupName": "סגולים",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-173",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA173.webp?v=1787686438",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": null,
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MA173.jpg?v=1762855890",
+    "w": 3000,
+    "h": 4000
+   }
+  },
+  {
+   "id": "gel-color-174",
+   "family": "gel-color",
+   "code": "174",
+   "title": "לק ג'ל MeAlma מי אלמה 174",
+   "name": null,
+   "hex": "#e4d6e9",
+   "group": "purples",
+   "groupName": "סגולים",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": true,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-174",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA174_4060d07e-43bb-4ef9-8438-31367ec44f6b.webp?v=1795993102",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/E33A8452-C650-4259-9AC5-727F42998A23.png?v=1795978674",
+    "w": 1086,
+    "h": 1448
+   },
+   "handStudio": true,
+   "interior": null
+  },
+  {
+   "id": "gel-color-175",
+   "family": "gel-color",
+   "code": "175",
+   "title": "לק ג'ל MeAlma מי אלמה 175",
+   "name": null,
+   "hex": "#ddd4e8",
+   "group": "purples",
+   "groupName": "סגולים",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": true,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-175",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA175_ead3260e-8bec-4743-a6e3-2123b2c06229.webp?v=1795993136",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/BCA58C79-292A-427C-8315-7A7922553833.png?v=1795978780",
+    "w": 1086,
+    "h": 1448
+   },
+   "handStudio": true,
+   "interior": null
+  },
+  {
+   "id": "gel-color-176",
+   "family": "gel-color",
+   "code": "176",
+   "title": "לק ג'ל MeAlma מי אלמה 176",
+   "name": null,
+   "hex": "#d8b6d5",
+   "group": "purples",
+   "groupName": "סגולים",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": true,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-176",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA176_42771e2f-3039-4e40-952b-82609a62b88a.webp?v=1795993160",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/1FBCFEC2-7920-4DA5-A0AA-39836B0BF7EF.png?v=1795978815",
+    "w": 1086,
+    "h": 1448
+   },
+   "handStudio": true,
+   "interior": null
+  },
+  {
+   "id": "gel-color-177",
+   "family": "gel-color",
+   "code": "177",
+   "title": "לק ג'ל MeAlma מי אלמה 177",
+   "name": null,
+   "hex": "#c9b3d5",
+   "group": "purples",
+   "groupName": "סגולים",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": true,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-177",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA177_e747b730-8a38-4caa-90fb-aca77246e2bb.webp?v=1795993186",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/1DDDEB1F-160D-44A6-AAA0-96CF7B0523CC.png?v=1795978858",
+    "w": 1086,
+    "h": 1448
+   },
+   "handStudio": true,
+   "interior": null
+  },
+  {
+   "id": "gel-color-179",
+   "family": "gel-color",
+   "code": "179",
+   "title": "לק ג'ל MeAlma מי אלמה 179",
+   "name": null,
+   "hex": "#5e2414",
+   "group": "browns",
+   "groupName": "חומים",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": true,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-179",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA179_a152a612-1bcc-4d70-ae1f-eba64d752f23.webp?v=1795993211",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/650D2BF4-8F7F-4341-A159-6E5A324EE0E3.png?v=1795978888",
+    "w": 1086,
+    "h": 1448
+   },
+   "handStudio": true,
+   "interior": null
+  },
+  {
+   "id": "gel-color-180",
+   "family": "gel-color",
+   "code": "180",
+   "title": "לק ג'ל MeAlma מי אלמה 180",
+   "name": null,
+   "hex": "#8f411b",
+   "group": "browns",
+   "groupName": "חומים",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-180",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA180.webp?v=1787686440",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": null,
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MA180.jpg?v=1762855908",
+    "w": 3000,
+    "h": 4000
+   }
+  },
+  {
+   "id": "gel-color-181",
+   "family": "gel-color",
+   "code": "181",
+   "title": "לק ג'ל MeAlma מי אלמה 181",
+   "name": null,
+   "hex": "#3d170d",
+   "group": "browns",
+   "groupName": "חומים",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-181",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA181.webp?v=1787686439",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MeAlma-181.jpg?v=1795281959",
+    "w": 1145,
+    "h": 1374
+   },
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MA181.jpg?v=1762855916",
+    "w": 3000,
+    "h": 4000
+   }
+  },
+  {
+   "id": "gel-color-182",
+   "family": "gel-color",
+   "code": "182",
+   "title": "לק ג'ל MeAlma מי אלמה 182",
+   "name": null,
+   "hex": "#5a2b13",
+   "group": "browns",
+   "groupName": "חומים",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-182",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA182.webp?v=1787686438",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": null,
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MA182.jpg?v=1762855924",
+    "w": 3000,
+    "h": 4000
+   }
+  },
+  {
+   "id": "gel-color-183",
+   "family": "gel-color",
+   "code": "183",
+   "title": "לק ג'ל MeAlma מי אלמה 183",
+   "name": null,
+   "hex": "#440b0a",
+   "group": "browns",
+   "groupName": "חומים",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-183",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA183.webp?v=1787686440",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MeAlma-183.jpg?v=1795292667",
+    "w": 1254,
+    "h": 1254
+   },
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MA183.jpg?v=1762855932",
+    "w": 3000,
+    "h": 4000
+   }
+  },
+  {
+   "id": "gel-color-184",
+   "family": "gel-color",
+   "code": "184",
+   "title": "לק ג'ל MeAlma מי אלמה 184",
+   "name": null,
+   "hex": "#563b37",
+   "group": "browns",
+   "groupName": "חומים",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-184",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA184.webp?v=1787686440",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MeAlma-184.jpg?v=1795292701",
+    "w": 1150,
+    "h": 1150
+   },
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MA184.jpg?v=1762855941",
+    "w": 3000,
+    "h": 4000
+   }
+  },
+  {
+   "id": "gel-color-185",
+   "family": "gel-color",
+   "code": "185",
+   "title": "לק ג'ל MeAlma מי אלמה 185",
+   "name": null,
+   "hex": "#271718",
+   "group": "browns",
+   "groupName": "חומים",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-מי-אלמה-185",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA185.webp?v=1787686440",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": null,
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/185back.jpg?v=1780271618",
+    "w": 1236,
+    "h": 1635
+   }
+  },
+  {
+   "id": "gel-color-186",
+   "family": "gel-color",
+   "code": "186",
+   "title": "לק ג'ל MeAlma מי אלמה 186",
+   "name": null,
+   "hex": "#71625a",
+   "group": "browns",
+   "groupName": "חומים",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": true,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-186",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA186_4129b356-d6e3-47e9-9770-a7c2cf7bdd87.webp?v=1795993246",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/6191DF67-3554-42EB-A0FF-375A8711B56D.png?v=1795978929",
+    "w": 1086,
+    "h": 1448
+   },
+   "handStudio": true,
+   "interior": null
+  },
+  {
+   "id": "gel-color-187",
+   "family": "gel-color",
+   "code": "187",
+   "title": "לק ג'ל MeAlma מי אלמה 187",
+   "name": null,
+   "hex": "#664128",
+   "group": "browns",
+   "groupName": "חומים",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": true,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-187",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA187_74f65aa4-78ce-4a77-8976-7877ddc2398d.webp?v=1795993275",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/CCAE384F-DF37-48F5-9C8D-DB75ECF85417.png?v=1795978976",
+    "w": 1086,
+    "h": 1448
+   },
+   "handStudio": true,
+   "interior": null
+  },
+  {
+   "id": "gel-color-188",
+   "family": "gel-color",
+   "code": "188",
+   "title": "לק ג'ל MeAlma מי אלמה 188",
+   "name": "Taupe Gray",
+   "hex": "#a9998e",
+   "group": "browns",
+   "groupName": "חומים",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": true,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-188",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA188_b72a5575-150d-4aa0-8ebb-ef8a2156d0c9.webp?v=1795993318",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/4CDF71B4-D064-420E-93DA-CBA7739355E3.png?v=1795812895",
+    "w": 1086,
+    "h": 1448
+   },
+   "handStudio": true,
+   "interior": null
+  },
+  {
+   "id": "gel-color-189",
+   "family": "gel-color",
+   "code": "189",
+   "title": "לק ג'ל MeAlma מי אלמה 189",
+   "name": "Taupe Brown",
+   "hex": "#623e33",
+   "group": "browns",
+   "groupName": "חומים",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": true,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-189",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA189_c71344d7-e475-4426-a5ad-a26dc50cb7e4.webp?v=1795993420",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/18C00692-67FF-47AC-8A16-E9E506696F91.png?v=1795812848",
+    "w": 1086,
+    "h": 1448
+   },
+   "handStudio": true,
+   "interior": null
+  },
+  {
+   "id": "gel-color-190",
+   "family": "gel-color",
+   "code": "190",
+   "title": "לק ג'ל MeAlma מי אלמה 190",
+   "name": null,
+   "hex": "#e29a79",
+   "group": "nudes",
+   "groupName": "ניוד",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-190",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA190.webp?v=1787686438",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": null,
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MA190.jpg?v=1762855963",
+    "w": 3000,
+    "h": 4000
+   }
+  },
+  {
+   "id": "gel-color-199",
+   "family": "gel-color",
+   "code": "199",
+   "title": "לק ג'ל MeAlma מי אלמה 199",
+   "name": null,
+   "hex": "#231815",
+   "group": "blacks",
+   "groupName": "שחורים",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-199",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA199.webp?v=1787686440",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MeAlma-199.jpg?v=1795292740",
+    "w": 1254,
+    "h": 1254
+   },
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MA199.jpg?v=1762855971",
+    "w": 3000,
+    "h": 4000
+   }
+  },
+  {
+   "id": "gel-color-201",
+   "family": "gel-color",
+   "code": "201",
+   "title": "לק ג'ל MeAlma מי אלמה 201",
+   "name": null,
+   "hex": "#bfc0c0",
+   "group": "greys",
+   "groupName": "אפורים",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-201",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA201.webp?v=1787686438",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": null,
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MA201.jpg?v=1762855979",
+    "w": 3000,
+    "h": 4000
+   }
+  },
+  {
+   "id": "gel-color-210",
+   "family": "gel-color",
+   "code": "210",
+   "title": "לק ג'ל MeAlma מי אלמה 210",
+   "name": null,
+   "hex": "#fce5d7",
+   "group": "creams",
+   "groupName": "קרם",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-210",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA210.webp?v=1787686440",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": null,
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MA210.jpg?v=1762855986",
+    "w": 3000,
+    "h": 4000
+   }
+  },
+  {
+   "id": "gel-color-220",
+   "family": "gel-color",
+   "code": "220",
+   "title": "לק ג'ל MeAlma מי אלמה 220",
+   "name": null,
+   "hex": "#630417",
+   "group": "burgundies",
+   "groupName": "בורדו",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-220",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA220.webp?v=1787686438",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MeAlma-220.jpg?v=1795292772",
+    "w": 1254,
+    "h": 1254
+   },
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MA220.jpg?v=1762855994",
+    "w": 3000,
+    "h": 4000
+   }
+  },
+  {
+   "id": "gel-color-221",
+   "family": "gel-color",
+   "code": "221",
+   "title": "לק ג'ל MeAlma מי אלמה 221",
+   "name": null,
+   "hex": "#56081a",
+   "group": "burgundies",
+   "groupName": "בורדו",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-221",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA221.webp?v=1787686438",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": null,
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MA221.jpg?v=1762856003",
+    "w": 3000,
+    "h": 4000
+   }
+  },
+  {
+   "id": "gel-color-222",
+   "family": "gel-color",
+   "code": "222",
+   "title": "לק ג'ל MeAlma מי אלמה 222",
+   "name": null,
+   "hex": "#380002",
+   "group": "burgundies",
+   "groupName": "בורדו",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-מי-אלמה-222",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA222.webp?v=1787686439",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MeAlma-222.jpg?v=1795282004",
+    "w": 1254,
+    "h": 1254
+   },
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/222back.jpg?v=1780271647",
+    "w": 1221,
+    "h": 1616
+   }
+  },
+  {
+   "id": "gel-color-223",
+   "family": "gel-color",
+   "code": "223",
+   "title": "לק ג'ל MeAlma מי אלמה 223",
+   "name": "Malaga Wine",
+   "hex": "#7c011c",
+   "group": "burgundies",
+   "groupName": "בורדו",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": true,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-223",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA223_70830d63-dbba-4700-9f5b-b8a2613c760b.webp?v=1795993435",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/2B341533-3ACA-4B22-9B4D-11ECE2EFDD8C.png?v=1795979037",
+    "w": 1086,
+    "h": 1448
+   },
+   "handStudio": true,
+   "interior": null
+  },
+  {
+   "id": "gel-color-224",
+   "family": "gel-color",
+   "code": "224",
+   "title": "לק ג'ל MeAlma מי אלמה 224",
+   "name": "Plum Bordeaux",
+   "hex": "#690022",
+   "group": "burgundies",
+   "groupName": "בורדו",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": true,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-224",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA224_46b9f93d-50b8-449b-852d-06f4c567e609.webp?v=1795993464",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/4390A6A9-2556-4D76-90A4-557E07F7001B.png?v=1795979086",
+    "w": 1086,
+    "h": 1448
+   },
+   "handStudio": true,
+   "interior": null
+  },
+  {
+   "id": "gel-color-299",
+   "family": "gel-color",
+   "code": "299",
+   "title": "לק ג'ל MeAlma מי אלמה 299",
+   "name": "Bubble Bunny",
+   "hex": "#fbecf4",
+   "group": "people-s-choice-collection",
+   "groupName": "קולקציית בחירת הקהל",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": true,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-299",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA299_0c8e6054-bb39-4002-910e-198867caafca.webp?v=1795993498",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/6C03F9E9-5AAA-4D0C-81BB-87D468D2A704.png?v=1795979128",
+    "w": 1086,
+    "h": 1448
+   },
+   "handStudio": true,
+   "interior": null
+  },
+  {
+   "id": "gel-color-300",
+   "family": "gel-color",
+   "code": "300",
+   "title": "לק ג'ל MeAlma מי אלמה 300",
+   "name": "Coconut Milk",
+   "hex": "#efefef",
+   "group": "people-s-choice-collection",
+   "groupName": "קולקציית בחירת הקהל",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": true,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-300",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA300.webp?v=1795171597",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/256938D4-8FBC-49DE-BE11-78E301FC1658.png?v=1795979176",
+    "w": 1086,
+    "h": 1448
+   },
+   "handStudio": true,
+   "interior": null
+  },
+  {
+   "id": "gel-color-301",
+   "family": "gel-color",
+   "code": "301",
+   "title": "לק ג'ל MeAlma מי אלמה 301",
+   "name": "פאני באני נצנץ",
+   "hex": "#ffffff",
+   "group": "people-s-choice-collection",
+   "groupName": "קולקציית בחירת הקהל",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-301",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA301_fa03c5aa-3151-47e2-9dd8-d405ef673535.webp?v=1787686438",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MeAlma-301.jpg?v=1795292854",
+    "w": 707,
+    "h": 707
+   },
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MA301.jpg?v=1780273848",
+    "w": 2306,
+    "h": 3075
+   }
+  },
+  {
+   "id": "gel-color-302",
+   "family": "gel-color",
+   "code": "302",
+   "title": "לק ג'ל MeAlma מי אלמה 302",
+   "name": "Bare My Soul",
+   "hex": "#f5b19e",
+   "group": "people-s-choice-collection",
+   "groupName": "קולקציית בחירת הקהל",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-302",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA302_b3852079-52e5-4856-87a3-938bc911b4bd.webp?v=1787686438",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MeAlma-302.jpg?v=1795292919",
+    "w": 1254,
+    "h": 1254
+   },
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MA302.jpg?v=1780273819",
+    "w": 2336,
+    "h": 3114
+   }
+  },
+  {
+   "id": "gel-color-303",
+   "family": "gel-color",
+   "code": "303",
+   "title": "לק ג'ל MeAlma מי אלמה 303",
+   "name": "Baby Take A Vow",
+   "hex": "#fadce7",
+   "group": "people-s-choice-collection",
+   "groupName": "קולקציית בחירת הקהל",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-303",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA303_1440283c-082c-400a-bf88-11504d163f51.webp?v=1787686440",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MeAlma-303.jpg?v=1795282053",
+    "w": 600,
+    "h": 600
+   },
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MA303.jpg?v=1780273797",
+    "w": 2336,
+    "h": 3114
+   }
+  },
+  {
+   "id": "gel-color-304",
+   "family": "gel-color",
+   "code": "304",
+   "title": "לק ג'ל MeAlma מי אלמה 304",
+   "name": "Love Is In The Bare",
+   "hex": "#fbe5eb",
+   "group": "people-s-choice-collection",
+   "groupName": "קולקציית בחירת הקהל",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-304",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA304_2ed0d7f1-d50f-4641-83c1-e431d0dd6f6d.webp?v=1787686439",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MeAlma-304.jpg?v=1795292988",
+    "w": 1250,
+    "h": 1250
+   },
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MA304.jpg?v=1780273773",
+    "w": 2332,
+    "h": 3110
+   }
+  },
+  {
+   "id": "gel-color-305",
+   "family": "gel-color",
+   "code": "305",
+   "title": "לק ג'ל MeAlma מי אלמה 305",
+   "name": "Put It In Neutral",
+   "hex": "#fbdcd5",
+   "group": "people-s-choice-collection",
+   "groupName": "קולקציית בחירת הקהל",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-305",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA305_856c9b3a-c1e8-43de-9e92-1d6c475a51bd.webp?v=1787686441",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MeAlma-305.jpg?v=1795282090",
+    "w": 975,
+    "h": 975
+   },
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MA305_d4caeb46-86d9-47a7-94d5-b9ea481d2450.jpg?v=1780273752",
+    "w": 2332,
+    "h": 3110
+   }
+  },
+  {
+   "id": "gel-color-306",
+   "family": "gel-color",
+   "code": "306",
+   "title": "לק ג'ל MeAlma מי אלמה 306",
+   "name": "Chiffon My Mind",
+   "hex": "#fdf0f0",
+   "group": "people-s-choice-collection",
+   "groupName": "קולקציית בחירת הקהל",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-306",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA306_c4628b5b-c696-4746-ad83-15fff371ae9a.webp?v=1787686438",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": null,
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MA306.jpg?v=1780273728",
+    "w": 2313,
+    "h": 3084
+   }
+  },
+  {
+   "id": "gel-color-307",
+   "family": "gel-color",
+   "code": "307",
+   "title": "לק ג'ל MeAlma מי אלמה 307",
+   "name": "Bubble Bath",
+   "hex": "#f9d4da",
+   "group": "people-s-choice-collection",
+   "groupName": "קולקציית בחירת הקהל",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-307",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA307_beff6e39-9fd2-4400-a01c-35b08c0c8606.webp?v=1787686441",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MeAlma-307.jpg?v=1795293499",
+    "w": 1680,
+    "h": 1680
+   },
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MA307.jpg?v=1780273707",
+    "w": 2329,
+    "h": 3105
+   }
+  },
+  {
+   "id": "gel-color-308",
+   "family": "gel-color",
+   "code": "308",
+   "title": "לק ג'ל MeAlma מי אלמה 308",
+   "name": "Mod About You Pastel",
+   "hex": "#fdedf2",
+   "group": "people-s-choice-collection",
+   "groupName": "קולקציית בחירת הקהל",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-308",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA308_383a1744-f5e9-4af7-be46-c314ae2462d2.webp?v=1787686439",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MeAlma-308.jpg?v=1795293550",
+    "w": 1254,
+    "h": 1254
+   },
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MA308_7e214536-20ce-4cb1-8ced-c5c927bb7e98.jpg?v=1780273681",
+    "w": 2352,
+    "h": 3136
+   }
+  },
+  {
+   "id": "gel-color-309",
+   "family": "gel-color",
+   "code": "309",
+   "title": "לק ג'ל MeAlma מי אלמה 309",
+   "name": "Frenchi Like To Kiss",
+   "hex": "#efd8e8",
+   "group": "people-s-choice-collection",
+   "groupName": "קולקציית בחירת הקהל",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-309",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA309_d978a476-9279-4b71-90a0-d50421cc2160.webp?v=1787686439",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MeAlma-309.jpg?v=1795282151",
+    "w": 635,
+    "h": 635
+   },
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MA309.jpg?v=1780273655",
+    "w": 2316,
+    "h": 3088
+   }
+  },
+  {
+   "id": "gel-color-310",
+   "family": "gel-color",
+   "code": "310",
+   "title": "לק ג'ל MeAlma מי אלמה 310",
+   "name": "Be There In Prosecco",
+   "hex": "#f1e1d4",
+   "group": "people-s-choice-collection",
+   "groupName": "קולקציית בחירת הקהל",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-310",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA310_12c78bdd-0604-4873-b6ea-ab19753ba88a.webp?v=1787686438",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MeAlma-310.jpg?v=1795293586",
+    "w": 1254,
+    "h": 1254
+   },
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MA310.jpg?v=1780273625",
+    "w": 2297,
+    "h": 3062
+   }
+  },
+  {
+   "id": "gel-color-311",
+   "family": "gel-color",
+   "code": "311",
+   "title": "לק ג'ל MeAlma מי אלמה 311",
+   "name": "Big Apple Red",
+   "hex": "#9d001f",
+   "group": "people-s-choice-collection",
+   "groupName": "קולקציית בחירת הקהל",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-311",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA311_e54bdef0-eafb-4eb7-9e21-2849463f4f29.webp?v=1787686440",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MeAlma-311.jpg?v=1795293620",
+    "w": 900,
+    "h": 900
+   },
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MA311.jpg?v=1780273583",
+    "w": 2316,
+    "h": 3088
+   }
+  },
+  {
+   "id": "gel-color-312",
+   "family": "gel-color",
+   "code": "312",
+   "title": "לק ג'ל MeAlma מי אלמה 312",
+   "name": "Coca Cola Red",
+   "hex": "#c7001f",
+   "group": "people-s-choice-collection",
+   "groupName": "קולקציית בחירת הקהל",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-312",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA312_c0782061-6c92-4d07-858c-adba849e8484.webp?v=1787686438",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": null,
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MA312.jpg?v=1780273559",
+    "w": 2329,
+    "h": 3105
+   }
+  },
+  {
+   "id": "gel-color-313",
+   "family": "gel-color",
+   "code": "313",
+   "title": "לק ג'ל MeAlma מי אלמה 313",
+   "name": null,
+   "hex": "#f7f0f3",
+   "group": "people-s-choice-collection",
+   "groupName": "קולקציית בחירת הקהל",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-313",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA313_2f8c4de7-cfd2-4ecf-93d1-1600c0146ccf.webp?v=1787686438",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": null,
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MA313.jpg?v=1780273538",
+    "w": 2323,
+    "h": 3097
+   }
+  },
+  {
+   "id": "gel-color-314",
+   "family": "gel-color",
+   "code": "314",
+   "title": "לק ג'ל MeAlma מי אלמה 314",
+   "name": null,
+   "hex": "#f8ced7",
+   "group": "people-s-choice-collection",
+   "groupName": "קולקציית בחירת הקהל",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-314",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA314_35e76a98-b6f6-44de-8b5b-d4303b2c406d.webp?v=1787686438",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MeAlma-314.jpg?v=1795293660",
+    "w": 1254,
+    "h": 1254
+   },
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MA314.jpg?v=1780273514",
+    "w": 2297,
+    "h": 3062
+   }
+  },
+  {
+   "id": "gel-color-315",
+   "family": "gel-color",
+   "code": "315",
+   "title": "לק ג'ל MeAlma מי אלמה 315",
+   "name": null,
+   "hex": "#d7b9a7",
+   "group": "people-s-choice-collection",
+   "groupName": "קולקציית בחירת הקהל",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-315",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA315_2e5fa308-610e-4e5c-a165-a2acc3bd6b1f.webp?v=1787686440",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MeAlma-315.jpg?v=1795282185",
+    "w": 1270,
+    "h": 1270
+   },
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MA315.jpg?v=1780273492",
+    "w": 2319,
+    "h": 3092
+   }
+  },
+  {
+   "id": "gel-color-316",
+   "family": "gel-color",
+   "code": "316",
+   "title": "לק ג'ל MeAlma מי אלמה 316",
+   "name": null,
+   "hex": "#fce9ec",
+   "group": "people-s-choice-collection",
+   "groupName": "קולקציית בחירת הקהל",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-316",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA316_075a8a51-f5ac-4d81-839a-5fe2653460c7.webp?v=1787686438",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": null,
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MA316.jpg?v=1780273469",
+    "w": 2329,
+    "h": 3105
+   }
+  },
+  {
+   "id": "gel-color-317",
+   "family": "gel-color",
+   "code": "317",
+   "title": "לק ג'ל MeAlma מי אלמה 317",
+   "name": null,
+   "hex": "#231815",
+   "group": "people-s-choice-collection",
+   "groupName": "קולקציית בחירת הקהל",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-317",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA317_46ab8051-e670-4993-9ce2-5252349df166.webp?v=1787686439",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": null,
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MA317.jpg?v=1780273438",
+    "w": 2326,
+    "h": 3101
+   }
+  },
+  {
+   "id": "gel-color-318",
+   "family": "gel-color",
+   "code": "318",
+   "title": "לק ג'ל MeAlma מי אלמה 318",
+   "name": null,
+   "hex": "#945855",
+   "group": "people-s-choice-collection",
+   "groupName": "קולקציית בחירת הקהל",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-318",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA318_a6f7c7c8-a0ff-4460-9ac3-a12fea0a8370.webp?v=1787686441",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": null,
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MA318.jpg?v=1780273367",
+    "w": 2306,
+    "h": 3075
+   }
+  },
+  {
+   "id": "gel-color-319",
+   "family": "gel-color",
+   "code": "319",
+   "title": "לק ג'ל MeAlma מי אלמה 319",
+   "name": null,
+   "hex": "#3d2743",
+   "group": "people-s-choice-collection",
+   "groupName": "קולקציית בחירת הקהל",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-319",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA319_ad1e3b13-b3e7-4f41-ba59-82945b8666b6.webp?v=1787686438",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": null,
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MA319.jpg?v=1780273343",
+    "w": 2306,
+    "h": 3075
+   }
+  },
+  {
+   "id": "gel-color-320",
+   "family": "gel-color",
+   "code": "320",
+   "title": "לק ג'ל MeAlma מי אלמה 320",
+   "name": null,
+   "hex": "#6e221d",
+   "group": "people-s-choice-collection",
+   "groupName": "קולקציית בחירת הקהל",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-320",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA320_cca89653-f8b1-413f-b9aa-a4cc3882bc7d.webp?v=1787686439",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MeAlma-320.jpg?v=1795293694",
+    "w": 1220,
+    "h": 1220
+   },
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MA320.jpg?v=1780273322",
+    "w": 2319,
+    "h": 3092
+   }
+  },
+  {
+   "id": "gel-color-321",
+   "family": "gel-color",
+   "code": "321",
+   "title": "לק ג'ל MeAlma מי אלמה 321",
+   "name": null,
+   "hex": "#6a6d66",
+   "group": "people-s-choice-collection",
+   "groupName": "קולקציית בחירת הקהל",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-321",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA321_d3dab688-a2c8-4a25-a3d1-03c7a4edf687.webp?v=1787686440",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MeAlma-321.jpg?v=1795282221",
+    "w": 1254,
+    "h": 1254
+   },
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MA321.jpg?v=1780273299",
+    "w": 2323,
+    "h": 3097
+   }
+  },
+  {
+   "id": "gel-color-322",
+   "family": "gel-color",
+   "code": "322",
+   "title": "לק ג'ל MeAlma מי אלמה 322",
+   "name": null,
+   "hex": "#313435",
+   "group": "people-s-choice-collection",
+   "groupName": "קולקציית בחירת הקהל",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": false,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-322",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA322_03e9910f-c2a4-4553-aad7-2d7ac9e84556.webp?v=1787686438",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": null,
+   "handStudio": false,
+   "interior": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/MA322.jpg?v=1780273270",
+    "w": 2310,
+    "h": 3079
+   }
+  },
+  {
+   "id": "gel-color-323",
+   "family": "gel-color",
+   "code": "323",
+   "title": "לק ג'ל MeAlma מי אלמה 323",
+   "name": "Milky Cream",
+   "hex": "#ece3de",
+   "group": "people-s-choice-collection",
+   "groupName": "קולקציית בחירת הקהל",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": true,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-323",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA323_c7939dee-3fc1-4dc9-b31e-333ab5ddff34.webp?v=1795993581",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/1F2D4A9D-475B-411C-A45E-AF7627C1AA29.png?v=1795810807",
+    "w": 1086,
+    "h": 1448
+   },
+   "handStudio": true,
+   "interior": null
+  },
+  {
+   "id": "gel-color-324",
+   "family": "gel-color",
+   "code": "324",
+   "title": "לק ג'ל MeAlma מי אלמה 324",
+   "name": "Peach Nude",
+   "hex": "#f6d3de",
+   "group": "people-s-choice-collection",
+   "groupName": "קולקציית בחירת הקהל",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": true,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-324",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA324_df793863-7dfc-47a6-a81a-d3fc560efc31.webp?v=1795993600",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/19D4F4F0-909F-4525-92E9-D5843280A77B.png?v=1795979227",
+    "w": 1086,
+    "h": 1448
+   },
+   "handStudio": true,
+   "interior": null
+  },
+  {
+   "id": "gel-color-325",
+   "family": "gel-color",
+   "code": "325",
+   "title": "לק ג'ל MeAlma מי אלמה 325",
+   "name": "Dusty Rose",
+   "hex": "#c6acb0",
+   "group": "people-s-choice-collection",
+   "groupName": "קולקציית בחירת הקהל",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": true,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-325",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA325_635f6479-d65a-4e1c-b31d-a111634ff513.webp?v=1795993618",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/53902537-1EFE-4793-91EF-9A56C7E1570E.png?v=1795979252",
+    "w": 1086,
+    "h": 1448
+   },
+   "handStudio": true,
+   "interior": null
+  },
+  {
+   "id": "gel-color-326",
+   "family": "gel-color",
+   "code": "326",
+   "title": "לק ג'ל MeAlma מי אלמה 326",
+   "name": "Caramel Latte",
+   "hex": "#946d4b",
+   "group": "people-s-choice-collection",
+   "groupName": "קולקציית בחירת הקהל",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": true,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-326",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA326_f0a2019b-7600-4056-8dea-f00b7db6547e.webp?v=1795993675",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/911D2241-7C03-4E07-9CC2-37E5C0D7116D.png?v=1795979293",
+    "w": 1086,
+    "h": 1448
+   },
+   "handStudio": true,
+   "interior": null
+  },
+  {
+   "id": "gel-color-327",
+   "family": "gel-color",
+   "code": "327",
+   "title": "לק ג'ל MeAlma מי אלמה 327",
+   "name": "Deep Eggplant",
+   "hex": "#3a2e2f",
+   "group": "people-s-choice-collection",
+   "groupName": "קולקציית בחירת הקהל",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": true,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-327",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA327_f2df8574-06ff-475b-86d7-e30107e51a24.webp?v=1795993703",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/C17292E1-2A67-4432-880D-21E0219091AA.png?v=1795979318",
+    "w": 1086,
+    "h": 1448
+   },
+   "handStudio": true,
+   "interior": null
+  },
+  {
+   "id": "gel-color-328",
+   "family": "gel-color",
+   "code": "328",
+   "title": "לק ג'ל MeAlma מי אלמה 328",
+   "name": "Milky Baby Pink",
+   "hex": "#ead9e8",
+   "group": "people-s-choice-collection",
+   "groupName": "קולקציית בחירת הקהל",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": true,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-328",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA328_819d52c3-4af6-419a-ba5c-255b875565e7.webp?v=1795993724",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/A13128BA-33B3-424B-8E32-5839BC50005F.png?v=1795979369",
+    "w": 1086,
+    "h": 1448
+   },
+   "handStudio": true,
+   "interior": null
+  },
+  {
+   "id": "gel-color-329",
+   "family": "gel-color",
+   "code": "329",
+   "title": "לק ג'ל MeAlma מי אלמה 329",
+   "name": "Mocha Grey",
+   "hex": "#4f2a1a",
+   "group": "people-s-choice-collection",
+   "groupName": "קולקציית בחירת הקהל",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": true,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-329",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA329_49b04217-49a8-4d9f-9f44-f2dd76f81e9f.webp?v=1795993743",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/050C5580-8945-49EB-A524-1B6C91E10683.png?v=1795979399",
+    "w": 1086,
+    "h": 1448
+   },
+   "handStudio": true,
+   "interior": null
+  },
+  {
+   "id": "gel-color-330",
+   "family": "gel-color",
+   "code": "330",
+   "title": "לק ג'ל MeAlma מי אלמה 330",
+   "name": "Cream Vanilla",
+   "hex": "#ddc1c2",
+   "group": "people-s-choice-collection",
+   "groupName": "קולקציית בחירת הקהל",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": true,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-330",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA330_c2d7c2ff-1d18-4abd-bb01-d50bc321e692.webp?v=1795993764",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/D82EE57D-1964-4EA7-8013-B9C3E45D7ED6.png?v=1795979461",
+    "w": 1086,
+    "h": 1448
+   },
+   "handStudio": true,
+   "interior": null
+  },
+  {
+   "id": "gel-color-331",
+   "family": "gel-color",
+   "code": "331",
+   "title": "לק ג'ל MeAlma מי אלמה 331",
+   "name": "Nude Bliss",
+   "hex": "#edb8b5",
+   "group": "people-s-choice-collection",
+   "groupName": "קולקציית בחירת הקהל",
+   "price": 59,
+   "compareAt": 64.9,
+   "available": true,
+   "isNew": true,
+   "url": "https://lakforyou.com/products/לק-גל-mealma-331",
+   "bottle": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/FMA331_f18e53fe-58d3-444b-ad35-e9b5ddbc2842.webp?v=1795993779",
+    "w": 2760,
+    "h": 3640
+   },
+   "hand": {
+    "src": "https://cdn.shopify.com/s/files/1/0540/1332/9579/files/A0E5EC1C-0B80-48DC-8A95-EC08E6F763F6.png?v=1795979500",
+    "w": 1086,
+    "h": 1448
+   },
+   "handStudio": true,
+   "interior": null
+  }
+ ]
+}
