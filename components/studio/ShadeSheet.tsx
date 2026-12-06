@@ -208,7 +208,7 @@ function Info({ shade, onShowInRoom }: { shade: Shade; onShowInRoom: (id: string
             </button>
           </div>
         ) : (
-          <button type="button" className="st-btn sh-add" onClick={() => add(shade.id)} disabled={!shade.available}>
+          <button type="button" className="st-btn sh-add" onClick={(e) => add(shade.id, e.currentTarget)} disabled={!shade.available}>
             {shade.available ? 'הוסיפו לסל' : 'אזל מהמלאי'}
           </button>
         )}

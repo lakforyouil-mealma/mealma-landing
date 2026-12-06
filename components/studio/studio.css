@@ -674,15 +674,22 @@ html.scene-on .bag:not(.is-open) { translate: 0 calc(100% + 24px + env(safe-area
 .bag-qty button { width: 28px; height: 28px; border-radius: 50%; box-shadow: inset 0 0 0 1px rgba(245, 239, 231, 0.35); font-size: 15px; line-height: 1; }
 .bag-line { font-size: 13px; min-width: 52px; text-align: end; }
 
-/* ── Polish drop that flies into the bag (components/studio/drop.ts) ── */
-.st-drop {
-  position: fixed; left: 0; top: 0; z-index: 400; pointer-events: none;
-  width: 18px; height: 18px; margin: -9px 0 0 -9px;
-  border-radius: 0 50% 50% 50%; /* the sharp corner becomes the tip once rotated 45° */
-  background: radial-gradient(circle at 62% 66%, rgba(255, 255, 255, 0.75) 0 12%, rgba(255, 255, 255, 0) 34%), var(--c);
-  box-shadow: inset -2px -3px 5px rgba(0, 0, 0, 0.22), 0 4px 10px -2px rgba(0, 0, 0, 0.35);
+/* ── Add to bag: the bottle drops into an open MeAlma box (components/studio/boxdrop.ts) ── */
+.st-boxfx { position: fixed; left: 0; top: 0; z-index: 400; pointer-events: none; }
+.st-boxfx-shadow {
+  position: absolute; left: 6%; right: 6%; bottom: -4%; height: 10%; border-radius: 50%;
+  background: radial-gradient(closest-side, rgba(42, 20, 26, 0.34), rgba(42, 20, 26, 0));
+}
+.st-boxfx-box {
+  position: absolute; inset: 0; transform-origin: 50% 100%;
+  filter: drop-shadow(0 14px 18px rgba(42, 20, 26, 0.22));
   will-change: transform, opacity;
 }
+.st-boxfx-back, .st-boxfx-front { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; user-select: none; }
+.st-boxfx-back { z-index: 1; }
+.st-boxfx-front { z-index: 3; }
+.st-boxfx-bottle { position: absolute; left: 0; top: 0; z-index: 4; will-change: transform, opacity; }
+.st-boxfx-bottle img { position: absolute; max-width: none; }
 
 @media (prefers-reduced-motion: reduce) {
   .studio *, .studio *::before { transition-duration: 0.01ms !important; }

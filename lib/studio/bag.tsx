@@ -2,7 +2,7 @@
 
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from 'react';
 import { events } from '@/lib/analytics';
-import { flyDrop } from '@/components/studio/drop';
+import { dropInBox, preloadBox } from '@/components/studio/boxdrop';
 import { FAMILIES, byId, familyLabel } from './shades';
 import type { Shade } from './types';
 
@@ -21,7 +21,7 @@ interface BagValue {
   total: number;
   lines: BagLine[];
   qtyOf: (id: string) => number;
-  /** `from`: the pressed button — a drop of the shade flies from it into the bag. */
+  /** `from`: the pressed button — the shade's bottle hops from it into a MeAlma box that flies into the bag. */
   add: (id: string, from?: Element | null) => void;
   setQty: (id: string, qty: number) => void;
   clear: () => void;
@@ -42,6 +42,8 @@ export function BagProvider({ children }: { children: ReactNode }) {
       setItems(clean);
     } catch {}
     setHydrated(true);
+    const t = window.setTimeout(preloadBox, 1500);
+    return () => window.clearTimeout(t);
   }, []);
 
   useEffect(() => {
@@ -61,7 +63,7 @@ export function BagProvider({ children }: { children: ReactNode }) {
   const add = useCallback((id: string, from?: Element | null) => {
     const s = byId(id);
     if (s) events.cartAdd(s.code, s.family, s.price);
-    if (s && from) flyDrop(from, s.hex ?? '#d9b8ac');
+    if (s && from) dropInBox(from, s);
     setItems((cur) => ({ ...cur, [id]: clamp((cur[id] ?? 0) + 1) }));
   }, []);
 
