@@ -150,7 +150,43 @@ html.has-bag .scroll-progress { bottom: calc(86px + env(safe-area-inset-bottom))
 .sc-actions .st-btn, .sc-dock .st-btn { height: 48px; padding: 0 12px; font-size: 14px; }
 @keyframes sc-in { from { opacity: 0; transform: translateY(6px); } }
 
-/* The close-up: the shade dots, and back to the bottles next to "add to bag", where the thumb already is. */
+/* The close-up: back to the bottles (top-left, the photo is empty there), and the shade dots. */
+.sc-back {
+  position: absolute; z-index: 5; left: 16px;
+  top: max(calc(env(safe-area-inset-top) + 72px), calc(var(--sy) + 0.13 * var(--sh)));
+  display: inline-flex; align-items: center; gap: 8px; height: 38px; padding: 0 14px 0 4px; border-radius: 99px;
+  background: rgba(255, 255, 255, 0.74); color: #2a1f18; font-size: 13px; font-weight: 500; letter-spacing: 0.01em;
+  -webkit-backdrop-filter: blur(14px) saturate(1.3); backdrop-filter: blur(14px) saturate(1.3);
+  box-shadow: 0 10px 26px -14px rgba(20, 12, 10, 0.55), inset 0 0 0 1px rgba(255, 255, 255, 0.7);
+  transition: transform 0.25s var(--ease), background-color 0.25s;
+}
+.sc-back i {
+  display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%;
+  background: #2a1f18; color: #fff8f3;
+}
+.sc-back i svg { width: 15px; height: 15px; }
+.sc-back:active { transform: scale(0.95); }
+/* Arrives with the close-up, then the arrow beckons a few times and settles. */
+.sc[data-mode='close'] .sc-back { animation: sc-back-in 0.7s var(--ease) 0.15s both; }
+.sc[data-mode='close'] .sc-back i { animation: sc-back-ring 1.8s var(--ease) 0.8s 2; }
+.sc[data-mode='close'] .sc-back i svg { animation: sc-back-nudge 1.8s var(--ease) 0.8s 3; }
+@keyframes sc-back-in {
+  from { opacity: 0; transform: translateY(-10px) scale(0.86); filter: blur(4px); }
+}
+@keyframes sc-back-ring {
+  0% { box-shadow: 0 0 0 0 rgba(42, 31, 24, 0.35); }
+  70%, 100% { box-shadow: 0 0 0 9px rgba(42, 31, 24, 0); }
+}
+@keyframes sc-back-nudge {
+  0%, 60%, 100% { translate: 0 0; }
+  25% { translate: 3px 0; }
+  42% { translate: -1px 0; }
+}
+@media (hover: hover) {
+  .sc-back:hover { background: #fff; }
+  .sc-back:hover i svg { translate: 2px 0; transition: translate 0.25s var(--ease); }
+}
+.sc-back:focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; }
 .sc-dock {
   position: absolute; z-index: 4; left: 12px; right: 12px; bottom: calc(env(safe-area-inset-bottom) + 12px);
   max-width: 480px; margin-inline: auto; display: grid; gap: 12px; padding: 14px 16px 16px; border-radius: 26px;
@@ -171,15 +207,6 @@ html.has-bag .scroll-progress { bottom: calc(86px + env(safe-area-inset-bottom))
 }
 .sc-dot[aria-pressed='true']::after { opacity: 1; transform: none; }
 .sc-dot:focus-visible { outline: 2px solid var(--ink); outline-offset: 7px; }
-.sc-dock-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
-.sc-dock .sc-back {
-  gap: 6px; background: #fff; color: #2a1f18;
-  box-shadow: inset 0 0 0 1px rgba(42, 31, 24, 0.14), 0 8px 20px -12px rgba(20, 12, 10, 0.45);
-}
-.sc-back svg { flex: none; margin-inline-start: -4px; }
-@media (hover: hover) {
-  .sc-dock .sc-back:hover { box-shadow: inset 0 0 0 1px rgba(42, 31, 24, 0.3), 0 10px 24px -12px rgba(20, 12, 10, 0.5); }
-}
 
 /* Only the controls of the current view; nothing while the camera moves. */
 .sc-wideui, .sc-closeui { transition: opacity 0.4s var(--ease) 0.05s, visibility 0s; }
@@ -226,8 +253,8 @@ html.has-bag .scroll-progress { bottom: calc(86px + env(safe-area-inset-bottom))
   .sc-dock .sc-head { flex-direction: column; align-items: flex-start; gap: 6px; }
   .sc-dots { gap: 12px; }
   .sc-dot { width: 34px; height: 34px; }
-  .sc-dock-actions { display: flex; }
   .sc-dock .st-btn { padding: 0 22px; }
+  .sc-back { left: max(24px, calc(var(--sx) + 0.03 * var(--sw))); top: max(86px, calc(var(--sy) + 0.1 * var(--sh))); }
 
   /* Landscape phones: the scene is all the hero there is. */
   @media (max-height: 540px) {
@@ -240,6 +267,8 @@ html.has-bag .scroll-progress { bottom: calc(86px + env(safe-area-inset-bottom))
     .sc-actions .st-btn { height: 40px; }
     .sc-dock { bottom: 10px; padding: 8px 8px 8px 16px; gap: 14px; }
     .sc-dock .sc-price { display: none; }
+    .sc-back { top: 60px; height: 34px; }
+    .sc-back i { width: 26px; height: 26px; }
     .sc-dot { width: 30px; height: 30px; }
     .sc-dock .st-btn { height: 40px; }
   }
@@ -657,5 +686,5 @@ html.scene-on .bag:not(.is-open) { translate: 0 calc(100% + 24px + env(safe-area
 
 @media (prefers-reduced-motion: reduce) {
   .studio *, .studio *::before { transition-duration: 0.01ms !important; }
-  .sc-hint, .sc-title { animation: none; }
+  .sc-hint, .sc-title, .sc[data-mode='close'] .sc-back, .sc[data-mode='close'] .sc-back i, .sc[data-mode='close'] .sc-back i svg { animation: none; }
 }

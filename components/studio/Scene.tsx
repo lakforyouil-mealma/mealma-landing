@@ -561,6 +561,12 @@ export default function Scene({ onShade, onTone, onBag }: Props) {
         </div>
       </div>
 
+      <button type="button" ref={backRef} className="sc-back sc-closeui" onClick={(e) => onBack(e.detail === 0)}>
+        <i aria-hidden="true">
+          <Chevron dir="right" />
+        </i>
+        חזרה לבקבוקים
+      </button>
       <div className="sc-dock sc-closeui">
         <div className="sc-head">
           {title}
@@ -579,15 +585,9 @@ export default function Scene({ onShade, onTone, onBag }: Props) {
             />
           ))}
         </div>
-        <div className="sc-dock-actions">
-          <button type="button" ref={backRef} className="st-btn sc-back" onClick={(e) => onBack(e.detail === 0)}>
-            <Chevron dir="right" />
-            כל הבקבוקים
-          </button>
-          <button type="button" className="st-btn" onClick={(e) => add(shade.id, e.currentTarget)}>
-            {qty ? `בסל · ${qty}` : `הוסיפו לסל · ${price(shade.price)} ₪`}
-          </button>
-        </div>
+        <button type="button" className="st-btn" onClick={(e) => add(shade.id, e.currentTarget)}>
+          {qty ? `בסל · ${qty}` : `הוסיפו לסל · ${price(shade.price)} ₪`}
+        </button>
       </div>
     </section>
   );
