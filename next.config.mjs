@@ -17,6 +17,7 @@ const nextConfig = {
   async rewrites() {
     return [
       { source: '/colors', destination: '/colors.html' },
+      { source: '/book', destination: '/book/index.html' },
     ];
   },
 };
