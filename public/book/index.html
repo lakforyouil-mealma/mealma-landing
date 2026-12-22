@@ -23,51 +23,71 @@
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 *{box-sizing:border-box;margin:0}html,body{height:100%;overflow:hidden;max-width:100%}body{background:#E3D2C4;color:#2A1F18;font:400 15px/1.4 Heebo,sans-serif;display:grid;grid-template-rows:minmax(0,1fr) auto;grid-template-columns:minmax(0,1fr);height:100dvh;overflow:hidden}
-#stage{position:relative;min-height:0;display:grid;place-items:center;perspective:2600px}
-#book{position:relative;width:calc(var(--w)*2);height:calc(var(--w)*1.4142857);transition:transform .8s cubic-bezier(.32,.72,0,1);transform-style:preserve-3d;direction:ltr}
-#book.first{transform:translateX(25%)}#book.last{transform:translateX(-25%)}
-.leaf{position:absolute;left:0;top:0;width:50%;height:100%;transform-origin:100% 50%;transform-style:preserve-3d;transition:transform .95s cubic-bezier(.45,.05,.2,1)}
-.leaf.on{transform:rotateY(180deg)}
-.side{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;background:#F7F1EA;overflow:hidden}.leaf.cur .side{box-shadow:0 10px 30px rgba(60,32,18,.22)}
-.side.b{transform:rotateY(180deg)}.side img{width:100%;height:100%;display:block}
+#stage{position:relative;overflow:hidden;touch-action:pinch-zoom;user-select:none;-webkit-user-select:none;min-height:0;display:grid;place-items:center;}
+#book{position:absolute;left:calc(50% - var(--w));top:calc(50% - var(--w)*.70711);width:calc(var(--w)*2);height:calc(var(--w)*1.4142857);direction:ltr;will-change:transform}
+/* no shared 3D scene: each leaf is a flat layer with its own perspective, so paint order is exactly z-index */
+.leaf{position:absolute;left:0;top:0;width:50%;height:100%;transform-origin:100% 50%;will-change:transform}
+.side{position:absolute;inset:0;background:#F7F1EA;overflow:hidden}.side.b{transform:scaleX(-1);visibility:hidden}.leaf.on .side.b{visibility:inherit}.leaf.on .side.f{visibility:hidden}
+.side img{width:100%;height:100%;display:block;-webkit-touch-callout:none}
 .side:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(270deg,rgba(40,20,10,.2),rgba(40,20,10,0) 9%)}.side.b:after{background:linear-gradient(90deg,rgba(40,20,10,.2),rgba(40,20,10,0) 9%)}
-#strip{display:none}
+.sh{position:absolute;top:0;width:50%;height:100%;box-shadow:0 10px 30px rgba(60,32,18,.24);transition:opacity .4s}.sh.l{left:0}.sh.r{left:50%}
+#hint{position:absolute;bottom:2px;left:0;right:0;text-align:center;font-size:13px;opacity:.72;pointer-events:none}#hint[hidden]{display:none}
 nav{display:flex;align-items:center;justify-content:center;gap:10px;padding:10px 16px calc(14px + env(safe-area-inset-bottom));flex-wrap:wrap}
 nav button,nav a{font:inherit;color:inherit;background:none;border:1px solid rgba(42,31,24,.35);border-radius:6px;min-height:44px;padding:0 18px;display:inline-flex;align-items:center;text-decoration:none;cursor:pointer}
 nav a.wa{background:#2A1F18;color:#FAF6F0;border-color:#2A1F18}nav button:hover,nav a:hover{border-color:#2A1F18}nav button:disabled{opacity:.35;cursor:default}
 :focus-visible{outline:2px solid #7c011c;outline-offset:3px}#pos{min-width:84px;text-align:center;font-variant-numeric:tabular-nums}
-@media (max-width:820px),(max-aspect-ratio:1/1){#stage{display:block}#book{display:none}#strip{display:flex;width:100%;contain:strict;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}#strip::-webkit-scrollbar{display:none}
-#strip figure{flex:0 0 100%;scroll-snap-align:center;scroll-snap-stop:always;display:grid;place-items:center;padding:12px 14px 4px;min-width:0;min-height:0;height:100%;grid-template:minmax(0,1fr)/minmax(0,1fr)}#strip img{cursor:zoom-in;width:100%;height:100%;min-height:0;object-fit:contain;display:block;filter:drop-shadow(0 6px 14px rgba(60,32,18,.25))}nav{gap:6px;padding-inline:8px;flex-wrap:nowrap}nav button,nav a{padding:0 11px;font-size:14px;white-space:nowrap}#pos{min-width:52px;font-size:14px}.dl{display:none}}
+@media (max-width:820px){nav{gap:6px;padding-inline:8px;flex-wrap:nowrap}nav button,nav a{padding:0 11px;font-size:14px;white-space:nowrap}#pos{min-width:52px;font-size:14px}.dl{display:none}}
+/* phone held sideways: open book at full height, controls in a side column */
+@media (orientation:landscape) and (max-height:520px){body{grid-template:minmax(0,1fr)/minmax(0,1fr) auto;padding-right:env(safe-area-inset-right)}nav{flex-direction:column;padding:6px 6px 6px max(10px,env(safe-area-inset-left));gap:6px}#pos{white-space:nowrap}nav button,nav a{width:100%;justify-content:center;min-height:44px;padding:0 12px;font-size:14px}.dl{display:none}}
 #zoom{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;border:0;padding:0;margin:0;background:#E3D2C4;overflow:auto;overscroll-behavior:contain;direction:ltr}#zoom img{display:block;width:var(--z);max-width:none;height:auto;cursor:zoom-out}
 #zoom button{position:fixed;z-index:1;bottom:calc(16px + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);font:inherit;min-height:44px;padding:0 24px;border:0;border-radius:6px;background:#2A1F18;color:#FAF6F0;cursor:pointer}
-@media (prefers-reduced-motion:reduce){.leaf,#book{transition:none}}
+@media (prefers-reduced-motion:reduce){.sh{transition:none}}
 </style></head><body>
-<main id="stage" aria-label="קטלוג MeAlma"><div id="book"></div><div id="strip" tabindex="0" aria-label="עמודי הקטלוג"></div></main>
+<main id="stage" aria-label="קטלוג MeAlma"><div id="book"><i class="sh l"></i><i class="sh r"></i></div><p id="hint" hidden>החליקו לדפדוף, הקישו להגדלה</p></main>
 <dialog id="zoom" aria-label="עמוד מוגדל"><button type="button">סגירה</button><img alt=""></dialog>
 <nav aria-label="ניווט בקטלוג"><button id="prev">הקודם</button><span id="pos" aria-live="polite"></span><button id="next">הבא</button><a href="/book/MeAlma-Catalog-2027.pdf" download aria-label="הורדת PDF"><span class="dl">הורדת&nbsp;</span>PDF</a><a class="wa" href="https://wa.me/972547778055?text=%D7%94%D7%99%D7%99%2C%20%D7%A8%D7%90%D7%99%D7%AA%D7%99%20%D7%90%D7%AA%20%D7%94%D7%A7%D7%98%D7%9C%D7%95%D7%92%20%D7%A9%D7%9C%20MeAlma%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A4%D7%A8%D7%98%D7%99%D7%9D">וואטסאפ</a></nav>
 <script>
 const N=32,T={1:'שער',2:'יד עם גוון 331',3:'דיוק שמרגיש כמו יוקרה',4:'הקולקציה במספרים',5:'תוכן',6:'הבקבוק',7:'יתרונות',8:'114 גוונים',9:'114 גוונים',10:'גוון 117',11:'ורודים',12:'גוון 223',13:'אדומים, כתום ובורדו',14:'גוון 166',15:'ירוקים, כחולים וסגולים',16:'גוון 179',17:'חומים, ניוד וקלאסיים',18:'בחירת הקהל',19:'בחירת הקהל',20:'בחירת הקהל, גוונים 299 עד 313',21:'בחירת הקהל, גוונים 314 עד 331',22:'ראבר בייס צבעוני',23:'גווני ראבר בייס',24:'ראבר בייס',25:'טופ ללא נטרול',26:'פוליג׳ל',27:'שלושה צעדים',28:'הסטנד',29:'כל הקולקציה בסטנד אחד',30:'לוח הצבעים',31:'בואו נעבוד יחד',32:'יצירת קשר'};
-const $=i=>document.getElementById(i),book=$('book'),strip=$('strip'),src=n=>`/book/p${String(n).padStart(2,'0')}.webp`;
-const PH=[8,9],im=(n,l)=>{const ph=l&&PH.includes(n);const i=new Image();i.alt=`עמוד ${n}: ${T[n]}`;i.width=ph?1440:1500;i.height=ph?2560:2121;i.decoding='async';i.draggable=false;i.dataset.n=n;if(l){i.loading=n<4?'eager':'lazy';if(n<2)i.decoding='sync';i.src=ph?src(n).replace('.webp','m.webp'):src(n)};return i};
-// Hebrew binding: spine on the right of page 1, every leaf turns left to right.
-const L=[];for(let n=1;n<=N;n+=2){const d=document.createElement('div');d.className='leaf';for(const[k,c]of[[n,'f'],[n+1,'b']]){const s=document.createElement('div');s.className='side '+c;s.append(im(k));d.append(s)}book.append(d);L.push(d);
-}
-for(let n=1;n<=N;n++){const f=document.createElement('figure');f.append(im(n,1));strip.append(f)}
-const mob=()=>getComputedStyle(book).display==='none';let s=0,m=1,hold=0;const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
-function load(){L.forEach((d,i)=>{if(Math.abs(i-s)<3)d.querySelectorAll('img:not([src])').forEach(i=>i.src=src(i.dataset.n))})}
-function fit(){const r=$('stage').getBoundingClientRect();book.style.setProperty('--w',Math.floor(Math.min((r.width-48)/2,(r.height-36)/1.4142857))+'px')}
-function draw(moved){L.forEach((d,i)=>{d.classList.toggle('on',i<s);d.classList.toggle('cur',i===s||i===s-1);d.style.zIndex=i===moved?99:i<s?i:N-i;d.inert=!(i===s||i===s-1)});
- if(moved!=null)setTimeout(()=>L.forEach((d,i)=>d.style.zIndex=i<s?i:N-i),960);book.className=s===0?'first':s===L.length?'last':'';if(!mob())load();ui()}
-function ui(){const M=mob();$('pos').textContent=M?`${m} / ${N}`:s===0?`1 / ${N}`:s===L.length?`${N} / ${N}`:`${2*s}-${2*s+1} / ${N}`;$('pos').dir='ltr';$('prev').disabled=M?m===1:s===0;$('next').disabled=M?m===N:s===L.length}
-function go(d){if(mob()){m=Math.max(1,Math.min(N,m+d));s=Math.floor(m/2);hold=Date.now()+900;strip.scrollTo({left:-(m-1)*strip.clientWidth,behavior:calm?'auto':'smooth'});ui();return}const t=s+d;if(t<0||t>L.length)return;const k=d>0?s:t;s=t;m=Math.max(1,2*s);draw(k)}
+const $=i=>document.getElementById(i),stage=$('stage'),book=$('book'),zoom=$('zoom'),zi=zoom.querySelector('img'),hint=$('hint');
+const one=()=>innerWidth<=innerHeight,touch=matchMedia('(pointer:coarse)').matches; // one page at a time when upright, open spread when wide
+const src=n=>`/book/p${String(n).padStart(2,'0')}${one()&&(n===8||n===9)?'m':''}.webp`;
+// Hebrew binding: odd pages sit left of the spine, even pages right; every leaf turns left to right.
+const L=[];for(let n=1;n<=N;n+=2){const d=document.createElement('div');d.className='leaf';for(const[k,c]of[[n,'f'],[n+1,'b']]){const e=document.createElement('div'),i=new Image();e.className='side '+c;i.alt=`עמוד ${k}: ${T[k]}`;i.width=1500;i.height=2121;i.decoding='sync';i.draggable=false;i.dataset.n=k;e.append(i);d.append(e)}book.append(d);L.push(d)}
+const E=L.length;let m=1,s=0,w=0,W=0,zoomed=false;
+function load(){L.forEach((d,i)=>{if(Math.abs(i-s)<3)d.querySelectorAll('img').forEach(i=>{const u=src(+i.dataset.n);if(i.getAttribute('src')!==u)i.src=u})})}
+function fit(){const r=stage.getBoundingClientRect(),low=innerHeight<=520;W=r.width;w=Math.floor(one()?Math.min(W*.91,(r.height-24)/1.4142857):Math.min((W-(low?16:48))/2,(r.height-(low?12:36))/1.4142857));book.style.setProperty('--w',w+'px');hint.hidden=zoomed||!touch||!one()||r.height-w*1.4142857<56}
+// where the book must sit so page/spread k is in view; upright, the facing page peeks in beside the spine
+function cam(k){if(!one())return k<2?w/2:k>=N?-w/2:0;const b=k===1||k===N?0:Math.max(0,Math.min((W-w)/2-8,24));return k%2?w/2-b:b-w/2}
+const step=d=>one()?m+d:d>0?(s+1>=E?N:2*s+2):(s<=1?1:2*s-2);
+// motion: one loop owns every angle and the book position. Left of the spine lower leaves lie on top, right of it higher ones,
+// so the order can only change while a leaf stands edge-on and nothing pops.
+const A=L.map(()=>0),calm=matchMedia('(prefers-reduced-motion:reduce)').matches,ease=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;let X=0,tw=[],raf=0,ticket=0;
+function paint(){book.style.transform=`translate3d(${X}px,0,0)`;L.forEach((d,i)=>{const on=A[i]>=90;d.style.transform=`perspective(${w*4.2}px) rotateY(${A[i]}deg)`;d.classList.toggle('on',on);d.style.zIndex=on?i+1:E-i;d.style.visibility=Math.abs(i-s+.5)<3||(A[i]>0&&A[i]<180)?'visible':'hidden'})}
+function tick(now){raf=0;tw=tw.filter(t=>{const p=Math.min(1,Math.max(0,(now-t.t0)/t.ms)),v=t.a+(t.b-t.a)*ease(p);t.i<0?X=v:A[t.i]=v;return p<1});paint();if(tw.length)raf=requestAnimationFrame(tick)}
+function settle(now){cancelAnimationFrame(raf);raf=0;const t0=performance.now(),old=tw;tw=[];const add=(i,a,b)=>{if(Math.abs(a-b)<.01){i<0?X=b:A[i]=b;return}const k=old.find(t=>t.i===i&&t.b===b);if(k&&!now){tw.push(k);return}if(now){i<0?X=b:A[i]=b}else tw.push({i,a,b,t0,ms:i<0?700:Math.max(280,820*Math.sqrt(Math.abs(b-a)/180))})};
+ add(-1,X,cam(m));L.forEach((_,i)=>add(i,A[i],i<s?180:0));if(tw.length)raf=requestAnimationFrame(tick);else paint()}
+const ready=()=>{const v=[];for(const n of one()?[m]:[2*s,2*s+1])if(n>=1&&n<=N)v.push(L[(n-1)>>1].querySelectorAll('img')[(n-1)%2]);return Promise.race([Promise.all(v.map(i=>i.decode().catch(()=>{}))),new Promise(f=>setTimeout(f,2500))])};
+function draw(now){s=Math.floor(m/2);L.forEach((d,i)=>{d.inert=!(i===s||i===s-1)});book.children[0].style.opacity=s<E?1:0;book.children[1].style.opacity=s>0?1:0;load();
+ $('pos').dir='ltr';$('pos').textContent=(one()||m===1||m===N?m:`${2*s}-${2*s+1}`)+` / ${N}`;$('prev').disabled=m===1;$('next').disabled=m===N;
+ const q=++ticket;if(now||calm)settle(true);else ready().then(()=>q===ticket&&!g&&settle())} // never uncover a page that has not loaded
+function leafFor(d){return d>0?(one()&&m%2===0?null:s):(one()&&m%2?null:s-1)}
+function go(d){const k=step(d);if(k<1||k>N||k===m)return;m=k;draw()}
 $('next').onclick=()=>go(1);$('prev').onclick=()=>go(-1);
-addEventListener('keydown',e=>{if(e.key==='ArrowLeft')go(1);if(e.key==='ArrowRight')go(-1)});
-book.onclick=e=>{const r=book.getBoundingClientRect();go(e.clientX<r.left+r.width/2?1:-1)};
-strip.addEventListener('scroll',()=>{if(Date.now()<hold)return;const k=Math.round(Math.abs(strip.scrollLeft)/strip.clientWidth)+1;if(k!==m){m=k;s=Math.floor(m/2);ui()}},{passive:true});
-// phones: tap a page to enlarge it around the tapped point, drag to look around, tap again to close
-const zoom=$('zoom'),zi=zoom.querySelector('img');
-strip.addEventListener('click',e=>{const t=e.target;if(t.tagName!=='IMG')return;const r=t.getBoundingClientRect(),a=t.getAttribute('width')/t.getAttribute('height'),w=Math.min(r.width,r.height*a),h=w/a,x=(e.clientX-r.left-(r.width-w)/2)/w,y=(e.clientY-r.top-(r.height-h)/2)/h;
- const W=Math.max(innerWidth*1.2,Math.min(w*2.6,1500));zi.src=t.currentSrc||t.src;zi.alt=t.alt;zi.width=t.getAttribute('width');zi.height=t.getAttribute('height');zoom.style.setProperty('--z',W+'px');zoom.showModal();zoom.scrollTo(x*W-innerWidth/2,y*W/a-innerHeight/2)});
+addEventListener('keydown',e=>{if(zoom.open)return;if(e.key==='ArrowLeft')go(1);if(e.key==='ArrowRight')go(-1)});
+// drag: the page follows the finger
+let g=null,moved=false;
+stage.addEventListener('pointerdown',e=>{if(!e.isPrimary){drop(false);return}if(e.button)return;moved=false;g={x:e.clientX,y:e.clientY,t:e.timeStamp,d:0,p:0,id:e.pointerId}});
+stage.addEventListener('pointermove',e=>{if(!g||e.pointerId!==g.id)return;let dx=e.clientX-g.x;if(!moved){if(Math.abs(dx)<8||Math.abs(dx)<Math.abs(e.clientY-g.y))return;moved=true;stage.setPointerCapture(g.id);settle(true)}
+ const d=dx>0?1:-1,k=step(d),l=leafFor(d);g.d=d;L.forEach((_,i)=>A[i]=i<s?180:0);
+ if(k<1||k>N||k===m){g.p=0;X=cam(m)+dx*.18}else{g.p=Math.min(1,Math.abs(dx)/(w*.95));X=cam(m)+(cam(k)-cam(m))*g.p;if(l!=null)A[l]=d>0?180*g.p:180*(1-g.p)}paint()});
+function drop(ok,e){if(!g)return;const q=g;g=null;if(!moved)return;const fast=e&&q.p>.06&&e.timeStamp-q.t<350;if(ok&&(q.p>.3||fast))go(q.d);else settle()}
+stage.addEventListener('pointerup',e=>drop(true,e));stage.addEventListener('pointercancel',()=>drop(false));
+// tap: phones enlarge the page around the finger (tapping the peeking page turns to it); mouse on the open book turns pages
+stage.addEventListener('click',e=>{if(moved){moved=false;return}const r=book.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)return;const left=e.clientX<r.left+r.width/2;
+ if(one()){if(left!==(m%2===1)){go(left?1:-1);return}}else if(!touch){go(left?1:-1);return}
+ const n=one()?m:left?2*s+1:2*s;if(n<1||n>N)return;const x=(e.clientX-(left?r.left:r.left+w))/w,y=(e.clientY-r.top)/r.height,Z=Math.max(innerWidth*1.2,Math.min(w*2.6,1500));
+ zi.src=src(n);zi.alt=`עמוד ${n}: ${T[n]}`;zi.width=1500;zi.height=2121;zoom.style.setProperty('--z',Z+'px');zoom.showModal();zoom.scrollTo(x*Z-innerWidth/2,y*Z*1.414-innerHeight/2);zoomed=true;hint.hidden=true});
 zoom.addEventListener('click',()=>zoom.close());
-addEventListener('resize',()=>{fit();draw();if(mob()){hold=Date.now()+300;strip.scrollTo({left:-(m-1)*strip.clientWidth,behavior:'auto'})}});fit();draw();
+function again(){fit();draw(true)}
+addEventListener('resize',again);again();
 </script></body></html>
