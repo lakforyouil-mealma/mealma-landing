@@ -37,15 +37,18 @@ nav button,nav a{font:inherit;color:inherit;background:none;border:1px solid rgb
 nav a.wa{background:#2A1F18;color:#FAF6F0;border-color:#2A1F18}nav button:hover,nav a:hover{border-color:#2A1F18}nav button:disabled{opacity:.35;cursor:default}
 :focus-visible{outline:2px solid #7c011c;outline-offset:3px}#pos{min-width:84px;text-align:center;font-variant-numeric:tabular-nums}
 @media (max-width:820px),(max-aspect-ratio:1/1){#stage{display:block}#book{display:none}#strip{display:flex;width:100%;contain:strict;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}#strip::-webkit-scrollbar{display:none}
-#strip figure{flex:0 0 100%;scroll-snap-align:center;scroll-snap-stop:always;display:grid;place-items:center;padding:12px 14px 4px;min-width:0;min-height:0;height:100%;grid-template:minmax(0,1fr)/minmax(0,1fr)}#strip img{width:100%;height:100%;min-height:0;object-fit:contain;display:block;filter:drop-shadow(0 6px 14px rgba(60,32,18,.25))}nav{gap:6px;padding-inline:8px;flex-wrap:nowrap}nav button,nav a{padding:0 11px;font-size:14px;white-space:nowrap}#pos{min-width:52px;font-size:14px}.dl{display:none}}
+#strip figure{flex:0 0 100%;scroll-snap-align:center;scroll-snap-stop:always;display:grid;place-items:center;padding:12px 14px 4px;min-width:0;min-height:0;height:100%;grid-template:minmax(0,1fr)/minmax(0,1fr)}#strip img{cursor:zoom-in;width:100%;height:100%;min-height:0;object-fit:contain;display:block;filter:drop-shadow(0 6px 14px rgba(60,32,18,.25))}nav{gap:6px;padding-inline:8px;flex-wrap:nowrap}nav button,nav a{padding:0 11px;font-size:14px;white-space:nowrap}#pos{min-width:52px;font-size:14px}.dl{display:none}}
+#zoom{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;border:0;padding:0;margin:0;background:#E3D2C4;overflow:auto;overscroll-behavior:contain;direction:ltr}#zoom img{display:block;width:var(--z);max-width:none;height:auto;cursor:zoom-out}
+#zoom button{position:fixed;z-index:1;bottom:calc(16px + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);font:inherit;min-height:44px;padding:0 24px;border:0;border-radius:6px;background:#2A1F18;color:#FAF6F0;cursor:pointer}
 @media (prefers-reduced-motion:reduce){.leaf,#book{transition:none}}
 </style></head><body>
 <main id="stage" aria-label="קטלוג MeAlma"><div id="book"></div><div id="strip" tabindex="0" aria-label="עמודי הקטלוג"></div></main>
+<dialog id="zoom" aria-label="עמוד מוגדל"><button type="button">סגירה</button><img alt=""></dialog>
 <nav aria-label="ניווט בקטלוג"><button id="prev">הקודם</button><span id="pos" aria-live="polite"></span><button id="next">הבא</button><a href="/book/MeAlma-Catalog-2027.pdf" download aria-label="הורדת PDF"><span class="dl">הורדת&nbsp;</span>PDF</a><a class="wa" href="https://wa.me/972547778055?text=%D7%94%D7%99%D7%99%2C%20%D7%A8%D7%90%D7%99%D7%AA%D7%99%20%D7%90%D7%AA%20%D7%94%D7%A7%D7%98%D7%9C%D7%95%D7%92%20%D7%A9%D7%9C%20MeAlma%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A4%D7%A8%D7%98%D7%99%D7%9D">וואטסאפ</a></nav>
 <script>
 const N=32,T={1:'שער',2:'יד עם גוון 331',3:'דיוק שמרגיש כמו יוקרה',4:'הקולקציה במספרים',5:'תוכן',6:'הבקבוק',7:'יתרונות',8:'114 גוונים',9:'114 גוונים',10:'גוון 117',11:'ורודים',12:'גוון 223',13:'אדומים, כתום ובורדו',14:'גוון 166',15:'ירוקים, כחולים וסגולים',16:'גוון 179',17:'חומים, ניוד וקלאסיים',18:'בחירת הקהל',19:'בחירת הקהל',20:'בחירת הקהל, גוונים 299 עד 313',21:'בחירת הקהל, גוונים 314 עד 331',22:'ראבר בייס צבעוני',23:'גווני ראבר בייס',24:'ראבר בייס',25:'טופ ללא נטרול',26:'פוליג׳ל',27:'שלושה צעדים',28:'הסטנד',29:'כל הקולקציה בסטנד אחד',30:'לוח הצבעים',31:'בואו נעבוד יחד',32:'יצירת קשר'};
 const $=i=>document.getElementById(i),book=$('book'),strip=$('strip'),src=n=>`/book/p${String(n).padStart(2,'0')}.webp`;
-const im=(n,l)=>{const i=new Image();i.alt=`עמוד ${n}: ${T[n]}`;i.width=1500;i.height=2121;i.decoding='async';i.draggable=false;i.dataset.n=n;if(l){i.loading=n<4?'eager':'lazy';if(n<2)i.decoding='sync';i.src=src(n)};return i};
+const PH=[8,9],im=(n,l)=>{const ph=l&&PH.includes(n);const i=new Image();i.alt=`עמוד ${n}: ${T[n]}`;i.width=ph?1440:1500;i.height=ph?2560:2121;i.decoding='async';i.draggable=false;i.dataset.n=n;if(l){i.loading=n<4?'eager':'lazy';if(n<2)i.decoding='sync';i.src=ph?src(n).replace('.webp','m.webp'):src(n)};return i};
 // Hebrew binding: spine on the right of page 1, every leaf turns left to right.
 const L=[];for(let n=1;n<=N;n+=2){const d=document.createElement('div');d.className='leaf';for(const[k,c]of[[n,'f'],[n+1,'b']]){const s=document.createElement('div');s.className='side '+c;s.append(im(k));d.append(s)}book.append(d);L.push(d);
 }
@@ -61,5 +64,10 @@ $('next').onclick=()=>go(1);$('prev').onclick=()=>go(-1);
 addEventListener('keydown',e=>{if(e.key==='ArrowLeft')go(1);if(e.key==='ArrowRight')go(-1)});
 book.onclick=e=>{const r=book.getBoundingClientRect();go(e.clientX<r.left+r.width/2?1:-1)};
 strip.addEventListener('scroll',()=>{if(Date.now()<hold)return;const k=Math.round(Math.abs(strip.scrollLeft)/strip.clientWidth)+1;if(k!==m){m=k;s=Math.floor(m/2);ui()}},{passive:true});
-addEventListener('resize',()=>{fit();draw()});fit();draw();
+// phones: tap a page to enlarge it around the tapped point, drag to look around, tap again to close
+const zoom=$('zoom'),zi=zoom.querySelector('img');
+strip.addEventListener('click',e=>{const t=e.target;if(t.tagName!=='IMG')return;const r=t.getBoundingClientRect(),a=t.getAttribute('width')/t.getAttribute('height'),w=Math.min(r.width,r.height*a),h=w/a,x=(e.clientX-r.left-(r.width-w)/2)/w,y=(e.clientY-r.top-(r.height-h)/2)/h;
+ const W=Math.max(innerWidth*1.2,Math.min(w*2.6,1500));zi.src=t.currentSrc||t.src;zi.alt=t.alt;zi.width=t.getAttribute('width');zi.height=t.getAttribute('height');zoom.style.setProperty('--z',W+'px');zoom.showModal();zoom.scrollTo(x*W-innerWidth/2,y*W/a-innerHeight/2)});
+zoom.addEventListener('click',()=>zoom.close());
+addEventListener('resize',()=>{fit();draw();if(mob()){hold=Date.now()+300;strip.scrollTo({left:-(m-1)*strip.clientWidth,behavior:'auto'})}});fit();draw();
 </script></body></html>
